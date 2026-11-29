@@ -1,0 +1,3171 @@
+{
+ "generated": "2026-11-29T19:01Z",
+ "compared_with": "2026-11-22",
+ "compared_with_4wk": "2026-11-01",
+ "weeks_of_history": 8,
+ "note": "Asking prices (Buy It Now medians), not sold prices.",
+ "climb_threshold_pct": 30.0,
+ "sets_tracked": [
+  {
+   "set": "Nu-Cards - Horror Monster",
+   "median": 21.99,
+   "listings": 415,
+   "category": "182982",
+   "year": 1961,
+   "maker": "Nu-Cards",
+   "set_name": "Horror Monster"
+  },
+  {
+   "set": "Topps - Civil War News",
+   "median": 14.54,
+   "listings": 386,
+   "category": "182982",
+   "year": 1962,
+   "maker": "Topps",
+   "set_name": "Civil War News"
+  },
+  {
+   "set": "Topps - Batman (Black Bat)",
+   "median": 42.49,
+   "listings": 379,
+   "category": "182982",
+   "year": 1966,
+   "maker": "Topps",
+   "set_name": "Batman (Black Bat)"
+  },
+  {
+   "set": "Topps - Batman A Series (Red Bat)",
+   "median": 7.99,
+   "listings": 378,
+   "category": "182982",
+   "year": 1966,
+   "maker": "Topps",
+   "set_name": "Batman A Series (Red Bat)"
+  },
+  {
+   "set": "Massary Zigarettenfabrik - Cigaretten Bilderdienst",
+   "median": 5.99,
+   "listings": 371,
+   "category": "182982",
+   "year": 1937,
+   "maker": "Massary Zigarettenfabrik",
+   "set_name": "Cigaretten Bilderdienst"
+  },
+  {
+   "set": "Topps - Bat Laffs",
+   "median": 10.0,
+   "listings": 368,
+   "category": "182982",
+   "year": 1966,
+   "maker": "Topps",
+   "set_name": "Bat Laffs"
+  },
+  {
+   "set": "Topps - Star Wars Stickers",
+   "median": 27.1,
+   "listings": 336,
+   "category": "182982",
+   "year": 1977,
+   "maker": "Topps",
+   "set_name": "Star Wars Stickers"
+  },
+  {
+   "set": "Topps - Wacky Packages Die-Cuts",
+   "median": 64.99,
+   "listings": 335,
+   "category": "182982",
+   "year": 1967,
+   "maker": "Topps",
+   "set_name": "Wacky Packages Die-Cuts"
+  },
+  {
+   "set": "Topps - Batman (Riddler Back)",
+   "median": 19.99,
+   "listings": 333,
+   "category": "182982",
+   "year": 1966,
+   "maker": "Topps",
+   "set_name": "Batman (Riddler Back)"
+  },
+  {
+   "set": "Bowman - Jets, Rockets and Spacemen",
+   "median": 14.99,
+   "listings": 302,
+   "category": "182982",
+   "year": 1951,
+   "maker": "Bowman",
+   "set_name": "Jets, Rockets and Spacemen"
+  },
+  {
+   "set": "Topps - Batman B Series (Blue Bat)",
+   "median": 9.97,
+   "listings": 301,
+   "category": "182982",
+   "year": 1966,
+   "maker": "Topps",
+   "set_name": "Batman B Series (Blue Bat)"
+  },
+  {
+   "set": "Topps - Wacky Packages - 1st Series",
+   "median": 18.0,
+   "listings": 293,
+   "category": "182982",
+   "year": 1973,
+   "maker": "Topps",
+   "set_name": "Wacky Packages - 1st Series"
+  },
+  {
+   "set": "Topps - Star Wars - Series 1 (Blue)",
+   "median": 14.99,
+   "listings": 289,
+   "category": "182982",
+   "year": 1977,
+   "maker": "Topps",
+   "set_name": "Star Wars - Series 1 (Blue)"
+  },
+  {
+   "set": "Topps - Wacky Packages - 3rd Series",
+   "median": 13.99,
+   "listings": 271,
+   "category": "182982",
+   "year": 1973,
+   "maker": "Topps",
+   "set_name": "Wacky Packages - 3rd Series"
+  },
+  {
+   "set": "Topps - Star Wars Series 1",
+   "median": 28.5,
+   "listings": 267,
+   "category": "182982",
+   "year": 1977,
+   "maker": "Topps",
+   "set_name": "Star Wars Series 1"
+  },
+  {
+   "set": "Topps - Star Wars Series 2",
+   "median": 7.95,
+   "listings": 249,
+   "category": "182982",
+   "year": 1977,
+   "maker": "Topps",
+   "set_name": "Star Wars Series 2"
+  },
+  {
+   "set": "Topps - Wacky Packages - 9th Series",
+   "median": 6.0,
+   "listings": 248,
+   "category": "182982",
+   "year": 1974,
+   "maker": "Topps",
+   "set_name": "Wacky Packages - 9th Series"
+  },
+  {
+   "set": "Topps - Wacky Packages - 2nd Series",
+   "median": 13.99,
+   "listings": 245,
+   "category": "182982",
+   "year": 1973,
+   "maker": "Topps",
+   "set_name": "Wacky Packages - 2nd Series"
+  },
+  {
+   "set": "Topps - Batman B Series (Blue Bat - Puzzle Back)",
+   "median": 11.18,
+   "listings": 222,
+   "category": "182982",
+   "year": 1966,
+   "maker": "Topps",
+   "set_name": "Batman B Series (Blue Bat - Puzzle Back)"
+  },
+  {
+   "set": "Topps - Star Wars 4 (Green)",
+   "median": 7.85,
+   "listings": 212,
+   "category": "182982",
+   "year": 1977,
+   "maker": "Topps",
+   "set_name": "Star Wars 4 (Green)"
+  },
+  {
+   "set": "Cigarettenfabrik Dresden - Bunten Filmbilder",
+   "median": 3.7,
+   "listings": 203,
+   "category": "182982",
+   "year": 1935,
+   "maker": "Cigarettenfabrik Dresden",
+   "set_name": "Bunten Filmbilder"
+  },
+  {
+   "set": "Star Trek (Topps)",
+   "median": 8.97,
+   "listings": 190,
+   "category": "182982",
+   "year": 1979,
+   "maker": "Topps",
+   "set_name": "Star Trek (Topps)"
+  },
+  {
+   "set": "Philadelphia Gum - James Bond - Thunderball",
+   "median": 6.53,
+   "listings": 181,
+   "category": "182982",
+   "year": 1966,
+   "maker": "Philadelphia Gum",
+   "set_name": "James Bond - Thunderball"
+  },
+  {
+   "set": "Topps - Star Wars 2 (Red)",
+   "median": 18.99,
+   "listings": 179,
+   "category": "182982",
+   "year": 1977,
+   "maker": "Topps",
+   "set_name": "Star Wars 2 (Red)"
+  },
+  {
+   "set": "O-Pee-Chee - Star Wars",
+   "median": 35.1,
+   "listings": 168,
+   "category": "182982",
+   "year": 1977,
+   "maker": "O-Pee-Chee",
+   "set_name": "Star Wars"
+  },
+  {
+   "set": "Topps - Star Wars 3 (Yellow)",
+   "median": 7.0,
+   "listings": 155,
+   "category": "182982",
+   "year": 1977,
+   "maker": "Topps",
+   "set_name": "Star Wars 3 (Yellow)"
+  },
+  {
+   "set": "Philadelphia Gum - War Bulletin",
+   "median": 4.0,
+   "listings": 146,
+   "category": "182982",
+   "year": 1965,
+   "maker": "Philadelphia Gum",
+   "set_name": "War Bulletin"
+  },
+  {
+   "set": "Scanlens - Star Wars",
+   "median": 99.99,
+   "listings": 142,
+   "category": "182982",
+   "year": 1977,
+   "maker": "Scanlens",
+   "set_name": "Star Wars"
+  },
+  {
+   "set": "American Tobacco - Indian Chiefs",
+   "median": 34.18,
+   "listings": 127,
+   "category": "182982",
+   "year": 1930,
+   "maker": "American Tobacco",
+   "set_name": "Indian Chiefs"
+  },
+  {
+   "set": "Nu-Cards - Rock Roll",
+   "median": 16.54,
+   "listings": 126,
+   "category": "182982",
+   "year": 1959,
+   "maker": "Nu-Cards",
+   "set_name": "Rock Roll"
+  },
+  {
+   "set": "Topps - Topps World",
+   "median": 130.0,
+   "listings": 121,
+   "category": "182982",
+   "year": 1954,
+   "maker": "Topps",
+   "set_name": "Topps World"
+  },
+  {
+   "set": "Star Trek (Leaf)",
+   "median": 35.0,
+   "listings": 117,
+   "category": "182982",
+   "year": 1967,
+   "maker": "Leaf",
+   "set_name": "Star Trek (Leaf)"
+  },
+  {
+   "set": "Topps - Wacky Packages - 11th Series",
+   "median": 14.5,
+   "listings": 116,
+   "category": "182982",
+   "year": 1974,
+   "maker": "Topps",
+   "set_name": "Wacky Packages - 11th Series"
+  },
+  {
+   "set": "Cigarettenfabrik Dresden - Goldfilm Constantin",
+   "median": 3.7,
+   "listings": 116,
+   "category": "182982",
+   "year": 1934,
+   "maker": "Cigarettenfabrik Dresden",
+   "set_name": "Goldfilm Constantin"
+  },
+  {
+   "set": "Eckstein-Halpaus - Grossen Der Weltgeschichte",
+   "median": 30.79,
+   "listings": 116,
+   "category": "182982",
+   "year": 1934,
+   "maker": "Eckstein-Halpaus",
+   "set_name": "Grossen Der Weltgeschichte"
+  },
+  {
+   "set": "Kinney Bros. - Sweet Caporal",
+   "median": 12.18,
+   "listings": 114,
+   "category": "182982",
+   "year": 1887,
+   "maker": "Kinney Bros.",
+   "set_name": "Sweet Caporal"
+  },
+  {
+   "set": "Exhibit Supply Co. - Exhibit Arcade",
+   "median": 4.0,
+   "listings": 112,
+   "category": "182982",
+   "year": 1940,
+   "maker": "Exhibit Supply Co.",
+   "set_name": "Exhibit Arcade"
+  },
+  {
+   "set": "Red Man - Indian Chiefs",
+   "median": 20.0,
+   "listings": 105,
+   "category": "182982",
+   "year": 1954,
+   "maker": "Red Man",
+   "set_name": "Indian Chiefs"
+  },
+  {
+   "set": "Carreras - Film Stars",
+   "median": 6.49,
+   "listings": 103,
+   "category": "182982",
+   "year": 1936,
+   "maker": "Carreras",
+   "set_name": "Film Stars"
+  },
+  {
+   "set": "Garb\u00e1ty - Garbaty Film",
+   "median": 8.0,
+   "listings": 97,
+   "category": "182982",
+   "year": 1934,
+   "maker": "Garb\u00e1ty",
+   "set_name": "Garbaty Film"
+  },
+  {
+   "set": "Ed-U-Cards - Book Knowledge Flash",
+   "median": 22.0,
+   "listings": 97,
+   "category": "182982",
+   "year": 1960,
+   "maker": "Ed-U-Cards",
+   "set_name": "Book Knowledge Flash"
+  },
+  {
+   "set": "Garb\u00e1ty - Garbaty Kurmark Moderne Schonheitsgalerie",
+   "median": 6.13,
+   "listings": 95,
+   "category": "182982",
+   "year": 1934,
+   "maker": "Garb\u00e1ty",
+   "set_name": "Garbaty Kurmark Moderne Schonheitsgalerie"
+  },
+  {
+   "set": "Ed-U-Cards - Cowboys Indians",
+   "median": 3.7,
+   "listings": 92,
+   "category": "182982",
+   "year": 1967,
+   "maker": "Ed-U-Cards",
+   "set_name": "Cowboys Indians"
+  },
+  {
+   "set": "Imperial Tobacco - Itc Canadian History",
+   "median": 5.43,
+   "listings": 92,
+   "category": "182982",
+   "year": 1926,
+   "maker": "Imperial Tobacco",
+   "set_name": "Itc Canadian History"
+  },
+  {
+   "set": "Allen & Ginter - Allen Ginter",
+   "median": 63.99,
+   "listings": 90,
+   "category": "182982",
+   "year": 1888,
+   "maker": "Allen & Ginter",
+   "set_name": "Allen Ginter"
+  },
+  {
+   "set": "Parkhurst - Time Cars",
+   "median": 124.0,
+   "listings": 85,
+   "category": "182982",
+   "year": 1911,
+   "maker": "Parkhurst",
+   "set_name": "Time Cars"
+  },
+  {
+   "set": "Nu-Cards - Horror Monsters",
+   "median": 9.95,
+   "listings": 79,
+   "category": "182982",
+   "year": 1961,
+   "maker": "Nu-Cards",
+   "set_name": "Horror Monsters"
+  },
+  {
+   "set": "Garb\u00e1ty - Gold Saba",
+   "median": 7.0,
+   "listings": 76,
+   "category": "182982",
+   "year": 1930,
+   "maker": "Garb\u00e1ty",
+   "set_name": "Gold Saba"
+  },
+  {
+   "set": "American Tobacco - Royal Bengals",
+   "median": 82.97,
+   "listings": 76,
+   "category": "182982",
+   "year": 1911,
+   "maker": "American Tobacco",
+   "set_name": "Royal Bengals"
+  },
+  {
+   "set": "Godfrey Phillips - Ships That Have History",
+   "median": 4.5,
+   "listings": 74,
+   "category": "182982",
+   "year": 1938,
+   "maker": "Godfrey Phillips",
+   "set_name": "Ships That Have History"
+  },
+  {
+   "set": "Cavanders Ltd. - Camera Studies",
+   "median": 3.7,
+   "listings": 72,
+   "category": "182982",
+   "year": 1926,
+   "maker": "Cavanders Ltd.",
+   "set_name": "Camera Studies"
+  },
+  {
+   "set": "Exhibit Supply Co. - Exhibit Supply",
+   "median": 14.0,
+   "listings": 70,
+   "category": "182982",
+   "year": 1947,
+   "maker": "Exhibit Supply Co.",
+   "set_name": "Exhibit Supply"
+  },
+  {
+   "set": "Imperial Tobacco - Motor Cars",
+   "median": 3.7,
+   "listings": 68,
+   "category": "182982",
+   "year": 1924,
+   "maker": "Imperial Tobacco",
+   "set_name": "Motor Cars"
+  },
+  {
+   "set": "Eckstein-Halpaus - Greats World History",
+   "median": 3.99,
+   "listings": 67,
+   "category": "182982",
+   "year": 1934,
+   "maker": "Eckstein-Halpaus",
+   "set_name": "Greats World History"
+  },
+  {
+   "set": "Parkhurst - Ripley'S Believe It Not",
+   "median": 7.99,
+   "listings": 67,
+   "category": "182982",
+   "year": 1951,
+   "maker": "Parkhurst",
+   "set_name": "Ripley'S Believe It Not"
+  },
+  {
+   "set": "Cavanders Ltd. - Army Club Peeps Into",
+   "median": 3.98,
+   "listings": 66,
+   "category": "182982",
+   "year": 1930,
+   "maker": "Cavanders Ltd.",
+   "set_name": "Army Club Peeps Into"
+  },
+  {
+   "set": "Topps - James Bond - Moonraker",
+   "median": 24.99,
+   "listings": 61,
+   "category": "182982",
+   "year": 1979,
+   "maker": "Topps",
+   "set_name": "James Bond - Moonraker"
+  },
+  {
+   "set": "Ed-U-Cards - Green Hornet Playing",
+   "median": 5.99,
+   "listings": 60,
+   "category": "182982",
+   "year": 1966,
+   "maker": "Ed-U-Cards",
+   "set_name": "Green Hornet Playing"
+  },
+  {
+   "set": "Parkhurst - Frontier Days",
+   "median": 40.0,
+   "listings": 59,
+   "category": "182982",
+   "year": 1956,
+   "maker": "Parkhurst",
+   "set_name": "Frontier Days"
+  },
+  {
+   "set": "Eckstein-Halpaus - Die Tanzbuhnen Der Welt",
+   "median": 3.7,
+   "listings": 57,
+   "category": "182982",
+   "year": 1934,
+   "maker": "Eckstein-Halpaus",
+   "set_name": "Die Tanzbuhnen Der Welt"
+  },
+  {
+   "set": "Massary Zigarettenfabrik - Caid Beruhmter Filmkunstler",
+   "median": 3.13,
+   "listings": 56,
+   "category": "182982",
+   "year": 1934,
+   "maker": "Massary Zigarettenfabrik",
+   "set_name": "Caid Beruhmter Filmkunstler"
+  },
+  {
+   "set": "Carreras - Film Favourites",
+   "median": 5.09,
+   "listings": 55,
+   "category": "182982",
+   "year": 1938,
+   "maker": "Carreras",
+   "set_name": "Film Favourites"
+  },
+  {
+   "set": "Gallaher - Screen Stage",
+   "median": 4.48,
+   "listings": 45,
+   "category": "182982",
+   "year": 1935,
+   "maker": "Gallaher",
+   "set_name": "Screen Stage"
+  }
+ ],
+ "top_card_climbers": [
+  {
+   "set": "Topps - Civil War News",
+   "median": 117.71,
+   "listings": 2,
+   "title": "1962 Topps Civil War News The War Starts #3 0hq5",
+   "image": "https://i.ebayimg.com/images/g/tFkAAeSwlYBq3YrV/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/257816455873?hash=item3c070eeac1:g:tFkAAeSwlYBq3YrV",
+   "card": "Topps - Civil War News #3 raw",
+   "was": 6.0,
+   "change_pct": 1861.8,
+   "thumb": "img/bb9f0817b25c630a.jpg"
+  },
+  {
+   "set": "O-Pee-Chee - Star Wars",
+   "median": 157.62,
+   "listings": 4,
+   "title": "1977 O-PEE-CHEE STAR WARS #5 PRINCESS LEIA ORGANA",
+   "image": "https://i.ebayimg.com/images/g/7IgAAeSwj1lq1E57/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/880111142128?_skw=O-Pee-Chee&hash=itemcceab644f0:g:7IgAAeSwj1lq1E57",
+   "card": "O-Pee-Chee - Star Wars #5 raw",
+   "was": 8.3,
+   "change_pct": 1799.0,
+   "thumb": "img/75c2018247cb30e6.jpg"
+  },
+  {
+   "set": "Topps - Bat Laffs",
+   "median": 179.99,
+   "listings": 2,
+   "title": "1966 Topps Batman Bat Laffs #3 The Joker",
+   "image": "https://i.ebayimg.com/images/g/ynEAAeSw93hquDHl/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/237092431661?hash=item3733cf672d:g:ynEAAeSw93hquDHl",
+   "card": "Topps - Bat Laffs #3 raw",
+   "was": 9.99,
+   "change_pct": 1701.7,
+   "thumb": "img/52e545cdf964ccd5.jpg"
+  },
+  {
+   "set": "Topps - Star Wars Stickers",
+   "median": 51.99,
+   "listings": 2,
+   "title": "Topps Star Wars Sticker #51 - 1977 Vintage Sticker Trading Card",
+   "image": "https://i.ebayimg.com/images/g/rBAAAeSwGVFqx-QZ/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/860023900690?hash=itemc83d6b4a12:g:rBAAAeSwGVFqx-QZ",
+   "card": "Topps - Star Wars Stickers #51 raw",
+   "was": 4.39,
+   "change_pct": 1084.3,
+   "thumb": "img/e4028de491596be2.jpg"
+  },
+  {
+   "set": "Topps - Star Wars 4 (Green)",
+   "median": 34.24,
+   "listings": 2,
+   "title": "1977 Topps Star Wars #258 Fighting Impossible Odds Luke Green Vintage",
+   "image": "https://i.ebayimg.com/images/g/EnIAAeSwSUNqnF6E/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/398362629947?hash=item5cc043573b:g:EnIAAeSwSUNqnF6E",
+   "card": "Topps - Star Wars 4 (Green) #258 raw",
+   "was": 4.5,
+   "change_pct": 660.9,
+   "thumb": "img/3ee8a8e350f259cf.jpg"
+  },
+  {
+   "set": "Topps - Civil War News",
+   "median": 24.25,
+   "listings": 2,
+   "title": "1962 Topps Civil War News #68 The Will to Win   EX X3863572",
+   "image": "https://i.ebayimg.com/images/g/Nc4AAeSwhWRq~3c3/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/800939987876?hash=itemba7bbe53a4:g:Nc4AAeSwhWRq~3c3",
+   "card": "Topps - Civil War News #68 raw",
+   "was": 6.29,
+   "change_pct": 285.5,
+   "thumb": "img/08d8c9ed67ca1840.jpg"
+  },
+  {
+   "set": "Topps - Civil War News",
+   "median": 17.89,
+   "listings": 2,
+   "title": "1962 Topps Civil War News #20 - Death Fall",
+   "image": "https://i.ebayimg.com/images/g/84QAAeSwQ81rCyJ9/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/287765765405?hash=item43002d1d1d:g:84QAAeSwQ81rCyJ9",
+   "card": "Topps - Civil War News #20 raw",
+   "was": 4.99,
+   "change_pct": 258.5,
+   "thumb": "img/683f079625550724.jpg"
+  },
+  {
+   "set": "Topps - Batman (Riddler Back)",
+   "median": 35.0,
+   "listings": 4,
+   "title": "Whacking Robin's Wings 1966 Topps Batman Riddler Back #32",
+   "image": "https://i.ebayimg.com/images/g/Y~cAAeSw~hNq9pzw/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/880155376886?hash=itemcced593cf6:g:Y~cAAeSw~hNq9pzw",
+   "card": "Topps - Batman (Riddler Back) #32 raw",
+   "was": 10.0,
+   "change_pct": 250.0,
+   "thumb": "img/76831ea901564717.jpg"
+  },
+  {
+   "set": "American Tobacco - Indian Chiefs",
+   "median": 60.0,
+   "listings": 2,
+   "title": "1930 British American Tobacco Indian Chiefs #34 Great War Chief HIGH GRADE!",
+   "image": "https://i.ebayimg.com/images/g/p7QAAeSw1URp6Ojs/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/188305085238?_skw=American+Tobacco&hash=item2bd7db9336:g:p7QAAeSw1URp6Ojs",
+   "card": "American Tobacco - Indian Chiefs #34 raw",
+   "was": 17.5,
+   "change_pct": 242.9,
+   "thumb": "img/d45e5ef78cb05db3.jpg"
+  },
+  {
+   "set": "Carreras - Film Stars",
+   "median": 17.0,
+   "listings": 3,
+   "title": "Kay Francis 1935 Carreras Famous Film Stars Tobacco Card #40",
+   "image": "https://i.ebayimg.com/images/g/uvoAAeSwAi5o7pYJ/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/146895885459?_skw=Carreras+Tobacco&hash=item2233ad5493:g:uvoAAeSwAi5o7pYJ",
+   "card": "Carreras - Film Stars #40 raw",
+   "was": 4.99,
+   "change_pct": 240.7,
+   "thumb": "img/c992eef108c48916.jpg"
+  },
+  {
+   "set": "Topps - Civil War News",
+   "median": 19.25,
+   "listings": 2,
+   "title": "1962 TOPPS Civil War News Card #76 BLAZING CANNON",
+   "image": "https://i.ebayimg.com/images/g/hbEAAeSwfjFq6BHR/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/147700715066?hash=item2263a60e3a:g:hbEAAeSwfjFq6BHR",
+   "card": "Topps - Civil War News #76 raw",
+   "was": 5.75,
+   "change_pct": 234.8,
+   "thumb": "img/2b24dffc47ea54a3.jpg"
+  },
+  {
+   "set": "Topps - Star Wars Series 1",
+   "median": 50.0,
+   "listings": 3,
+   "title": "1977 O-Pee-Chee Star Wars Blue Series #13 A Sale On Droids Une Vente De Droides!",
+   "image": "https://i.ebayimg.com/images/g/naMAAeSwNyZqpc8o/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/158285670392?hash=item24da8fa7f8:g:naMAAeSwNyZqpc8o&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7n8HnOXW1N2gm2krofh0sq3q1nRpMuNVyNwsHFPjWk%2FUt%2BdZvJbdclZGdMKGI%2BKiKp%2Fz%2Fn4%2BetHKHdeRbZGhVZBJgDycIeZoBwTYvoE%2Blcu6J5uDrzxOzy71Jm8e64NV1Z5PfJfWIo%2FKN7mqZzHAi7jOBTkvm4IGMch0AoaQsXw0zimncT1NZRV47EU%2BybRCU5EtL95YarAnoSMmofv3h701Zx0BWaArTVRO5dHf3lXwcGvQFz6SclgcuZwkoXzjlsvFbpZ6GfLwPGu6J6RcSbF",
+   "card": "Topps - Star Wars Series 1 #13 raw",
+   "was": 15.0,
+   "change_pct": 233.3,
+   "thumb": "img/befafe20861950c9.jpg"
+  },
+  {
+   "set": "Topps - Star Wars Stickers",
+   "median": 23.25,
+   "listings": 4,
+   "title": "1977 Topps Star Wars Stickers #16 Chewbacca Vintage VG",
+   "image": "https://i.ebayimg.com/images/g/AyIAAeSw6OxrAdH9/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/336909276523?hash=item4e715b956b:g:AyIAAeSw6OxrAdH9",
+   "card": "Topps - Star Wars Stickers #16 raw",
+   "was": 7.5,
+   "change_pct": 210.0,
+   "thumb": "img/ec56a9348ea71a59.jpg"
+  },
+  {
+   "set": "Topps - Star Wars Series 1",
+   "median": 18.35,
+   "listings": 5,
+   "title": "1977 Topps Star Wars Blue Series 1 Card #51 See-Threepio and Princess Leia",
+   "image": "https://i.ebayimg.com/images/g/v7sAAeSwzytq7rqO/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/198778839025?hash=item2e48245ff1:g:v7sAAeSwzytq7rqO",
+   "card": "Topps - Star Wars Series 1 #51 raw",
+   "was": 6.0,
+   "change_pct": 205.8,
+   "thumb": "img/f943cdf28e5cbdbe.jpg"
+  },
+  {
+   "set": "Carreras - Film Stars",
+   "median": 11.59,
+   "listings": 2,
+   "title": "Charles Laughton 1949 Carreras Turf Famous Film Stars Tobacco Card #1",
+   "image": "https://i.ebayimg.com/images/g/ZS4AAeSwjFhooMLq/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/197622470376?_skw=Carreras+Tobacco&hash=item2e033796e8:g:ZS4AAeSwjFhooMLq",
+   "card": "Carreras - Film Stars #1 raw",
+   "was": 3.91,
+   "change_pct": 196.4,
+   "thumb": "img/22c426f2ef907847.jpg"
+  },
+  {
+   "set": "Nu-Cards - Rock Roll",
+   "median": 30.25,
+   "listings": 2,
+   "title": "1959 Nu-Cards Rock & Roll Paul Anka #1 0jk3",
+   "image": "https://i.ebayimg.com/images/g/2U0AAeSwVmtq3JDm/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/336860722541?_skw=Nu-Cards&hash=item4e6e76b56d:g:2U0AAeSwVmtq3JDm",
+   "card": "Nu-Cards - Rock Roll #1 raw",
+   "was": 10.49,
+   "change_pct": 188.4,
+   "thumb": "img/a4cc7968945d35d2.jpg"
+  },
+  {
+   "set": "Topps - Star Wars Stickers",
+   "median": 24.97,
+   "listings": 2,
+   "title": "1977 Topps Star Wars Series 1 Sticker Tusken Raider #10",
+   "image": "https://i.ebayimg.com/images/g/WosAAeSw5J9q4C6u/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/880055326412?hash=itemcce76296cc:g:WosAAeSw5J9q4C6u",
+   "card": "Topps - Star Wars Stickers #10 raw",
+   "was": 8.99,
+   "change_pct": 177.8,
+   "thumb": "img/0a9c962c2f830e87.jpg"
+  },
+  {
+   "set": "American Tobacco - Indian Chiefs",
+   "median": 52.5,
+   "listings": 2,
+   "title": "1930 British American Tobacco Indian Chiefs #7 Grey Eagle HIGH GRADE!",
+   "image": "https://i.ebayimg.com/images/g/~eoAAeSwppNp6Old/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/188305085236?_skw=American+Tobacco&hash=item2bd7db9334:g:~eoAAeSwppNp6Old",
+   "card": "American Tobacco - Indian Chiefs #7 raw",
+   "was": 20.0,
+   "change_pct": 162.5,
+   "thumb": "img/1ed79d96c58f60c2.jpg"
+  },
+  {
+   "set": "Ed-U-Cards - Cowboys Indians",
+   "median": 9.16,
+   "listings": 2,
+   "title": "1967 Ed-U-Cards Cowboys and Indians Mini Roundup Time #12 0b6",
+   "image": "https://i.ebayimg.com/images/g/nyMAAeSwzKtq7s-w/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/257839959721?_skw=Ed-U-Cards&hash=item3c08758ea9:g:nyMAAeSwzKtq7s-w",
+   "card": "Ed-U-Cards - Cowboys Indians #12 raw",
+   "was": 3.7,
+   "change_pct": 147.6,
+   "thumb": "img/a7da248bbbdd5f03.jpg"
+  },
+  {
+   "set": "Topps - Civil War News",
+   "median": 15.96,
+   "listings": 3,
+   "title": "1962 Topps Civil War News Card #25 - Hanging The Spy - Excellent Condition",
+   "image": "https://i.ebayimg.com/images/g/2eUAAeSw-X1q3OAy/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/287675534944?hash=item42facc4e60:g:2eUAAeSw-X1q3OAy",
+   "card": "Topps - Civil War News #25 raw",
+   "was": 6.77,
+   "change_pct": 135.7,
+   "thumb": "img/ca954ed50830a56f.jpg"
+  }
+ ],
+ "top_set_climbers": [
+  {
+   "set": "Topps - Batman (Black Bat)",
+   "median": 42.49,
+   "was": 19.0,
+   "change_pct": 123.6,
+   "listings": 379,
+   "was_listings": 382
+  },
+  {
+   "set": "Topps - Civil War News",
+   "median": 14.54,
+   "was": 7.99,
+   "change_pct": 82.0,
+   "listings": 386,
+   "was_listings": 384
+  },
+  {
+   "set": "Parkhurst - Frontier Days",
+   "median": 40.0,
+   "was": 25.0,
+   "change_pct": 60.0,
+   "listings": 59,
+   "was_listings": 86
+  },
+  {
+   "set": "Exhibit Supply Co. - Exhibit Supply",
+   "median": 14.0,
+   "was": 10.0,
+   "change_pct": 40.0,
+   "listings": 70,
+   "was_listings": 61
+  },
+  {
+   "set": "American Tobacco - Indian Chiefs",
+   "median": 34.18,
+   "was": 25.0,
+   "change_pct": 36.7,
+   "listings": 127,
+   "was_listings": 121
+  },
+  {
+   "set": "Nu-Cards - Rock Roll",
+   "median": 16.54,
+   "was": 12.56,
+   "change_pct": 31.7,
+   "listings": 126,
+   "was_listings": 130
+  }
+ ],
+ "top_card_climbers_4wk": [
+  {
+   "set": "O-Pee-Chee - Star Wars",
+   "median": 199.99,
+   "listings": 2,
+   "title": "BEN OBI WAN KENOBI ROOKIE CARD!!! 1977 O-PEE-CHEE OPC CANADA STAR WARS #6 RARE",
+   "image": "https://i.ebayimg.com/images/g/5h8AAeSwa-NrAwEt/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/267857143747?_skw=O-Pee-Chee&hash=item3e5d87a7c3:g:5h8AAeSwa-NrAwEt",
+   "card": "O-Pee-Chee - Star Wars #6 raw",
+   "was": 16.93,
+   "change_pct": 1081.3,
+   "thumb": "img/b19d44e59e142caa.jpg"
+  },
+  {
+   "set": "Topps - Star Wars Stickers",
+   "median": 51.99,
+   "listings": 2,
+   "title": "Topps Star Wars Sticker #51 - 1977 Vintage Sticker Trading Card",
+   "image": "https://i.ebayimg.com/images/g/rBAAAeSwGVFqx-QZ/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/860023900690?hash=itemc83d6b4a12:g:rBAAAeSwGVFqx-QZ",
+   "card": "Topps - Star Wars Stickers #51 raw",
+   "was": 4.5,
+   "change_pct": 1055.3,
+   "thumb": "img/e4028de491596be2.jpg"
+  },
+  {
+   "set": "Topps - Civil War News",
+   "median": 117.71,
+   "listings": 2,
+   "title": "1962 Topps Civil War News The War Starts #3 0hq5",
+   "image": "https://i.ebayimg.com/images/g/tFkAAeSwlYBq3YrV/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/257816455873?hash=item3c070eeac1:g:tFkAAeSwlYBq3YrV",
+   "card": "Topps - Civil War News #3 raw",
+   "was": 12.99,
+   "change_pct": 806.2,
+   "thumb": "img/bb9f0817b25c630a.jpg"
+  },
+  {
+   "set": "Topps - Bat Laffs",
+   "median": 179.99,
+   "listings": 2,
+   "title": "1966 Topps Batman Bat Laffs #3 The Joker",
+   "image": "https://i.ebayimg.com/images/g/ynEAAeSw93hquDHl/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/237092431661?hash=item3733cf672d:g:ynEAAeSw93hquDHl",
+   "card": "Topps - Bat Laffs #3 raw",
+   "was": 20.0,
+   "change_pct": 800.0,
+   "thumb": "img/52e545cdf964ccd5.jpg"
+  },
+  {
+   "set": "Star Trek (Topps)",
+   "median": 54.97,
+   "listings": 2,
+   "title": "1976 Topps Star Trek Sticker #16 Spock The Parallel Spock Stain On Back",
+   "image": "https://i.ebayimg.com/images/g/tLAAAeSwtWFphXJ~/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/267569282729?hash=item3e4c5f3ea9:g:tLAAAeSwtWFphXJ~",
+   "card": "Star Trek (Topps) #16 raw",
+   "was": 6.82,
+   "change_pct": 706.0,
+   "thumb": "img/141a7fac1350a5e2.jpg"
+  },
+  {
+   "set": "Topps - Star Wars Series 1",
+   "median": 50.0,
+   "listings": 3,
+   "title": "1977 O-Pee-Chee Star Wars Blue Series #13 A Sale On Droids Une Vente De Droides!",
+   "image": "https://i.ebayimg.com/images/g/naMAAeSwNyZqpc8o/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/158285670392?hash=item24da8fa7f8:g:naMAAeSwNyZqpc8o&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7n8HnOXW1N2gm2krofh0sq3q1nRpMuNVyNwsHFPjWk%2FUt%2BdZvJbdclZGdMKGI%2BKiKp%2Fz%2Fn4%2BetHKHdeRbZGhVZBJgDycIeZoBwTYvoE%2Blcu6J5uDrzxOzy71Jm8e64NV1Z5PfJfWIo%2FKN7mqZzHAi7jOBTkvm4IGMch0AoaQsXw0zimncT1NZRV47EU%2BybRCU5EtL95YarAnoSMmofv3h701Zx0BWaArTVRO5dHf3lXwcGvQFz6SclgcuZwkoXzjlsvFbpZ6GfLwPGu6J6RcSbF",
+   "card": "Topps - Star Wars Series 1 #13 raw",
+   "was": 9.99,
+   "change_pct": 400.5,
+   "thumb": "img/befafe20861950c9.jpg"
+  },
+  {
+   "set": "Topps - Star Wars 4 (Green)",
+   "median": 34.24,
+   "listings": 2,
+   "title": "1977 Topps Star Wars #258 Fighting Impossible Odds Luke Green Vintage",
+   "image": "https://i.ebayimg.com/images/g/EnIAAeSwSUNqnF6E/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/398362629947?hash=item5cc043573b:g:EnIAAeSwSUNqnF6E",
+   "card": "Topps - Star Wars 4 (Green) #258 raw",
+   "was": 7.5,
+   "change_pct": 356.5,
+   "thumb": "img/3ee8a8e350f259cf.jpg"
+  },
+  {
+   "set": "Carreras - Film Stars",
+   "median": 17.0,
+   "listings": 3,
+   "title": "Kay Francis 1935 Carreras Famous Film Stars Tobacco Card #40",
+   "image": "https://i.ebayimg.com/images/g/uvoAAeSwAi5o7pYJ/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/146895885459?_skw=Carreras+Tobacco&hash=item2233ad5493:g:uvoAAeSwAi5o7pYJ",
+   "card": "Carreras - Film Stars #40 raw",
+   "was": 4.29,
+   "change_pct": 296.3,
+   "thumb": "img/c992eef108c48916.jpg"
+  },
+  {
+   "set": "Topps - Star Wars Stickers",
+   "median": 24.97,
+   "listings": 2,
+   "title": "1977 Topps Star Wars Series 1 Sticker Tusken Raider #10",
+   "image": "https://i.ebayimg.com/images/g/WosAAeSw5J9q4C6u/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/880055326412?hash=itemcce76296cc:g:WosAAeSw5J9q4C6u",
+   "card": "Topps - Star Wars Stickers #10 raw",
+   "was": 6.47,
+   "change_pct": 285.9,
+   "thumb": "img/0a9c962c2f830e87.jpg"
+  },
+  {
+   "set": "Topps - Star Wars Series 1",
+   "median": 18.35,
+   "listings": 5,
+   "title": "1977 Topps Star Wars Blue Series 1 Card #51 See-Threepio and Princess Leia",
+   "image": "https://i.ebayimg.com/images/g/v7sAAeSwzytq7rqO/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/198778839025?hash=item2e48245ff1:g:v7sAAeSwzytq7rqO",
+   "card": "Topps - Star Wars Series 1 #51 raw",
+   "was": 4.99,
+   "change_pct": 267.7,
+   "thumb": "img/f943cdf28e5cbdbe.jpg"
+  },
+  {
+   "set": "Red Man - Indian Chiefs",
+   "median": 18.0,
+   "listings": 2,
+   "title": "T129 Red Man Tobacco, American Indian Chiefs, 1952, #16 Big Snake (A52)",
+   "image": "https://i.ebayimg.com/images/g/mO0AAOSwCehnTzmJ/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/305950731206?_skw=Red+Man&hash=item473c15abc6:g:mO0AAOSwCehnTzmJ",
+   "card": "Red Man - Indian Chiefs #16 raw",
+   "was": 4.99,
+   "change_pct": 260.7,
+   "thumb": "img/7305612bf03b90b3.jpg"
+  },
+  {
+   "set": "Topps - Star Wars Stickers",
+   "median": 23.25,
+   "listings": 4,
+   "title": "1977 Topps Star Wars Stickers #16 Chewbacca Vintage VG",
+   "image": "https://i.ebayimg.com/images/g/AyIAAeSw6OxrAdH9/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/336909276523?hash=item4e715b956b:g:AyIAAeSw6OxrAdH9",
+   "card": "Topps - Star Wars Stickers #16 raw",
+   "was": 6.5,
+   "change_pct": 257.7,
+   "thumb": "img/ec56a9348ea71a59.jpg"
+  },
+  {
+   "set": "Topps - Batman (Black Bat)",
+   "median": 14.5,
+   "listings": 3,
+   "title": "Excellent Vintage Original 1966 Batman #16 The Penguins Trap Card",
+   "image": "https://i.ebayimg.com/images/g/vu8AAeSw08RrB621/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/287759566698?hash=item42ffce876a:g:vu8AAeSw08RrB621",
+   "card": "Topps - Batman (Black Bat) #16 raw",
+   "was": 4.55,
+   "change_pct": 218.7,
+   "thumb": "img/83fd5942572cc500.jpg"
+  },
+  {
+   "set": "Carreras - Film Stars",
+   "median": 11.59,
+   "listings": 2,
+   "title": "Charles Laughton 1949 Carreras Turf Famous Film Stars Tobacco Card #1",
+   "image": "https://i.ebayimg.com/images/g/ZS4AAeSwjFhooMLq/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/197622470376?_skw=Carreras+Tobacco&hash=item2e033796e8:g:ZS4AAeSwjFhooMLq",
+   "card": "Carreras - Film Stars #1 raw",
+   "was": 3.69,
+   "change_pct": 214.1,
+   "thumb": "img/22c426f2ef907847.jpg"
+  },
+  {
+   "set": "Carreras - Film Stars",
+   "median": 31.59,
+   "listings": 2,
+   "title": "Charles Boyer 1949 Carreras Turf Famous Film Stars Tobacco Card #44",
+   "image": "https://i.ebayimg.com/images/g/iZIAAeSwi4BoqK--/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/197638126201?_skw=Carreras+Tobacco&hash=item2e04267a79:g:iZIAAeSwi4BoqK--",
+   "card": "Carreras - Film Stars #44 raw",
+   "was": 10.26,
+   "change_pct": 207.9,
+   "thumb": "img/fa79567bdbadf7dd.jpg"
+  },
+  {
+   "set": "Bowman - Jets, Rockets and Spacemen",
+   "median": 17.48,
+   "listings": 4,
+   "title": "1951 Bowman Gum Jets Rockets Spacemen #33 \u201cBattling Space Cell\u201d Low Grade",
+   "image": "https://i.ebayimg.com/images/g/BAMAAeSwzkBo-ls7/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/257258000773?hash=item3be5c59185:g:BAMAAeSwzkBo-ls7",
+   "card": "Bowman - Jets, Rockets and Spacemen #33 raw",
+   "was": 5.99,
+   "change_pct": 191.8,
+   "thumb": "img/e50290316cfd5172.jpg"
+  },
+  {
+   "set": "Topps - Star Wars 4 (Green)",
+   "median": 17.77,
+   "listings": 3,
+   "title": "1977 * Star Wars * Green Card * #255 Luke Poses With His Weapon * 4th Series",
+   "image": "https://i.ebayimg.com/images/g/-GQAAeSwmnNpWWSz/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/227158776701?hash=item34e3b7db7d:g:-GQAAeSwmnNpWWSz",
+   "card": "Topps - Star Wars 4 (Green) #255 raw",
+   "was": 6.09,
+   "change_pct": 191.8,
+   "thumb": "img/96ce27d9793fe8cd.jpg"
+  },
+  {
+   "set": "Topps - Star Wars Series 2",
+   "median": 15.0,
+   "listings": 3,
+   "title": "1977 Topps Star Wars Series 2 red border #111 chewie and han solo",
+   "image": "https://i.ebayimg.com/images/g/z-UAAOSwttlnH7lF/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/167051251352?hash=item26e507ce98:g:z-UAAOSwttlnH7lF",
+   "card": "Topps - Star Wars Series 2 #111 raw",
+   "was": 5.44,
+   "change_pct": 175.7,
+   "thumb": "img/ffa282c43fd8eea4.jpg"
+  },
+  {
+   "set": "Topps - Civil War News",
+   "median": 19.25,
+   "listings": 2,
+   "title": "1962 TOPPS Civil War News Card #76 BLAZING CANNON",
+   "image": "https://i.ebayimg.com/images/g/hbEAAeSwfjFq6BHR/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/147700715066?hash=item2263a60e3a:g:hbEAAeSwfjFq6BHR",
+   "card": "Topps - Civil War News #76 raw",
+   "was": 6.99,
+   "change_pct": 175.4,
+   "thumb": "img/2b24dffc47ea54a3.jpg"
+  },
+  {
+   "set": "Topps - Batman (Black Bat)",
+   "median": 13.75,
+   "listings": 2,
+   "title": "1966 TOPPS BATMAN Black BatTRADING CARD  NM #20 ROBIN TO THE RESUCE",
+   "image": "https://i.ebayimg.com/images/g/PsgAAeSwYKZq7ybL/s-l500.jpg",
+   "url": "https://www.ebay.com/itm/128181120574?hash=item1dd830ae3e:g:PsgAAeSwYKZq7ybL",
+   "card": "Topps - Batman (Black Bat) #20 raw",
+   "was": 5.0,
+   "change_pct": 175.0,
+   "thumb": "img/3ad2acc7b2937f9f.jpg"
+  }
+ ],
+ "top_set_climbers_4wk": [
+  {
+   "set": "Ed-U-Cards - Book Knowledge Flash",
+   "median": 22.0,
+   "was": 5.43,
+   "change_pct": 305.2,
+   "listings": 97,
+   "was_listings": 108
+  },
+  {
+   "set": "Ed-U-Cards - Green Hornet Playing",
+   "median": 5.99,
+   "was": 3.49,
+   "change_pct": 71.6,
+   "listings": 60,
+   "was_listings": 88
+  },
+  {
+   "set": "Parkhurst - Frontier Days",
+   "median": 40.0,
+   "was": 25.0,
+   "change_pct": 60.0,
+   "listings": 59,
+   "was_listings": 96
+  },
+  {
+   "set": "Topps - Wacky Packages - 3rd Series",
+   "median": 13.99,
+   "was": 9.99,
+   "change_pct": 40.0,
+   "listings": 271,
+   "was_listings": 268
+  },
+  {
+   "set": "Topps - Star Wars 4 (Green)",
+   "median": 7.85,
+   "was": 6.0,
+   "change_pct": 30.8,
+   "listings": 212,
+   "was_listings": 225
+  }
+ ],
+ "top3_per_set": {
+  "Topps - Star Wars Stickers": [
+   {
+    "set": "Topps - Star Wars Stickers",
+    "median": 51.99,
+    "listings": 2,
+    "title": "Topps Star Wars Sticker #51 - 1977 Vintage Sticker Trading Card",
+    "image": "https://i.ebayimg.com/images/g/rBAAAeSwGVFqx-QZ/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/860023900690?hash=itemc83d6b4a12:g:rBAAAeSwGVFqx-QZ",
+    "card": "Topps - Star Wars Stickers #51 raw",
+    "was": 4.39,
+    "change_pct": 1084.3,
+    "thumb": "img/e4028de491596be2.jpg"
+   },
+   {
+    "set": "Topps - Star Wars Stickers",
+    "median": 23.25,
+    "listings": 4,
+    "title": "1977 Topps Star Wars Stickers #16 Chewbacca Vintage VG",
+    "image": "https://i.ebayimg.com/images/g/AyIAAeSw6OxrAdH9/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336909276523?hash=item4e715b956b:g:AyIAAeSw6OxrAdH9",
+    "card": "Topps - Star Wars Stickers #16 raw",
+    "was": 7.5,
+    "change_pct": 210.0,
+    "thumb": "img/ec56a9348ea71a59.jpg"
+   },
+   {
+    "set": "Topps - Star Wars Stickers",
+    "median": 24.97,
+    "listings": 2,
+    "title": "1977 Topps Star Wars Series 1 Sticker Tusken Raider #10",
+    "image": "https://i.ebayimg.com/images/g/WosAAeSw5J9q4C6u/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/880055326412?hash=itemcce76296cc:g:WosAAeSw5J9q4C6u",
+    "card": "Topps - Star Wars Stickers #10 raw",
+    "was": 8.99,
+    "change_pct": 177.8,
+    "thumb": "img/0a9c962c2f830e87.jpg"
+   }
+  ],
+  "Topps - Batman (Black Bat)": [
+   {
+    "set": "Topps - Batman (Black Bat)",
+    "median": 14.5,
+    "listings": 3,
+    "title": "Excellent Vintage Original 1966 Batman #16 The Penguins Trap Card",
+    "image": "https://i.ebayimg.com/images/g/vu8AAeSw08RrB621/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/287759566698?hash=item42ffce876a:g:vu8AAeSw08RrB621",
+    "card": "Topps - Batman (Black Bat) #16 raw",
+    "was": 6.58,
+    "change_pct": 120.4,
+    "thumb": "img/83fd5942572cc500.jpg"
+   },
+   {
+    "set": "Topps - Batman (Black Bat)",
+    "median": 12.0,
+    "listings": 3,
+    "title": "1966 Topps Batman (Black Bat Logo) #37 A Trap for Batman",
+    "image": "https://i.ebayimg.com/images/g/ZasAAeSwtKlq~0bk/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/198808486434?hash=item2e49e8c222:g:ZasAAeSwtKlq~0bk",
+    "card": "Topps - Batman (Black Bat) #37 raw",
+    "was": 6.0,
+    "change_pct": 100.0,
+    "thumb": "img/8d559d6c6e5fa152.jpg"
+   },
+   {
+    "set": "Topps - Batman (Black Bat)",
+    "median": 147.0,
+    "listings": 10,
+    "title": "1966 Topps Batman Black Bat #27 Sinister Smile The Cat Woman - Creases",
+    "image": "https://i.ebayimg.com/images/g/diwAAeSwq6Jq8z3b/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237175399726?hash=item3738c1652e:g:diwAAeSwq6Jq8z3b",
+    "card": "Topps - Batman (Black Bat) #27 raw",
+    "was": 74.35,
+    "change_pct": 97.7,
+    "thumb": "img/2427905f3a34a225.jpg"
+   }
+  ],
+  "Topps - Batman B Series (Blue Bat)": [
+   {
+    "set": "Topps - Batman B Series (Blue Bat)",
+    "median": 16.34,
+    "listings": 2,
+    "title": "1966 O-Pee-Chee Batman ( Blue ) - Amphibious Attackers #10B",
+    "image": "https://i.ebayimg.com/images/g/ORYAAeSwcJxq4rt5/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/327428373232?hash=item4c3c407af0:g:ORYAAeSwcJxq4rt5",
+    "card": "Topps - Batman B Series (Blue Bat) #10b raw",
+    "was": 10.0,
+    "change_pct": 63.4,
+    "thumb": "img/6399dfe6817e0e2a.jpg"
+   },
+   {
+    "set": "Topps - Batman B Series (Blue Bat)",
+    "median": 17.0,
+    "listings": 3,
+    "title": "1966 O-Pee-Chee Batman ( Blue ) - Pasting the Painter #27B",
+    "image": "https://i.ebayimg.com/images/g/kNwAAeSw2l1q5hQf/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/327432294291?hash=item4c3c7c4f93:g:kNwAAeSw2l1q5hQf",
+    "card": "Topps - Batman B Series (Blue Bat) #27b raw",
+    "was": 12.73,
+    "change_pct": 33.5,
+    "thumb": "img/7598c36acbd0c191.jpg"
+   },
+   {
+    "set": "Topps - Batman B Series (Blue Bat)",
+    "median": 155.0,
+    "listings": 2,
+    "title": "1966 O-Pee-Chee Batman ( Blue ) - Riddler Robs a Rainbow #44B",
+    "image": "https://i.ebayimg.com/images/g/xxwAAeSwbVRq5ida/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/327432383864?hash=item4c3c7dad78:g:xxwAAeSwbVRq5ida",
+    "card": "Topps - Batman B Series (Blue Bat) #44b raw",
+    "change_pct": null,
+    "thumb": "img/350cdce37ce248f5.jpg"
+   }
+  ],
+  "Topps - Bat Laffs": [
+   {
+    "set": "Topps - Bat Laffs",
+    "median": 179.99,
+    "listings": 2,
+    "title": "1966 Topps Batman Bat Laffs #3 The Joker",
+    "image": "https://i.ebayimg.com/images/g/ynEAAeSw93hquDHl/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237092431661?hash=item3733cf672d:g:ynEAAeSw93hquDHl",
+    "card": "Topps - Bat Laffs #3 raw",
+    "was": 9.99,
+    "change_pct": 1701.7,
+    "thumb": "img/52e545cdf964ccd5.jpg"
+   },
+   {
+    "set": "Topps - Bat Laffs",
+    "median": 165.99,
+    "listings": 10,
+    "title": "1966 Topps Batman Bat Laffs #1 Bruce Wayne",
+    "image": "https://i.ebayimg.com/images/g/KDEAAeSw5mRq-GZC/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/327456038673?hash=item4c3de69f11:g:KDEAAeSw5mRq-GZC",
+    "card": "Topps - Bat Laffs #1 raw",
+    "change_pct": null,
+    "thumb": "img/122b499e2f8ddb68.jpg"
+   },
+   {
+    "set": "Topps - Bat Laffs",
+    "median": 60.0,
+    "listings": 2,
+    "title": "Original 1966 Topps Batman Bat Laffs Trading Card #18 PSA 5",
+    "image": "https://i.ebayimg.com/images/g/qa0AAeSwYb1o4r06/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336217779506?hash=item4e48242d32:g:qa0AAeSwYb1o4r06",
+    "card": "Topps - Bat Laffs #18 PSA 5",
+    "change_pct": null,
+    "thumb": "img/88c03e2c3e2fa9e7.jpg"
+   }
+  ],
+  "Topps - Civil War News": [
+   {
+    "set": "Topps - Civil War News",
+    "median": 117.71,
+    "listings": 2,
+    "title": "1962 Topps Civil War News The War Starts #3 0hq5",
+    "image": "https://i.ebayimg.com/images/g/tFkAAeSwlYBq3YrV/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/257816455873?hash=item3c070eeac1:g:tFkAAeSwlYBq3YrV",
+    "card": "Topps - Civil War News #3 raw",
+    "was": 6.0,
+    "change_pct": 1861.8,
+    "thumb": "img/bb9f0817b25c630a.jpg"
+   },
+   {
+    "set": "Topps - Civil War News",
+    "median": 24.25,
+    "listings": 2,
+    "title": "1962 Topps Civil War News #68 The Will to Win   EX X3863572",
+    "image": "https://i.ebayimg.com/images/g/Nc4AAeSwhWRq~3c3/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/800939987876?hash=itemba7bbe53a4:g:Nc4AAeSwhWRq~3c3",
+    "card": "Topps - Civil War News #68 raw",
+    "was": 6.29,
+    "change_pct": 285.5,
+    "thumb": "img/08d8c9ed67ca1840.jpg"
+   },
+   {
+    "set": "Topps - Civil War News",
+    "median": 17.89,
+    "listings": 2,
+    "title": "1962 Topps Civil War News #20 - Death Fall",
+    "image": "https://i.ebayimg.com/images/g/84QAAeSwQ81rCyJ9/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/287765765405?hash=item43002d1d1d:g:84QAAeSwQ81rCyJ9",
+    "card": "Topps - Civil War News #20 raw",
+    "was": 4.99,
+    "change_pct": 258.5,
+    "thumb": "img/683f079625550724.jpg"
+   }
+  ],
+  "Topps - Star Wars Series 2": [
+   {
+    "set": "Topps - Star Wars Series 2",
+    "median": 16.62,
+    "listings": 2,
+    "title": "1977 Star Wars Series 2 The Millennium Falcon Speeds Through Space! Card #122",
+    "image": "https://i.ebayimg.com/images/g/FlAAAeSwHUJq~1OQ/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/168873680543?hash=item2751a7de9f:g:FlAAAeSwHUJq~1OQ",
+    "card": "Topps - Star Wars Series 2 #122 raw",
+    "was": 8.14,
+    "change_pct": 104.2,
+    "thumb": "img/88651a0ca6587b60.jpg"
+   },
+   {
+    "set": "Topps - Star Wars Series 2",
+    "median": 13.32,
+    "listings": 2,
+    "title": "\u2b50 1977 Topps Star Wars Series 2 Falcon Hiding in the Millennium Falcon #115 VG",
+    "image": "https://i.ebayimg.com/images/g/oagAAeSwoippiypJ/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/377666928282?hash=item57eeb3fe9a:g:oagAAeSwoippiypJ",
+    "card": "Topps - Star Wars Series 2 #115 raw",
+    "was": 6.87,
+    "change_pct": 93.9,
+    "thumb": "img/92db8ddb6e37ce0a.jpg"
+   },
+   {
+    "set": "Topps - Star Wars Series 2",
+    "median": 7.45,
+    "listings": 4,
+    "title": "1977 Topps Star Wars #72 Ben Kenobi Rescues Luke Red Series",
+    "image": "https://i.ebayimg.com/images/g/k6kAAeSwPGRqwksM/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/298732119578?hash=item458dd2661a:g:k6kAAeSwPGRqwksM",
+    "card": "Topps - Star Wars Series 2 #72 raw",
+    "was": 3.99,
+    "change_pct": 86.7,
+    "thumb": "img/85b9e19978969a90.jpg"
+   }
+  ],
+  "Topps - Star Wars Series 1": [
+   {
+    "set": "Topps - Star Wars Series 1",
+    "median": 50.0,
+    "listings": 3,
+    "title": "1977 O-Pee-Chee Star Wars Blue Series #13 A Sale On Droids Une Vente De Droides!",
+    "image": "https://i.ebayimg.com/images/g/naMAAeSwNyZqpc8o/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/158285670392?hash=item24da8fa7f8:g:naMAAeSwNyZqpc8o&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7n8HnOXW1N2gm2krofh0sq3q1nRpMuNVyNwsHFPjWk%2FUt%2BdZvJbdclZGdMKGI%2BKiKp%2Fz%2Fn4%2BetHKHdeRbZGhVZBJgDycIeZoBwTYvoE%2Blcu6J5uDrzxOzy71Jm8e64NV1Z5PfJfWIo%2FKN7mqZzHAi7jOBTkvm4IGMch0AoaQsXw0zimncT1NZRV47EU%2BybRCU5EtL95YarAnoSMmofv3h701Zx0BWaArTVRO5dHf3lXwcGvQFz6SclgcuZwkoXzjlsvFbpZ6GfLwPGu6J6RcSbF",
+    "card": "Topps - Star Wars Series 1 #13 raw",
+    "was": 15.0,
+    "change_pct": 233.3,
+    "thumb": "img/befafe20861950c9.jpg"
+   },
+   {
+    "set": "Topps - Star Wars Series 1",
+    "median": 18.35,
+    "listings": 5,
+    "title": "1977 Topps Star Wars Blue Series 1 Card #51 See-Threepio and Princess Leia",
+    "image": "https://i.ebayimg.com/images/g/v7sAAeSwzytq7rqO/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/198778839025?hash=item2e48245ff1:g:v7sAAeSwzytq7rqO",
+    "card": "Topps - Star Wars Series 1 #51 raw",
+    "was": 6.0,
+    "change_pct": 205.8,
+    "thumb": "img/f943cdf28e5cbdbe.jpg"
+   },
+   {
+    "set": "Topps - Star Wars Series 1",
+    "median": 14.5,
+    "listings": 4,
+    "title": "1977 Topps Star Wars Blue Series 1 Card #44 Han and Chewie shoot it out!",
+    "image": "https://i.ebayimg.com/images/g/1UkAAeSwkB5qEnuG/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/227356145261?hash=item34ef7b766d:g:1UkAAeSwkB5qEnuG",
+    "card": "Topps - Star Wars Series 1 #44 raw",
+    "was": 7.5,
+    "change_pct": 93.3,
+    "thumb": "img/04d7e64b79f07ce7.jpg"
+   }
+  ],
+  "Topps - Batman A Series (Red Bat)": [
+   {
+    "set": "Topps - Batman A Series (Red Bat)",
+    "median": 19.99,
+    "listings": 3,
+    "title": "1966 Topps Batman Series A (Red Bat Logo) #1A The Ghostly Foe",
+    "image": "https://i.ebayimg.com/images/g/qxcAAeSwzZlq-wq1/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/227617111577?hash=item34ff097e19:g:qxcAAeSwzZlq-wq1",
+    "card": "Topps - Batman A Series (Red Bat) #1a raw",
+    "change_pct": null,
+    "thumb": "img/95c52f90db71224c.jpg"
+   },
+   {
+    "set": "Topps - Batman A Series (Red Bat)",
+    "median": 11.5,
+    "listings": 6,
+    "title": "1966 Topps Batman A Series (Red Bat Logo) Surfing Sleuths #20A 0a6",
+    "image": "https://i.ebayimg.com/images/g/wGoAAeSw~5lrBsqA/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336916175294?hash=item4e71c4d9be:g:wGoAAeSw~5lrBsqA",
+    "card": "Topps - Batman A Series (Red Bat) #20a raw",
+    "change_pct": null,
+    "thumb": "img/e0f05ec885fc1ece.jpg"
+   },
+   {
+    "set": "Topps - Batman A Series (Red Bat)",
+    "median": 10.0,
+    "listings": 6,
+    "title": "1966 Topps Batman Series A (Red Bat Logo) #16A Portable Bat Signals",
+    "image": "https://i.ebayimg.com/images/g/z8kAAeSwR0lq-wqz/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/227617111517?hash=item34ff097ddd:g:z8kAAeSwR0lq-wqz",
+    "card": "Topps - Batman A Series (Red Bat) #16a raw",
+    "change_pct": null,
+    "thumb": "img/f2bb9d8d1bd59071.jpg"
+   }
+  ],
+  "Philadelphia Gum - James Bond - Thunderball": [
+   {
+    "set": "Philadelphia Gum - James Bond - Thunderball",
+    "median": 107.72,
+    "listings": 2,
+    "title": "1966 SOMPORTEX THUNDERBALL 007 FAST AGENT #1 WOMEN OF JAMES BOND RARE L@@K",
+    "image": "https://i.ebayimg.com/images/g/z~QAAeSwevBpiLbb/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/306758236153?hash=item476c3737f9:g:z~QAAeSwevBpiLbb",
+    "card": "Philadelphia Gum - James Bond - Thunderball #1 raw",
+    "change_pct": null,
+    "thumb": "img/60aa06eb373999f1.jpg"
+   },
+   {
+    "set": "Philadelphia Gum - James Bond - Thunderball",
+    "median": 31.88,
+    "listings": 2,
+    "title": "1966 Philadelphia James Bond: Thunderball Flying Fists and Figures #5 1m8",
+    "image": "https://i.ebayimg.com/images/g/qskAAeSwjclq3xY1/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/257818303359?hash=item3c072b1b7f:g:qskAAeSwjclq3xY1",
+    "card": "Philadelphia Gum - James Bond - Thunderball #5 raw",
+    "change_pct": null,
+    "thumb": "img/6fd3ca694d9495ae.jpg"
+   },
+   {
+    "set": "Philadelphia Gum - James Bond - Thunderball",
+    "median": 19.14,
+    "listings": 2,
+    "title": "1966 Philadelphia James Bond: Thunderball Hardly a Proper Pet! #24 6qd",
+    "image": "https://i.ebayimg.com/images/g/yJYAAeSwsjVq3qGz/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237144217353?hash=item3736e59709:g:yJYAAeSwsjVq3qGz",
+    "card": "Philadelphia Gum - James Bond - Thunderball #24 raw",
+    "change_pct": null,
+    "thumb": "img/fde7bd94454fd02d.jpg"
+   }
+  ],
+  "Topps - Batman (Riddler Back)": [
+   {
+    "set": "Topps - Batman (Riddler Back)",
+    "median": 35.0,
+    "listings": 4,
+    "title": "Whacking Robin's Wings 1966 Topps Batman Riddler Back #32",
+    "image": "https://i.ebayimg.com/images/g/Y~cAAeSw~hNq9pzw/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/880155376886?hash=itemcced593cf6:g:Y~cAAeSw~hNq9pzw",
+    "card": "Topps - Batman (Riddler Back) #32 raw",
+    "was": 10.0,
+    "change_pct": 250.0,
+    "thumb": "img/76831ea901564717.jpg"
+   },
+   {
+    "set": "Topps - Batman (Riddler Back)",
+    "median": 18.08,
+    "listings": 3,
+    "title": "1966 Topps Batman Card - #28 \"CLOSE CALL\", Riddler Back, CANADA",
+    "image": "https://i.ebayimg.com/images/g/Z8MAAOSwGoZllv49/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/315074188550?hash=item495be29506:g:Z8MAAOSwGoZllv49",
+    "card": "Topps - Batman (Riddler Back) #28 raw",
+    "was": 10.0,
+    "change_pct": 80.8,
+    "thumb": "img/e5e4eeeca157c9b9.jpg"
+   },
+   {
+    "set": "Topps - Batman (Riddler Back)",
+    "median": 1808.0,
+    "listings": 2,
+    "title": "1966 Topps Batman Riddler Back #1 Batman's Butler PSA 8 NM-MT 3303",
+    "image": "https://i.ebayimg.com/images/g/mH4AAOSwW8lmxja9/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/840096800095?hash=itemc399abdd5f:g:mH4AAOSwW8lmxja9",
+    "card": "Topps - Batman (Riddler Back) #1 PSA 8",
+    "change_pct": null,
+    "thumb": "img/a7d91136213452e6.jpg"
+   }
+  ],
+  "Star Trek (Topps)": [
+   {
+    "set": "Star Trek (Topps)",
+    "median": 92.39,
+    "listings": 6,
+    "title": "1976 Topps Star Trek The USS Enterprise #1 0nr3",
+    "image": "https://i.ebayimg.com/images/g/ohIAAeSwuM5q3IuX/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/257815088470?hash=item3c06fa0d56:g:ohIAAeSwuM5q3IuX",
+    "card": "Star Trek (Topps) #1 raw",
+    "was": 63.5,
+    "change_pct": 45.5,
+    "thumb": "img/bf36f729d4c77f18.jpg"
+   },
+   {
+    "set": "Star Trek (Topps)",
+    "median": 225.0,
+    "listings": 2,
+    "title": "1979 Star Trek #1 Engineer Scott \"Montgomery \"Scotty\" Scott\" PSA 8 (OC) Pop 4",
+    "image": "https://i.ebayimg.com/images/g/19IAAeSwN9NqzS8P/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/880011455234?hash=itemcce4c52b02:g:19IAAeSwN9NqzS8P&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lp6uvkbl%2F1YilWe6scZ6I2gjFczCZ7CD%2BzUlpQ3lfiCO50Qlgn1nJuicNpc08fyCkViZE2wZ1vi%2FoepOrXQqroH4UJEXeAmXD8qW7K%2FhpFci5oyAT3LZx%2FkldsYX51wJJp%2BMB9wYinCkXx9mSS24CQ5Z6h1tuH6zrSv--Hjh8T1ODcK0%2BszhwRbS8vIYPqODORVxwz8odfLVip61e3ZE8yxsed2nY6L5TePOiNNN8WqHrn1kFfVHiqLhLzqC9ChpmSxPI0FWhLiAXPs%2BrzC2Td",
+    "card": "Star Trek (Topps) #1 PSA 8",
+    "change_pct": null,
+    "thumb": "img/16441e52a1bd47c4.jpg"
+   },
+   {
+    "set": "Star Trek (Topps)",
+    "median": 126.5,
+    "listings": 2,
+    "title": "Topps Star Trek 1976 Captain's Log Base Set Card #67 The Tholian Web",
+    "image": "https://i.ebayimg.com/images/g/MAYAAeSwixZq~eY4/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/407372618389?hash=item5ed94cda95:g:MAYAAeSwixZq~eY4",
+    "card": "Star Trek (Topps) #67 raw",
+    "change_pct": null,
+    "thumb": "img/e084f8b691bba42d.jpg"
+   }
+  ],
+  "Topps - Wacky Packages - 3rd Series": [
+   {
+    "set": "Topps - Wacky Packages - 3rd Series",
+    "median": 49.99,
+    "listings": 3,
+    "title": "2021 \"WHAT IF\" Wacky Packages FULL SET 3rd Series PACK 9+9 Rare Tan Backs #4/10",
+    "image": "https://i.ebayimg.com/images/g/TNIAAeSwHH9qGgzg/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/168413694383?hash=item27363d09af:g:TNIAAeSwHH9qGgzg",
+    "card": "Topps - Wacky Packages - 3rd Series #4 raw",
+    "change_pct": null,
+    "thumb": "img/8fc66a4156655b63.jpg"
+   },
+   {
+    "set": "Topps - Wacky Packages - 3rd Series",
+    "median": 15.76,
+    "listings": 2,
+    "title": "1980 Topps Wacky Packs No. 155 of 198 Buz Bee Detergent",
+    "image": "https://i.ebayimg.com/images/g/u~wAAeSwvPRp54SZ/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/188797263969?hash=item2bf531a061:g:u~wAAeSwvPRp54SZ",
+    "card": "Topps - Wacky Packages - 3rd Series #155 raw",
+    "change_pct": null,
+    "thumb": "img/70a58fd6fae0c754.jpg"
+   },
+   {
+    "set": "Topps - Wacky Packages - 3rd Series",
+    "median": 14.54,
+    "listings": 4,
+    "title": "1980 WACKY PACKAGES 3RD SERIES RERUN PLAYBUG TOPPS #167 CHECKLIST",
+    "image": "https://i.ebayimg.com/images/g/noUAAOSwVDZm4xBB/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/307298221080?hash=item478c66bc18:g:noUAAOSwVDZm4xBB",
+    "card": "Topps - Wacky Packages - 3rd Series #167 raw",
+    "change_pct": null,
+    "thumb": "img/2a67cbc756d42cfd.jpg"
+   }
+  ],
+  "Topps - Wacky Packages - 9th Series": [
+   {
+    "set": "Topps - Wacky Packages - 9th Series",
+    "median": 49.99,
+    "listings": 4,
+    "title": "1974 Topps Wacky Packages 9th Series 9 Sticker Heartburn Cereal Listing #4",
+    "image": "https://i.ebayimg.com/images/g/B7EAAOSweVBlLGEZ/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/155831231680?hash=item244843e4c0:g:B7EAAOSweVBlLGEZ",
+    "card": "Topps - Wacky Packages - 9th Series #4 raw",
+    "change_pct": null,
+    "thumb": "img/4fe0c07e6848ae80.jpg"
+   }
+  ],
+  "Bowman - Jets, Rockets and Spacemen": [
+   {
+    "set": "Bowman - Jets, Rockets and Spacemen",
+    "median": 74.97,
+    "listings": 2,
+    "title": "1951 Bowman Jets, Rockets, Spacemen #19 Bound For Mercury Ex-Nm",
+    "image": "https://i.ebayimg.com/images/g/lbEAAOSw-B1lh6G~/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/166517320515?hash=item26c534ab43:g:lbEAAOSw-B1lh6G~",
+    "card": "Bowman - Jets, Rockets and Spacemen #19 raw",
+    "change_pct": null,
+    "thumb": "img/1d7ee96056162da3.jpg"
+   },
+   {
+    "set": "Bowman - Jets, Rockets and Spacemen",
+    "median": 62.47,
+    "listings": 2,
+    "title": "1951 Jets, Rockets & Spacemen #18 Mantis Men NM *PEL57*",
+    "image": "https://i.ebayimg.com/images/g/xjYAAeSwilNo16ts/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/406245380982?hash=item5e961c9376:g:xjYAAeSwilNo16ts",
+    "card": "Bowman - Jets, Rockets and Spacemen #18 raw",
+    "change_pct": null,
+    "thumb": "img/6b6767be64650744.jpg"
+   },
+   {
+    "set": "Bowman - Jets, Rockets and Spacemen",
+    "median": 40.0,
+    "listings": 2,
+    "title": "1951 Bowman Jets Rockets Spacemen Set Break #17 - Mid Grade, No Creases Centered",
+    "image": "https://i.ebayimg.com/images/g/Zy4AAOSwkz1lpv7T/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/375193402856?hash=item575b44fde8:g:Zy4AAOSwkz1lpv7T",
+    "card": "Bowman - Jets, Rockets and Spacemen #17 raw",
+    "change_pct": null,
+    "thumb": "img/382103379761ea2f.jpg"
+   }
+  ],
+  "Topps - Wacky Packages - 1st Series": [
+   {
+    "set": "Topps - Wacky Packages - 1st Series",
+    "median": 12.49,
+    "listings": 2,
+    "title": "1979 Topps Wacky Packages 1st Series Rerun #2 Mrs. Klean",
+    "image": "https://i.ebayimg.com/images/g/0agAAeSwalhpgmR4/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/188022905745?hash=item2bc709db91:g:0agAAeSwalhpgmR4",
+    "card": "Topps - Wacky Packages - 1st Series #2 raw",
+    "change_pct": null,
+    "thumb": "img/dfbed8c770c681c0.jpg"
+   },
+   {
+    "set": "Topps - Wacky Packages - 1st Series",
+    "median": 9.99,
+    "listings": 3,
+    "title": "1974 Topps Wacky Packages 1st UK Series CHECKLIST PUZZLE CARD 1/9 MC filler poor",
+    "image": "https://i.ebayimg.com/images/g/TBMAAOSwQ6BneC3d/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/167230158725?hash=item26efb1b785:g:TBMAAOSwQ6BneC3d",
+    "card": "Topps - Wacky Packages - 1st Series #1 raw",
+    "change_pct": null,
+    "thumb": "img/09d1e83cb18ab4bd.jpg"
+   },
+   {
+    "set": "Topps - Wacky Packages - 1st Series",
+    "median": 5.0,
+    "listings": 3,
+    "title": "1979 Topps Wacky Packages (1st Series Rerun) #46 Shot Wheels",
+    "image": "https://i.ebayimg.com/images/g/OFYAAeSwt15q8Mj4/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/820332081976?hash=itembeff9a3338:g:OFYAAeSwt15q8Mj4",
+    "card": "Topps - Wacky Packages - 1st Series #46 raw",
+    "change_pct": null,
+    "thumb": "img/0605be7425222ae8.jpg"
+   }
+  ],
+  "Topps - Star Wars 3 (Yellow)": [
+   {
+    "set": "Topps - Star Wars 3 (Yellow)",
+    "median": 15.0,
+    "listings": 3,
+    "title": "1977 Star Wars series 3 yellow border #177 solo swings into action",
+    "image": "https://i.ebayimg.com/images/g/PmIAAeSwxylq-70o/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237187095321?hash=item373973db19:g:PmIAAeSwxylq-70o",
+    "card": "Topps - Star Wars 3 (Yellow) #177 raw",
+    "was": 11.5,
+    "change_pct": 30.4,
+    "thumb": "img/01c3a7c61355713b.jpg"
+   },
+   {
+    "set": "Topps - Star Wars 3 (Yellow)",
+    "median": 450.0,
+    "listings": 2,
+    "title": "Vintage 1977 Topps Star Wars #144 Harrison Ford as Han Solo Rookie Card PSA 8",
+    "image": "https://i.ebayimg.com/images/g/v1gAAeSw2rlqzbKE/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/327402461568?hash=item4c3ab51980:g:v1gAAeSw2rlqzbKE",
+    "card": "Topps - Star Wars 3 (Yellow) #144 PSA 8",
+    "change_pct": null,
+    "thumb": "img/cc3374d2b9d64a29.jpg"
+   },
+   {
+    "set": "Topps - Star Wars 3 (Yellow)",
+    "median": 222.5,
+    "listings": 2,
+    "title": "1977 Topps Star Wars S3 #134 Luke Dreams of Being a Star Pilot PSA 9 Low Pop 69",
+    "image": "https://i.ebayimg.com/images/g/4qgAAeSwGNBq75M~/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/327445036185?hash=item4c3d3ebc99:g:4qgAAeSwGNBq75M~",
+    "card": "Topps - Star Wars 3 (Yellow) #134 PSA 9",
+    "change_pct": null,
+    "thumb": "img/5c20d3fb3e6812c9.jpg"
+   }
+  ],
+  "Topps - Wacky Packages - 2nd Series": [
+   {
+    "set": "Topps - Wacky Packages - 2nd Series",
+    "median": 77.47,
+    "listings": 2,
+    "title": "1983 Donruss (Knight Rider) #2 (MINT)",
+    "image": "https://i.ebayimg.com/images/g/iWIAAOSwpdpmjAk~/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/305663449264?hash=item472af618b0:g:iWIAAOSwpdpmjAk~",
+    "card": "Topps - Wacky Packages - 2nd Series #2 raw",
+    "change_pct": null,
+    "thumb": "img/c462359da3ae7e96.jpg"
+   },
+   {
+    "set": "Topps - Wacky Packages - 2nd Series",
+    "median": 4.5,
+    "listings": 2,
+    "title": "1979 Topps Wacky Packages (2nd Series Rerun) #88 Mutt's Apple Juice",
+    "image": "https://i.ebayimg.com/images/g/h0YAAeSw3c5qqgYe/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/168692036390?hash=item2746d43326:g:h0YAAeSw3c5qqgYe",
+    "card": "Topps - Wacky Packages - 2nd Series #88 raw",
+    "change_pct": null,
+    "thumb": "img/db31a22e7489590e.jpg"
+   },
+   {
+    "set": "Topps - Wacky Packages - 2nd Series",
+    "median": 4.0,
+    "listings": 2,
+    "title": "1966 Topps Dragsters #40 LI'L DEUCE",
+    "image": "https://i.ebayimg.com/images/g/MYcAAeSw-H1p2v0t/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/277885232165?hash=item40b3402425:g:MYcAAeSw-H1p2v0t",
+    "card": "Topps - Wacky Packages - 2nd Series #40 raw",
+    "change_pct": null,
+    "thumb": "img/3726028ad69a70ce.jpg"
+   }
+  ],
+  "Topps - James Bond - Moonraker": [
+   {
+    "set": "Topps - James Bond - Moonraker",
+    "median": 61.86,
+    "listings": 2,
+    "title": "James Bond Limited Edition Artist Signed \"MoonRaker\" Trading Card 5/10",
+    "image": "https://i.ebayimg.com/images/g/yecAAOSwBP5nqSMA/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/128199809134?hash=item1dd94dd86e:g:yecAAOSwBP5nqSMA",
+    "card": "Topps - James Bond - Moonraker #5 raw",
+    "change_pct": null,
+    "thumb": "img/415a303de7ca4048.jpg"
+   },
+   {
+    "set": "Topps - James Bond - Moonraker",
+    "median": 10.0,
+    "listings": 5,
+    "title": "Glidrose Moonraker James Bond 1979 Non-Sport Trading Card Agent 007 #1",
+    "image": "https://i.ebayimg.com/images/g/IYQAAeSwMFJq3oj8/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/900040629509?hash=itemd18e9a1d05:g:IYQAAeSwMFJq3oj8",
+    "card": "Topps - James Bond - Moonraker #1 raw",
+    "change_pct": null,
+    "thumb": "img/e15da4980c2b743e.jpg"
+   }
+  ],
+  "Topps - Star Wars - Series 1 (Blue)": [
+   {
+    "set": "Topps - Star Wars - Series 1 (Blue)",
+    "median": 19.98,
+    "listings": 8,
+    "title": "1977 STAR WARS - The Little Droid, Artoo - Detoo R2-D2 - Series 1 Blue Card #3",
+    "image": "https://i.ebayimg.com/images/g/mJMAAeSwuqdp63v8/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/366367263697?hash=item554d30cbd1:g:mJMAAeSwuqdp63v8",
+    "card": "Topps - Star Wars - Series 1 (Blue) #3 raw",
+    "was": 12.5,
+    "change_pct": 59.8,
+    "thumb": "img/70910edef765140c.jpg"
+   },
+   {
+    "set": "Topps - Star Wars - Series 1 (Blue)",
+    "median": 290.0,
+    "listings": 14,
+    "title": "1977 Topps Star Wars #1 - #62 ~ Series 1 ~ U Pick your card ~ Complete your set",
+    "image": "https://i.ebayimg.com/images/g/PlkAAOSwq7NlEbTv/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/386147401444?hash=item59e82dbee4:g:PlkAAOSwq7NlEbTv",
+    "card": "Topps - Star Wars - Series 1 (Blue) #1 raw",
+    "was": 194.95,
+    "change_pct": 48.8,
+    "thumb": "img/2564d504f7428c64.jpg"
+   },
+   {
+    "set": "Topps - Star Wars - Series 1 (Blue)",
+    "median": 9.99,
+    "listings": 3,
+    "title": "1977 Topps Star Wars Card #59 Series 1 Blue Border Ben Obi Wan Kenobi",
+    "image": "https://i.ebayimg.com/images/g/AKMAAOSwQXVm8Xtu/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/407225108227?hash=item5ed0820703:g:AKMAAOSwQXVm8Xtu",
+    "card": "Topps - Star Wars - Series 1 (Blue) #59 raw",
+    "was": 6.99,
+    "change_pct": 42.9,
+    "thumb": "img/06d9f54db4b47877.jpg"
+   }
+  ],
+  "Topps - Wacky Packages - 11th Series": [
+   {
+    "set": "Topps - Wacky Packages - 11th Series",
+    "median": 49.99,
+    "listings": 4,
+    "title": "2023 Topps Wacky Packages Old School Series 11 Wacky Backs #4 Illogg's Corn Pox",
+    "image": "https://i.ebayimg.com/images/g/sEYAAOSwZL1ltZxX/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/386733748365?hash=item5a0b20b08d:g:sEYAAOSwZL1ltZxX",
+    "card": "Topps - Wacky Packages - 11th Series #4 raw",
+    "change_pct": null,
+    "thumb": "img/00af9ef922aa1a01.jpg"
+   }
+  ],
+  "Topps - Batman B Series (Blue Bat - Puzzle Back)": [
+   {
+    "set": "Topps - Batman B Series (Blue Bat - Puzzle Back)",
+    "median": 12.43,
+    "listings": 4,
+    "title": "1966 Topps B Series (Blue Bat Logo) Puzzle Back Batman The Joker Robin #43B 1u6",
+    "image": "https://i.ebayimg.com/images/g/lfoAAeSwRHlq9BKd/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237176515508?hash=item3738d26bb4:g:lfoAAeSwRHlq9BKd",
+    "card": "Topps - Batman B Series (Blue Bat - Puzzle Back) #43b raw",
+    "was": 6.79,
+    "change_pct": 83.1,
+    "thumb": "img/29d88cb24bd05cc6.jpg"
+   },
+   {
+    "set": "Topps - Batman B Series (Blue Bat - Puzzle Back)",
+    "median": 7.5,
+    "listings": 2,
+    "title": "1966 Topps Batman B Series #35B \"HOLY RODENTS\" Blue Bat Puzzle Back, CANADA",
+    "image": "https://i.ebayimg.com/images/g/F-YAAOSwo6VlnsPW/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/315087497027?hash=item495cada743:g:F-YAAOSwo6VlnsPW",
+    "card": "Topps - Batman B Series (Blue Bat - Puzzle Back) #35b raw",
+    "was": 5.0,
+    "change_pct": 50.0,
+    "thumb": "img/57cf81c1de1f25d8.jpg"
+   },
+   {
+    "set": "Topps - Batman B Series (Blue Bat - Puzzle Back)",
+    "median": 10.0,
+    "listings": 5,
+    "title": "1966 Topps Batman Series B Blue Bat Logo, Puzzle Back #16B Penned by the Penguin",
+    "image": "https://i.ebayimg.com/images/g/NXkAAeSwhM9q~0bh/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/198808486293?hash=item2e49e8c195:g:NXkAAeSwhM9q~0bh",
+    "card": "Topps - Batman B Series (Blue Bat - Puzzle Back) #16b raw",
+    "was": 7.5,
+    "change_pct": 33.3,
+    "thumb": "img/19fb2663ce24dd1c.jpg"
+   }
+  ],
+  "Star Trek (Leaf)": [
+   {
+    "set": "Star Trek (Leaf)",
+    "median": 875.0,
+    "listings": 2,
+    "title": "1967 Leaf Star Trek #33 William Shatner RC signed auto autograph PSA/DNA 10",
+    "image": "https://i.ebayimg.com/images/g/QGMAAOSwS71oG2aQ/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/277093223651?hash=item40840b0ce3:g:QGMAAOSwS71oG2aQ",
+    "card": "Star Trek (Leaf) #33 raw",
+    "change_pct": null,
+    "thumb": "img/7accf52c30c93d9d.jpg"
+   },
+   {
+    "set": "Star Trek (Leaf)",
+    "median": 725.0,
+    "listings": 2,
+    "title": "WILLIAM SHATNER 1967 Leaf Star Trek #26 Signed PSA DNA 10 Auto",
+    "image": "https://i.ebayimg.com/images/g/TfcAAOSwRt9mXzQ7/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/395448483205?hash=item5c1290fd85:g:TfcAAOSwRt9mXzQ7",
+    "card": "Star Trek (Leaf) #26 raw",
+    "change_pct": null,
+    "thumb": "img/3d1990b46f1ffbf5.jpg"
+   },
+   {
+    "set": "Star Trek (Leaf)",
+    "median": 517.5,
+    "listings": 2,
+    "title": "1967 Leaf Star Trek #25 You'Re Kidding EX",
+    "image": "https://i.ebayimg.com/images/g/EaAAAOSwQxRk8hVZ/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/134711925692?hash=item1f5d74dbbc:g:EaAAAOSwQxRk8hVZ",
+    "card": "Star Trek (Leaf) #25 raw",
+    "change_pct": null,
+    "thumb": "img/fc98e75383017f46.jpg"
+   }
+  ],
+  "Topps - Star Wars 2 (Red)": [
+   {
+    "set": "Topps - Star Wars 2 (Red)",
+    "median": 325.0,
+    "listings": 2,
+    "title": "1977 Star Wars Luke Skywalker PSA 7 Luke in Stormtrooper Disguise #125 Centered!",
+    "image": "https://i.ebayimg.com/images/g/hYAAAeSwnEpqyEtm/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/327395426338?hash=item4c3a49c022:g:hYAAAeSwnEpqyEtm",
+    "card": "Topps - Star Wars 2 (Red) #125 PSA 7",
+    "change_pct": null,
+    "thumb": "img/603e13e9215398bf.jpg"
+   },
+   {
+    "set": "Topps - Star Wars 2 (Red)",
+    "median": 312.5,
+    "listings": 2,
+    "title": "Vintage 1977 Topps Star Wars PSA 8 Chewbacca Poses as Prisoner #117 Hot Card!",
+    "image": "https://i.ebayimg.com/images/g/zJkAAeSwP3hqIY8v/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/327195896171?hash=item4c2e65296b:g:zJkAAeSwP3hqIY8v",
+    "card": "Topps - Star Wars 2 (Red) #117 PSA 8",
+    "change_pct": null,
+    "thumb": "img/a667311c551f64bf.jpg"
+   },
+   {
+    "set": "Topps - Star Wars 2 (Red)",
+    "median": 134.62,
+    "listings": 2,
+    "title": "1977 Topps Star Wars #95 Sighting Artoo-Detoo!",
+    "image": "https://i.ebayimg.com/images/g/5O0AAOSwUO5mutIw/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/286008488833?hash=item42976f3381:g:5O0AAOSwUO5mutIw",
+    "card": "Topps - Star Wars 2 (Red) #95 raw",
+    "change_pct": null,
+    "thumb": "img/69d19a7ffbb2bfbf.jpg"
+   }
+  ],
+  "Topps - Star Wars 4 (Green)": [
+   {
+    "set": "Topps - Star Wars 4 (Green)",
+    "median": 34.24,
+    "listings": 2,
+    "title": "1977 Topps Star Wars #258 Fighting Impossible Odds Luke Green Vintage",
+    "image": "https://i.ebayimg.com/images/g/EnIAAeSwSUNqnF6E/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/398362629947?hash=item5cc043573b:g:EnIAAeSwSUNqnF6E",
+    "card": "Topps - Star Wars 4 (Green) #258 raw",
+    "was": 4.5,
+    "change_pct": 660.9,
+    "thumb": "img/3ee8a8e350f259cf.jpg"
+   },
+   {
+    "set": "Topps - Star Wars 4 (Green)",
+    "median": 6.23,
+    "listings": 4,
+    "title": "1977 Topps Star Wars #237 The Deadly Grip of Darth Vader Green Series 4",
+    "image": "https://i.ebayimg.com/images/g/27sAAeSwVepqyTAC/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/800776366002?hash=itemba71fda7b2:g:27sAAeSwVepqyTAC",
+    "card": "Topps - Star Wars 4 (Green) #237 raw",
+    "was": 3.39,
+    "change_pct": 83.8,
+    "thumb": "img/61caabaac6665574.jpg"
+   },
+   {
+    "set": "Topps - Star Wars 4 (Green)",
+    "median": 297.49,
+    "listings": 5,
+    "title": "1977 Topps Star Wars C-3PO (Anthony Daniels) Corrected card Green Series 4 #207",
+    "image": "https://i.ebayimg.com/images/g/xHMAAeSwH99qxZSi/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/287632242964?hash=item42f837b914:g:xHMAAeSwH99qxZSi",
+    "card": "Topps - Star Wars 4 (Green) #207 raw",
+    "was": 195.0,
+    "change_pct": 52.6,
+    "thumb": "img/4d852f9760a3582c.jpg"
+   }
+  ],
+  "Topps - Wacky Packages Die-Cuts": [
+   {
+    "set": "Topps - Wacky Packages Die-Cuts",
+    "median": 39.99,
+    "listings": 2,
+    "title": "Topps 1969 Vintage Wacky Packages Ads Skimpy / 6Up / Hash #36 - INCOMPLETE",
+    "image": "https://i.ebayimg.com/images/g/oVEAAOSwKVFnRpY9/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/146245553303?hash=item220cea0c97:g:oVEAAOSwKVFnRpY9",
+    "card": "Topps - Wacky Packages Die-Cuts #36 raw",
+    "was": 24.99,
+    "change_pct": 60.0,
+    "thumb": "img/3a692d4eb0b3f04a.jpg"
+   },
+   {
+    "set": "Topps - Wacky Packages Die-Cuts",
+    "median": 1037.49,
+    "listings": 2,
+    "title": "1969 Topps Wacky Ads #5 Vile Soap PSA 8oc",
+    "image": "https://i.ebayimg.com/images/g/OK8AAeSwPPJo8sWY/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/277462312229?hash=item409a0ae525:g:OK8AAeSwPPJo8sWY",
+    "card": "Topps - Wacky Packages Die-Cuts #5 PSA 8",
+    "change_pct": null,
+    "thumb": "img/734d85c2ef90564a.jpg"
+   },
+   {
+    "set": "Topps - Wacky Packages Die-Cuts",
+    "median": 589.99,
+    "listings": 3,
+    "title": "Topps 1969 Vintage Wacky Packages Ads Paul Maul Mutts Lavirus Spray Nit #21",
+    "image": "https://i.ebayimg.com/images/g/yY4AAOSwRUNnFwDO/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/205056348827?hash=item2fbe4f929b:g:yY4AAOSwRUNnFwDO",
+    "card": "Topps - Wacky Packages Die-Cuts #21 raw",
+    "change_pct": null,
+    "thumb": "img/681518e0d83d7d96.jpg"
+   }
+  ],
+  "Nu-Cards - Horror Monster": [
+   {
+    "set": "Nu-Cards - Horror Monster",
+    "median": 12.49,
+    "listings": 2,
+    "title": "1961 NU CARDS HORROR MONSTER - PHANTOM OF THE OPERA #113",
+    "image": "https://i.ebayimg.com/images/g/reIAAeSw~n1q8NYr/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/820332202033?_skw=Nu-Cards&hash=itembeff9c0831:g:reIAAeSw~n1q8NYr",
+    "card": "Nu-Cards - Horror Monster #113 raw",
+    "was": 6.99,
+    "change_pct": 78.7,
+    "thumb": "img/dc4c54fba5c21a07.jpg"
+   },
+   {
+    "set": "Nu-Cards - Horror Monster",
+    "median": 427.5,
+    "listings": 2,
+    "title": "Vintage Horror Monster Card 1961 Nu-Cards Nu PSA 7 Robot Care Look Play #127 sp",
+    "image": "https://i.ebayimg.com/images/g/9ZoAAeSw~1RpkymD/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/317887509045?_skw=Nu-Cards&hash=item4a03927235:g:9ZoAAeSw~1RpkymD&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mek5Bgw3Qcz71XfRJWsrUb1DXHhk2n1ZfbxrCJzgTPAq4yop%2FxOPhxUG%2BlYSHdxdYagAw%2BDY%2BnlTFmpxHdn1%2BkT7iGtg%2FIVkMiyi9pSM%2BrVXix%2B6VJsgtfg5qtwzc7stMhMJL%2FFXrBP0OgoKu7UnSpzqe87LiX0g8utpVVmU3k9ZwyEcq8rR0QO1kDMnbL%2B6X3U02VwerPUHl3BoltUgne2Tu8oZVmWClCUeAdzSJayxMYL0KyitTKO9KV0UlC94S%2Bi7UZvMZJ52eKjL6w%2Ba%2BT7c1OCLFz9MEqcAa4ywb%2BBA%3D%3D",
+    "card": "Nu-Cards - Horror Monster #1961 PSA 7",
+    "change_pct": null,
+    "thumb": "img/bd0d759343b41ac4.jpg"
+   },
+   {
+    "set": "Nu-Cards - Horror Monster",
+    "median": 362.5,
+    "listings": 2,
+    "title": "1961 Nu Cards #55 Horror Monster Monster From World Without End Ultra Rare!!",
+    "image": "https://i.ebayimg.com/images/g/np8AAeSwqQFq3TkA/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/287688125861?_skw=Nu-Cards&hash=item42fb8c6da5:g:np8AAeSwqQFq3TkA",
+    "card": "Nu-Cards - Horror Monster #55 raw",
+    "change_pct": null,
+    "thumb": "img/fadd77b4df9af8bf.jpg"
+   }
+  ],
+  "Massary Zigarettenfabrik - Cigaretten Bilderdienst": [
+   {
+    "set": "Massary Zigarettenfabrik - Cigaretten Bilderdienst",
+    "median": 9.6,
+    "listings": 3,
+    "title": "1937 Cigaretten Bilderdienst Bunte Filmbilder Series 2 Marlene Dietrich #283 0f3",
+    "image": "https://i.ebayimg.com/images/g/T58AAeSwDZlrBJVD/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336912831906?_skw=Massary+Zigarettenfabrik&hash=item4e7191d5a2:g:T58AAeSwDZlrBJVD",
+    "card": "Massary Zigarettenfabrik - Cigaretten Bilderdienst #283 raw",
+    "change_pct": null,
+    "thumb": "img/63038de6fea309b0.jpg"
+   },
+   {
+    "set": "Massary Zigarettenfabrik - Cigaretten Bilderdienst",
+    "median": 9.45,
+    "listings": 2,
+    "title": "1936 Cigaretten Bilderdienst Bilder Deutscher Geschichte Tobacco #94 1d0j",
+    "image": "https://i.ebayimg.com/images/g/SFIAAeSwgyhq8U~u/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336887797427?_skw=Massary+Zigarettenfabrik&hash=item4e7013d6b3:g:SFIAAeSwgyhq8U~u",
+    "card": "Massary Zigarettenfabrik - Cigaretten Bilderdienst #94 raw",
+    "change_pct": null,
+    "thumb": "img/6daa14a1d53e34e1.jpg"
+   },
+   {
+    "set": "Massary Zigarettenfabrik - Cigaretten Bilderdienst",
+    "median": 5.97,
+    "listings": 2,
+    "title": "1937 Cigaretten Bilderdienst Bunte Filmbilder Series 2 Marlene Dietrich #279 a8x",
+    "image": "https://i.ebayimg.com/images/g/VhQAAeSwSCFrBzQ-/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336916628518?_skw=Massary+Zigarettenfabrik&hash=item4e71cbc426:g:VhQAAeSwSCFrBzQ-",
+    "card": "Massary Zigarettenfabrik - Cigaretten Bilderdienst #279 raw",
+    "change_pct": null,
+    "thumb": "img/009213487677d5da.jpg"
+   }
+  ],
+  "Carreras - Film Stars": [
+   {
+    "set": "Carreras - Film Stars",
+    "median": 17.0,
+    "listings": 3,
+    "title": "Kay Francis 1935 Carreras Famous Film Stars Tobacco Card #40",
+    "image": "https://i.ebayimg.com/images/g/uvoAAeSwAi5o7pYJ/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/146895885459?_skw=Carreras+Tobacco&hash=item2233ad5493:g:uvoAAeSwAi5o7pYJ",
+    "card": "Carreras - Film Stars #40 raw",
+    "was": 4.99,
+    "change_pct": 240.7,
+    "thumb": "img/c992eef108c48916.jpg"
+   },
+   {
+    "set": "Carreras - Film Stars",
+    "median": 11.59,
+    "listings": 2,
+    "title": "Charles Laughton 1949 Carreras Turf Famous Film Stars Tobacco Card #1",
+    "image": "https://i.ebayimg.com/images/g/ZS4AAeSwjFhooMLq/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/197622470376?_skw=Carreras+Tobacco&hash=item2e033796e8:g:ZS4AAeSwjFhooMLq",
+    "card": "Carreras - Film Stars #1 raw",
+    "was": 3.91,
+    "change_pct": 196.4,
+    "thumb": "img/22c426f2ef907847.jpg"
+   },
+   {
+    "set": "Carreras - Film Stars",
+    "median": 22.48,
+    "listings": 2,
+    "title": "1949 Bing Crosby Carreras Famous Film Stars Turf Tobacco Card #28 CC47",
+    "image": "https://i.ebayimg.com/images/g/uVcAAeSwMcdqi5JV/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/206511499193?_skw=Carreras+Tobacco&hash=item30150b67b9:g:uVcAAeSwMcdqi5JV&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n9173Tu4G3dW%2BhXT%2BwRwNQywqSDYV4z2W70t1gvvs8ikOY7hRmTEHwugMdrrnJ954pfHEp8xTgFVo6gkUhhG0nsCR5TBUN0%2F6G9wJQN6HmR6WAhhXj1bIAwmRsxHUbs63DVyts7kdP0Usxov1SbpZOTfc%2BC6lDBnRwkoojlQ%2FCVgBof2XGh1xLEWY6RtDcs6SLj5eW1ipxMciSQKalVNKULetnVylTHgNT71u5SOP8iwEwjW9G6NkxXjlE0JpDDYj8c8x0bXqb5XVgHuRR0jy2bT8beSQuC1DtLW%2BrO327EQ%3D%3D",
+    "card": "Carreras - Film Stars #28 raw",
+    "was": 15.93,
+    "change_pct": 41.1,
+    "thumb": "img/b894f731022a1a8e.jpg"
+   }
+  ],
+  "Eckstein-Halpaus - Greats World History": [
+   {
+    "set": "Eckstein-Halpaus - Greats World History",
+    "median": 13.02,
+    "listings": 2,
+    "title": "1934 #104 Napoleon I Als Kaiser ECKSTEIN -HALPAUS- \"THE GREATS OF WORLD HISTORY\"",
+    "image": "https://i.ebayimg.com/images/g/pLcAAeSwCiZoAm1l/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/167463311202?_skw=Eckstein-Halpaus&hash=item26fd975762:g:pLcAAeSwCiZoAm1l",
+    "card": "Eckstein-Halpaus - Greats World History #104 raw",
+    "change_pct": null,
+    "thumb": "img/ab42d56a52792edb.jpg"
+   },
+   {
+    "set": "Eckstein-Halpaus - Greats World History",
+    "median": 9.71,
+    "listings": 2,
+    "title": "1934 Eckstein-Halpaus James Cook #93 - Greats of World History",
+    "image": "https://i.ebayimg.com/images/g/GOsAAOSw1-Fns8Zc/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/306941841608?_skw=Eckstein-Halpaus&hash=item477728d0c8:g:GOsAAOSw1-Fns8Zc",
+    "card": "Eckstein-Halpaus - Greats World History #93 raw",
+    "change_pct": null,
+    "thumb": "img/ec9780d3f94cdcbc.jpg"
+   },
+   {
+    "set": "Eckstein-Halpaus - Greats World History",
+    "median": 6.17,
+    "listings": 2,
+    "title": "1934 Eckstein Halpaus Greats of World History #59 The Philosopher Leibniz",
+    "image": "https://i.ebayimg.com/images/g/W2MAAeSw2CZrBMqm/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/117538756333?_skw=Eckstein-Halpaus&hash=item1b5ddb16ed:g:W2MAAeSw2CZrBMqm",
+    "card": "Eckstein-Halpaus - Greats World History #59 raw",
+    "change_pct": null,
+    "thumb": "img/a996ab04b0160607.jpg"
+   }
+  ],
+  "Philadelphia Gum - War Bulletin": [
+   {
+    "set": "Philadelphia Gum - War Bulletin",
+    "median": 6.2,
+    "listings": 2,
+    "title": "1965 Philadelphia Gum War Bulletin #47 Flaming Meatball",
+    "image": "https://i.ebayimg.com/images/g/Mh4AAeSwT4dqgit7/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/188803321533?_skw=Philadelphia+Gum&hash=item2bf58e0ebd:g:Mh4AAeSwT4dqgit7",
+    "card": "Philadelphia Gum - War Bulletin #47 raw",
+    "was": 3.25,
+    "change_pct": 90.8,
+    "thumb": "img/5945779c1419d46d.jpg"
+   },
+   {
+    "set": "Philadelphia Gum - War Bulletin",
+    "median": 38.0,
+    "listings": 3,
+    "title": "1965 Philadelphia Gum War Bulletin #25 Death in the Ruins",
+    "image": "https://i.ebayimg.com/images/g/rv4AAeSwLHhoe7Di/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/127249100561?_skw=Philadelphia+Gum&hash=item1da0a32f11:g:rv4AAeSwLHhoe7Di",
+    "card": "Philadelphia Gum - War Bulletin #25 raw",
+    "was": 23.35,
+    "change_pct": 62.7,
+    "thumb": "img/60654e357f9388df.jpg"
+   },
+   {
+    "set": "Philadelphia Gum - War Bulletin",
+    "median": 150.0,
+    "listings": 2,
+    "title": "1965 PHILADELPHIA GUM WAR BULLETIN CARD #1 HITLER'S NAZI BIRTHDAY PARADE",
+    "image": "https://i.ebayimg.com/images/g/Mq0AAeSwQIZq~1VN/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/377659744088?_skw=Philadelphia+Gum&hash=item57ee465f58:g:Mq0AAeSwQIZq~1VN",
+    "card": "Philadelphia Gum - War Bulletin #1 raw",
+    "change_pct": null,
+    "thumb": "img/370543514c6cbbc3.jpg"
+   }
+  ],
+  "Cigarettenfabrik Dresden - Bunten Filmbilder": [
+   {
+    "set": "Cigarettenfabrik Dresden - Bunten Filmbilder",
+    "median": 9.46,
+    "listings": 2,
+    "title": "1935 Bunten Filmbilder Tobacco Salem Back Joan Crawford #188 HOF 0f3",
+    "image": "https://i.ebayimg.com/images/g/DF4AAeSwsWpq4uG9/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/257822971178?_skw=Cigarettenfabrik+Dresden&hash=item3c0772552a:g:DF4AAeSwsWpq4uG9",
+    "card": "Cigarettenfabrik Dresden - Bunten Filmbilder #188 raw",
+    "change_pct": null,
+    "thumb": "img/cff0a1d9cfb5df90.jpg"
+   },
+   {
+    "set": "Cigarettenfabrik Dresden - Bunten Filmbilder",
+    "median": 5.14,
+    "listings": 2,
+    "title": "1935 Bunten Filmbilder Tobacco Bulgaria Back Kathe Von Nagy Kathe V Nagy #43 0w6",
+    "image": "https://i.ebayimg.com/images/g/mpMAAeSwnZFq3QF7/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237142296178?_skw=Cigarettenfabrik+Dresden&hash=item3736c84672:g:mpMAAeSwnZFq3QF7",
+    "card": "Cigarettenfabrik Dresden - Bunten Filmbilder #43 raw",
+    "change_pct": null,
+    "thumb": "img/9ef39c90f617652b.jpg"
+   },
+   {
+    "set": "Cigarettenfabrik Dresden - Bunten Filmbilder",
+    "median": 4.71,
+    "listings": 2,
+    "title": "1935 Bunten Filmbilder Tobacco Bulgaria Back Luise Ullrich #76 0w6",
+    "image": "https://i.ebayimg.com/images/g/bLsAAeSwZypq4uDV/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237150127107?_skw=Cigarettenfabrik+Dresden&hash=item37373fc403:g:bLsAAeSwZypq4uDV",
+    "card": "Cigarettenfabrik Dresden - Bunten Filmbilder #76 raw",
+    "change_pct": null,
+    "thumb": "img/1ed259d2224266ac.jpg"
+   }
+  ],
+  "O-Pee-Chee - Star Wars": [
+   {
+    "set": "O-Pee-Chee - Star Wars",
+    "median": 157.62,
+    "listings": 4,
+    "title": "1977 O-PEE-CHEE STAR WARS #5 PRINCESS LEIA ORGANA",
+    "image": "https://i.ebayimg.com/images/g/7IgAAeSwj1lq1E57/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/880111142128?_skw=O-Pee-Chee&hash=itemcceab644f0:g:7IgAAeSwj1lq1E57",
+    "card": "O-Pee-Chee - Star Wars #5 raw",
+    "was": 8.3,
+    "change_pct": 1799.0,
+    "thumb": "img/75c2018247cb30e6.jpg"
+   },
+   {
+    "set": "O-Pee-Chee - Star Wars",
+    "median": 7.99,
+    "listings": 3,
+    "title": "1977 O-Pee-Chee Star Wars Who Will Win The Final Star War? #52 5q7",
+    "image": "https://i.ebayimg.com/images/g/BsYAAeSwwQBrCSXK/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237210928135?_skw=O-Pee-Chee&hash=item373adf8407:g:BsYAAeSwwQBrCSXK",
+    "card": "O-Pee-Chee - Star Wars #52 raw",
+    "was": 4.33,
+    "change_pct": 84.5,
+    "thumb": "img/8a8ffc5f6715db2e.jpg"
+   },
+   {
+    "set": "O-Pee-Chee - Star Wars",
+    "median": 18.07,
+    "listings": 3,
+    "title": "1977 O-Pee-Chee Star Wars Princess Leia and See-Threepio #51 - VG tape residue",
+    "image": "https://i.ebayimg.com/images/g/-qIAAeSwOcBpNHbW/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/920136519874?_skw=O-Pee-Chee&hash=itemd63c6910c2:g:-qIAAeSwOcBpNHbW",
+    "card": "O-Pee-Chee - Star Wars #51 raw",
+    "was": 11.24,
+    "change_pct": 60.8,
+    "thumb": "img/ca5e5ac84999afe1.jpg"
+   }
+  ],
+  "Cigarettenfabrik Dresden - Goldfilm Constantin": [
+   {
+    "set": "Cigarettenfabrik Dresden - Goldfilm Constantin",
+    "median": 7.27,
+    "listings": 2,
+    "title": "1934 Goldfilm Series 1 Tobacco Constantin Back Douglas Fairbanks Sr #138 0f3",
+    "image": "https://i.ebayimg.com/images/g/eL0AAeSwlMFrBLAF/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237202157500?_skw=Cigarettenfabrik+Dresden&hash=item373a59afbc:g:eL0AAeSwlMFrBLAF",
+    "card": "Cigarettenfabrik Dresden - Goldfilm Constantin #138 raw",
+    "change_pct": null,
+    "thumb": "img/77069579ea59560d.jpg"
+   },
+   {
+    "set": "Cigarettenfabrik Dresden - Goldfilm Constantin",
+    "median": 6.85,
+    "listings": 2,
+    "title": "1934 Goldfilm Series 1 Tobacco Constantin Back Hans Stuwe #23 0f3",
+    "image": "https://i.ebayimg.com/images/g/PW4AAeSwyhVq3TNA/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237142542716?_skw=Cigarettenfabrik+Dresden&hash=item3736cc097c:g:PW4AAeSwyhVq3TNA",
+    "card": "Cigarettenfabrik Dresden - Goldfilm Constantin #23 raw",
+    "change_pct": null,
+    "thumb": "img/e88bd356a2befd1b.jpg"
+   },
+   {
+    "set": "Cigarettenfabrik Dresden - Goldfilm Constantin",
+    "median": 6.58,
+    "listings": 2,
+    "title": "1934 Goldfilm Series 1 Tobacco Constantin Back Claudette Colbert #143 0f3",
+    "image": "https://i.ebayimg.com/images/g/aWYAAeSwrJZq9Eqg/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336891879398?_skw=Cigarettenfabrik+Dresden&hash=item4e70521fe6:g:aWYAAeSwrJZq9Eqg",
+    "card": "Cigarettenfabrik Dresden - Goldfilm Constantin #143 raw",
+    "change_pct": null,
+    "thumb": "img/5b5abcc2b354a005.jpg"
+   }
+  ],
+  "Topps - Topps World": [
+   {
+    "set": "Topps - Topps World",
+    "median": 906.5,
+    "listings": 2,
+    "title": "1954 Topps World on Wheels PSA 9 #103 Ford School Bus 15389",
+    "image": "https://i.ebayimg.com/images/g/Iw8AAOSwnmRn9DpO/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/278188652013?_skw=Wheels&hash=item40c555f5ed:g:Iw8AAOSwnmRn9DpO",
+    "card": "Topps - Topps World #103 PSA 9",
+    "change_pct": null,
+    "thumb": "img/c15cc4a3ae87be60.jpg"
+   },
+   {
+    "set": "Topps - Topps World",
+    "median": 832.0,
+    "listings": 2,
+    "title": "1954 Topps World on Wheels PSA 9 #131 MG Mighty Midget",
+    "image": "https://i.ebayimg.com/images/g/pLUAAOSw9Ehn6vNJ/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/307067779802?_skw=Wheels&hash=item477eaa7ada:g:pLUAAOSw9Ehn6vNJ",
+    "card": "Topps - Topps World #131 PSA 9",
+    "change_pct": null,
+    "thumb": "img/850fbf1b25198ba9.jpg"
+   },
+   {
+    "set": "Topps - Topps World",
+    "median": 485.0,
+    "listings": 2,
+    "title": "1955 Topps World on Wheels #177 1955 Cadillac Eldorade PSA 7 Red Back  (6091)",
+    "image": "https://i.ebayimg.com/images/g/wR4AAOSwiaxkuBZf/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/134660322736?_skw=Wheels&hash=item1f5a6175b0:g:wR4AAOSwiaxkuBZf",
+    "card": "Topps - Topps World #177 PSA 7",
+    "change_pct": null,
+    "thumb": "img/7a9bdc334171267d.jpg"
+   }
+  ],
+  "Scanlens - Star Wars": [
+   {
+    "set": "Scanlens - Star Wars",
+    "median": 4687.49,
+    "listings": 2,
+    "title": "1977 STAR WARS SCANLENS #1 LUKE SKYWALKER PSA 3",
+    "image": "https://i.ebayimg.com/images/g/HS8AAeSwL75pNl7M/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/117412638943?_skw=Scanlens&hash=item1b5656b0df:g:HS8AAeSwL75pNl7M",
+    "card": "Scanlens - Star Wars #1 PSA 3",
+    "change_pct": null,
+    "thumb": "img/ca77845852c0cba9.jpg"
+   },
+   {
+    "set": "Scanlens - Star Wars",
+    "median": 2910.0,
+    "listings": 2,
+    "title": "1977 Scanlens Star Wars Space Pirate Han Solo #4  (PSA 7) (None Higher)",
+    "image": "https://i.ebayimg.com/images/g/v2cAAeSwPL5p69mr/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/117160994561?_skw=Scanlens&hash=item1b4756e701:g:v2cAAeSwPL5p69mr",
+    "card": "Scanlens - Star Wars #4 PSA 7",
+    "change_pct": null,
+    "thumb": "img/0208bcceffc0b383.jpg"
+   },
+   {
+    "set": "Scanlens - Star Wars",
+    "median": 425.0,
+    "listings": 3,
+    "title": "RARE 1977 Star Wars Scanlens #3 R2D2 Excellent",
+    "image": "https://i.ebayimg.com/images/g/ICAAAeSwmwpqvEg-/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/168742620293?_skw=Scanlens&hash=item2749d80c85:g:ICAAAeSwmwpqvEg-",
+    "card": "Scanlens - Star Wars #3 raw",
+    "change_pct": null,
+    "thumb": "img/ea9b4e430bf4d986.jpg"
+   }
+  ],
+  "Nu-Cards - Rock Roll": [
+   {
+    "set": "Nu-Cards - Rock Roll",
+    "median": 30.25,
+    "listings": 2,
+    "title": "1959 Nu-Cards Rock & Roll Paul Anka #1 0jk3",
+    "image": "https://i.ebayimg.com/images/g/2U0AAeSwVmtq3JDm/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336860722541?_skw=Nu-Cards&hash=item4e6e76b56d:g:2U0AAeSwVmtq3JDm",
+    "card": "Nu-Cards - Rock Roll #1 raw",
+    "was": 10.49,
+    "change_pct": 188.4,
+    "thumb": "img/a4cc7968945d35d2.jpg"
+   },
+   {
+    "set": "Nu-Cards - Rock Roll",
+    "median": 10.89,
+    "listings": 2,
+    "title": "1959 Nu-Cards Rock & Roll The Kingston Trio #55 0jk3",
+    "image": "https://i.ebayimg.com/images/g/-W8AAeSwU8pq8WmJ/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237172636659?_skw=Nu-Cards&hash=item3738973bf3:g:-W8AAeSwU8pq8WmJ",
+    "card": "Nu-Cards - Rock Roll #55 raw",
+    "was": 7.04,
+    "change_pct": 54.7,
+    "thumb": "img/0212576b8b429ce8.jpg"
+   },
+   {
+    "set": "Nu-Cards - Rock Roll",
+    "median": 109.5,
+    "listings": 2,
+    "title": "Ray Charles Rookie Card 1959 Nu Cards Rock & Roll Music #62 HOF Near Mint",
+    "image": "https://i.ebayimg.com/images/g/XvAAAeSwXiNqX9xv/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/800384999860?_skw=Nu-Cards&hash=itemba5aa9e1b4:g:XvAAAeSwXiNqX9xv",
+    "card": "Nu-Cards - Rock Roll #1959 raw",
+    "change_pct": null,
+    "thumb": "img/2071996254383019.jpg"
+   }
+  ],
+  "American Tobacco - Indian Chiefs": [
+   {
+    "set": "American Tobacco - Indian Chiefs",
+    "median": 60.0,
+    "listings": 2,
+    "title": "1930 British American Tobacco Indian Chiefs #34 Great War Chief HIGH GRADE!",
+    "image": "https://i.ebayimg.com/images/g/p7QAAeSw1URp6Ojs/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/188305085238?_skw=American+Tobacco&hash=item2bd7db9336:g:p7QAAeSw1URp6Ojs",
+    "card": "American Tobacco - Indian Chiefs #34 raw",
+    "was": 17.5,
+    "change_pct": 242.9,
+    "thumb": "img/d45e5ef78cb05db3.jpg"
+   },
+   {
+    "set": "American Tobacco - Indian Chiefs",
+    "median": 52.5,
+    "listings": 2,
+    "title": "1930 British American Tobacco Indian Chiefs #7 Grey Eagle HIGH GRADE!",
+    "image": "https://i.ebayimg.com/images/g/~eoAAeSwppNp6Old/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/188305085236?_skw=American+Tobacco&hash=item2bd7db9334:g:~eoAAeSwppNp6Old",
+    "card": "American Tobacco - Indian Chiefs #7 raw",
+    "was": 20.0,
+    "change_pct": 162.5,
+    "thumb": "img/1ed79d96c58f60c2.jpg"
+   },
+   {
+    "set": "American Tobacco - Indian Chiefs",
+    "median": 39.98,
+    "listings": 2,
+    "title": "1930 British American Tobacco Indian Chiefs #19 Bull Head HIGH GRADE!",
+    "image": "https://i.ebayimg.com/images/g/cIkAAeSwx-Bp6Ok7/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/188305085240?_skw=American+Tobacco&hash=item2bd7db9338:g:cIkAAeSwx-Bp6Ok7",
+    "card": "American Tobacco - Indian Chiefs #19 raw",
+    "was": 20.0,
+    "change_pct": 99.9,
+    "thumb": "img/f3bb70c9b965dfd4.jpg"
+   }
+  ],
+  "Exhibit Supply Co. - Exhibit Arcade": [
+   {
+    "set": "Exhibit Supply Co. - Exhibit Arcade",
+    "median": 6.0,
+    "listings": 4,
+    "title": "EXHIBIT CO. ARCADE ACTOR CARD 1910's ROBERT GORDON!! RARE CARD!!",
+    "image": "https://i.ebayimg.com/images/g/anUAAeSwyKBrB5mr/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/860177996169?_skw=Exhibits&hash=itemc8469a9989:g:anUAAeSwyKBrB5mr",
+    "card": "Exhibit Supply Co. - Exhibit Arcade #1910 raw",
+    "change_pct": null,
+    "thumb": "img/2ea840d7fe9991ba.jpg"
+   },
+   {
+    "set": "Exhibit Supply Co. - Exhibit Arcade",
+    "median": 4.0,
+    "listings": 47,
+    "title": "EXHIBIT ARCADE COWBOY CARD 1940's ROD CAMERON (B&W)!! GREAT CARD!!",
+    "image": "https://i.ebayimg.com/images/g/aS4AAeSwEalrB5lk/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/860177986628?_skw=Exhibits&hash=itemc8469a7444:g:aS4AAeSwEalrB5lk",
+    "card": "Exhibit Supply Co. - Exhibit Arcade #1940 raw",
+    "change_pct": null,
+    "thumb": "img/9f12287e8542e1ec.jpg"
+   },
+   {
+    "set": "Exhibit Supply Co. - Exhibit Arcade",
+    "median": 4.0,
+    "listings": 32,
+    "title": "EXHIBIT CO. ARCADE ACTOR CARD 1950's RORY CALHOUN!! RARE, POPULAR CARD!!",
+    "image": "https://i.ebayimg.com/images/g/woMAAeSwG55q3qIi/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/860178146215?_skw=Exhibits&hash=itemc8469ce3a7:g:woMAAeSwG55q3qIi",
+    "card": "Exhibit Supply Co. - Exhibit Arcade #1950 raw",
+    "change_pct": null,
+    "thumb": "img/6e0fe51384921b83.jpg"
+   }
+  ],
+  "Cavanders Ltd. - Camera Studies": [
+   {
+    "set": "Cavanders Ltd. - Camera Studies",
+    "median": 13.73,
+    "listings": 2,
+    "title": "1926 Cavanders Camera Studies Tobacco Small Springtime #41 0w6",
+    "image": "https://i.ebayimg.com/images/g/vPwAAeSwgfhq3EJu/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336860361306?_skw=Cavanders&hash=item4e6e71325a:g:vPwAAeSwgfhq3EJu",
+    "card": "Cavanders Ltd. - Camera Studies #41 raw",
+    "change_pct": null,
+    "thumb": "img/5c0ff179609f9193.jpg"
+   },
+   {
+    "set": "Cavanders Ltd. - Camera Studies",
+    "median": 9.44,
+    "listings": 3,
+    "title": "1926 Cavanders Camera Studies Tobacco Small Rushing Waters #22 0w6",
+    "image": "https://i.ebayimg.com/images/g/wcEAAeSwpdZq37-0/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237145730688?_skw=Cavanders&hash=item3736fcae80:g:wcEAAeSwpdZq37-0",
+    "card": "Cavanders Ltd. - Camera Studies #22 raw",
+    "change_pct": null,
+    "thumb": "img/1222a46b4b11ea78.jpg"
+   },
+   {
+    "set": "Cavanders Ltd. - Camera Studies",
+    "median": 9.44,
+    "listings": 3,
+    "title": "1926 Cavanders Camera Studies Tobacco Small Cockington Village #14 0w6",
+    "image": "https://i.ebayimg.com/images/g/yy4AAeSwm4FrBfzI/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237204804099?_skw=Cavanders&hash=item373a821203:g:yy4AAeSwm4FrBfzI",
+    "card": "Cavanders Ltd. - Camera Studies #14 raw",
+    "change_pct": null,
+    "thumb": "img/f29bbba624f0fdaa.jpg"
+   }
+  ],
+  "Eckstein-Halpaus - Grossen Der Weltgeschichte": [
+   {
+    "set": "Eckstein-Halpaus - Grossen Der Weltgeschichte",
+    "median": 129.99,
+    "listings": 2,
+    "title": "Leonardo Da Vinci - 1934 Eckstein-Halpaus Grossen Der Weltgeschichte #15  PSA 5",
+    "image": "https://i.ebayimg.com/images/g/wx0AAOSwZVxoVF1c/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/177209035337?_skw=Eckstein-Halpaus&hash=item29427b4a49:g:wx0AAOSwZVxoVF1c",
+    "card": "Eckstein-Halpaus - Grossen Der Weltgeschichte #15 PSA 5",
+    "change_pct": null,
+    "thumb": "img/b8bce11add09ce17.jpg"
+   },
+   {
+    "set": "Eckstein-Halpaus - Grossen Der Weltgeschichte",
+    "median": 125.0,
+    "listings": 2,
+    "title": "1934 Eckstein-Halpaus Die Grossen Der Weltgeschichte #42 Rembrandt PSA 4 VG EX",
+    "image": "https://i.ebayimg.com/images/g/7DsAAeSwLGlqrXl4/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/860005118663?_skw=Eckstein-Halpaus&hash=itemc83c4cb2c7:g:7DsAAeSwLGlqrXl4",
+    "card": "Eckstein-Halpaus - Grossen Der Weltgeschichte #42 PSA 4",
+    "change_pct": null,
+    "thumb": "img/68cc5f8ab1aa18a3.jpg"
+   },
+   {
+    "set": "Eckstein-Halpaus - Grossen Der Weltgeschichte",
+    "median": 111.8,
+    "listings": 5,
+    "title": "1934 Eckstein-Halpaus Die Grossen der Weltgeschichte George Washington #91 1u9k",
+    "image": "https://i.ebayimg.com/images/g/gmsAAeSwEPVrCSqB/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237210953690?_skw=Eckstein-Halpaus&hash=item373adfe7da:g:gmsAAeSwEPVrCSqB",
+    "card": "Eckstein-Halpaus - Grossen Der Weltgeschichte #91 raw",
+    "change_pct": null,
+    "thumb": "img/f8981bd869e178a5.jpg"
+   }
+  ],
+  "Imperial Tobacco - Motor Cars": [
+   {
+    "set": "Imperial Tobacco - Motor Cars",
+    "median": 9.64,
+    "listings": 2,
+    "title": "1924 Imperial Tobacco Canada Motor Cars Tobacco E50 Nash #3 z6d",
+    "image": "https://i.ebayimg.com/images/g/EnIAAeSwaBRrBgvA/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237204915193?_skw=Imperial+Tobacco+Canada&hash=item373a83c3f9:g:EnIAAeSwaBRrBgvA",
+    "card": "Imperial Tobacco - Motor Cars #3 raw",
+    "change_pct": null,
+    "thumb": "img/32ad0ed802904b60.jpg"
+   },
+   {
+    "set": "Imperial Tobacco - Motor Cars",
+    "median": 8.87,
+    "listings": 2,
+    "title": "1924 Imperial Tobacco Canada Motor Cars Tobacco E50 Studebaker #4 z6d",
+    "image": "https://i.ebayimg.com/images/g/osEAAeSwkYpq3sdg/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336863269636?_skw=Imperial+Tobacco+Canada&hash=item4e6e9d9304:g:osEAAeSwkYpq3sdg",
+    "card": "Imperial Tobacco - Motor Cars #4 raw",
+    "change_pct": null,
+    "thumb": "img/d6d5f93d0f597168.jpg"
+   },
+   {
+    "set": "Imperial Tobacco - Motor Cars",
+    "median": 6.58,
+    "listings": 2,
+    "title": "1924 Imperial Tobacco Canada Motor Cars Tobacco E50 Swift #25 z6d",
+    "image": "https://i.ebayimg.com/images/g/6QgAAeSwYCZrBgYu/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237204872034?_skw=Imperial+Tobacco+Canada&hash=item373a831b62:g:6QgAAeSwYCZrBgYu",
+    "card": "Imperial Tobacco - Motor Cars #25 raw",
+    "change_pct": null,
+    "thumb": "img/ae6e9f247e0cf726.jpg"
+   }
+  ],
+  "Gallaher - Screen Stage": [
+   {
+    "set": "Gallaher - Screen Stage",
+    "median": 10.97,
+    "listings": 4,
+    "title": "1935 Gallaher Stars of Screen & Stage #14 Ginger Rogers",
+    "image": "https://i.ebayimg.com/images/g/E0UAAeSwG8RplLsT/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/188068698014?_skw=Gallaher&hash=item2bc9c4979e:g:E0UAAeSwG8RplLsT",
+    "card": "Gallaher - Screen Stage #14 raw",
+    "was": 6.0,
+    "change_pct": 82.8,
+    "thumb": "img/fea8ab707581286d.jpg"
+   },
+   {
+    "set": "Gallaher - Screen Stage",
+    "median": 7.48,
+    "listings": 3,
+    "title": "1935 Gallaher Stars of Screen & Stage Green Back Thelma Todd #4 7xr",
+    "image": "https://i.ebayimg.com/images/g/ilgAAeSwxj1rBkDy/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237205288527?_skw=Gallaher&hash=item373a89764f:g:ilgAAeSwxj1rBkDy",
+    "card": "Gallaher - Screen Stage #4 raw",
+    "was": 4.47,
+    "change_pct": 67.3,
+    "thumb": "img/08527011d6be9215.jpg"
+   },
+   {
+    "set": "Gallaher - Screen Stage",
+    "median": 87.39,
+    "listings": 2,
+    "title": "1935 GALLAHER LTD. STARS OF SCREEN & STAGE #9 LAUREL AND HARDY PSA 7",
+    "image": "https://i.ebayimg.com/images/g/37IAAeSwBP1qQSyu/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/307030374011?_skw=Gallaher&hash=item477c6fb67b:g:37IAAeSwBP1qQSyu",
+    "card": "Gallaher - Screen Stage #9 PSA 7",
+    "change_pct": null,
+    "thumb": "img/7036c6401ecaf713.jpg"
+   }
+  ],
+  "Kinney Bros. - Sweet Caporal": [
+   {
+    "set": "Kinney Bros. - Sweet Caporal",
+    "median": 28.48,
+    "listings": 2,
+    "title": "1901 Kinney Brothers \u2013 Sweet Caporal Actresses (T176) Unnamed Actress Image #1",
+    "image": "https://i.ebayimg.com/images/g/A0MAAeSwlklpUqb4/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/297888249256?_skw=Kinney+Brothers+Tobacco&hash=item455b85f5a8:g:A0MAAeSwlklpUqb4",
+    "card": "Kinney Bros. - Sweet Caporal #1 raw",
+    "change_pct": null,
+    "thumb": "img/4a0d6ef0172df222.jpg"
+   },
+   {
+    "set": "Kinney Bros. - Sweet Caporal",
+    "median": 10.88,
+    "listings": 2,
+    "title": "1901 Kinney Brothers \u2013 Sweet Caporal Actresses (T176) Unnamed Actress Image #4",
+    "image": "https://i.ebayimg.com/images/g/Kp0AAeSw3QdpUqb7/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/306683024405?_skw=Kinney+Brothers+Tobacco&hash=item4767bb9415:g:Kp0AAeSw3QdpUqb7",
+    "card": "Kinney Bros. - Sweet Caporal #4 raw",
+    "change_pct": null,
+    "thumb": "img/2a1f182bf2725a10.jpg"
+   }
+  ],
+  "Ed-U-Cards - Green Hornet Playing": [
+   {
+    "set": "Ed-U-Cards - Green Hornet Playing",
+    "median": 8.3,
+    "listings": 3,
+    "title": "1966 Ed-U-Cards Green Hornet Playing Cards Green Hornet Kato #4C 0a6",
+    "image": "https://i.ebayimg.com/images/g/-sUAAeSw-Khq3Xok/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336861827612?_skw=Ed-U-Cards&hash=item4e6e87921c:g:-sUAAeSw-Khq3Xok",
+    "card": "Ed-U-Cards - Green Hornet Playing #4c raw",
+    "change_pct": null,
+    "thumb": "img/7bebe9514fc1a8df.jpg"
+   },
+   {
+    "set": "Ed-U-Cards - Green Hornet Playing",
+    "median": 8.29,
+    "listings": 2,
+    "title": "1966 Ed-U-Cards Green Hornet Playing Cards Green Hornet #7C 0f4i",
+    "image": "https://i.ebayimg.com/images/g/G1wAAeSwcOFq3Uut/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/257816109327?_skw=Ed-U-Cards&hash=item3c0709a10f:g:G1wAAeSwcOFq3Uut",
+    "card": "Ed-U-Cards - Green Hornet Playing #7c raw",
+    "change_pct": null,
+    "thumb": "img/873c6e497a8f4524.jpg"
+   },
+   {
+    "set": "Ed-U-Cards - Green Hornet Playing",
+    "median": 6.87,
+    "listings": 4,
+    "title": "1966 Ed-U-Cards Green Hornet Playing Cards Kato #6D 0a6",
+    "image": "https://i.ebayimg.com/images/g/XbIAAeSw6dVq36oJ/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/257819111380?_skw=Ed-U-Cards&hash=item3c07376fd4:g:XbIAAeSw6dVq36oJ",
+    "card": "Ed-U-Cards - Green Hornet Playing #6d raw",
+    "change_pct": null,
+    "thumb": "img/f548841de69ee07e.jpg"
+   }
+  ],
+  "Parkhurst - Time Cars": [
+   {
+    "set": "Parkhurst - Time Cars",
+    "median": 123.03,
+    "listings": 2,
+    "title": "1959 Parkhurst Old Time Cars 1916 Marmon 34 #50 PSA 8 0ad",
+    "image": "https://i.ebayimg.com/images/g/-nUAAeSw0SprBXGK/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/257869478417?_skw=Parkhurst&hash=item3c0a37fa11:g:-nUAAeSw0SprBXGK",
+    "card": "Parkhurst - Time Cars #50 PSA 8",
+    "change_pct": null,
+    "thumb": "img/06d93b52be386267.jpg"
+   },
+   {
+    "set": "Parkhurst - Time Cars",
+    "median": 9.46,
+    "listings": 2,
+    "title": "1959 Parkhurst Old Time Cars 1910 F-W-D #58 0q3",
+    "image": "https://i.ebayimg.com/images/g/qcUAAeSw-IxrC3C0/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336921451540?_skw=Parkhurst&hash=item4e72155c14:g:qcUAAeSw-IxrC3C0",
+    "card": "Parkhurst - Time Cars #58 raw",
+    "change_pct": null,
+    "thumb": "img/d8314b39b0bbd1b5.jpg"
+   },
+   {
+    "set": "Parkhurst - Time Cars",
+    "median": 4.08,
+    "listings": 2,
+    "title": "1959 Parkhurst Old Time Cars 1915 Studebaker #46 1ct0",
+    "image": "https://i.ebayimg.com/images/g/zbcAAeSwxX1q44sB/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336869258071?_skw=Parkhurst&hash=item4e6ef8f357:g:zbcAAeSwxX1q44sB",
+    "card": "Parkhurst - Time Cars #46 raw",
+    "change_pct": null,
+    "thumb": "img/57cdef5658bc6855.jpg"
+   }
+  ],
+  "Eckstein-Halpaus - Die Tanzbuhnen Der Welt": [
+   {
+    "set": "Eckstein-Halpaus - Die Tanzbuhnen Der Welt",
+    "median": 3.7,
+    "listings": 2,
+    "title": "1934 Eckstein-Halpaus Die Tanzbuhnen der Welt Tobacco Liesel Pink-Pank #52 0w6",
+    "image": "https://i.ebayimg.com/images/g/lusAAeSwpBlrBYmh/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237203749621?_skw=Eckstein-Halpaus&hash=item373a71faf5:g:lusAAeSwpBlrBYmh",
+    "card": "Eckstein-Halpaus - Die Tanzbuhnen Der Welt #52 raw",
+    "change_pct": null,
+    "thumb": "img/c612543f2349a60a.jpg"
+   },
+   {
+    "set": "Eckstein-Halpaus - Die Tanzbuhnen Der Welt",
+    "median": 3.7,
+    "listings": 2,
+    "title": "1934 Eckstein-Halpaus Die Tanzbuhnen der Welt Tobacco Elfriede Scheurer #38 0w6",
+    "image": "https://i.ebayimg.com/images/g/460AAeSwcJZrBYmV/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237203748485?_skw=Eckstein-Halpaus&hash=item373a71f685:g:460AAeSwcJZrBYmV",
+    "card": "Eckstein-Halpaus - Die Tanzbuhnen Der Welt #38 raw",
+    "change_pct": null,
+    "thumb": "img/9480bb9a167df29f.jpg"
+   },
+   {
+    "set": "Eckstein-Halpaus - Die Tanzbuhnen Der Welt",
+    "median": 3.7,
+    "listings": 2,
+    "title": "1934 Eckstein-Halpaus Die Tanzbuhnen der Welt Tobacco Eva Lindstrom #55 0w6",
+    "image": "https://i.ebayimg.com/images/g/8CQAAeSw8T9rBYmd/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237203749308?_skw=Eckstein-Halpaus&hash=item373a71f9bc:g:8CQAAeSw8T9rBYmd",
+    "card": "Eckstein-Halpaus - Die Tanzbuhnen Der Welt #55 raw",
+    "change_pct": null,
+    "thumb": "img/021212562d00ce96.jpg"
+   }
+  ],
+  "Red Man - Indian Chiefs": [
+   {
+    "set": "Red Man - Indian Chiefs",
+    "median": 32.5,
+    "listings": 2,
+    "title": "1954 Red Man American Indian Chiefs T129 #37 Sitting Bull Poor Condition",
+    "image": "https://i.ebayimg.com/images/g/k00AAeSwwalq4oe4/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237149634689?_skw=Red+Man&hash=item3737384081:g:k00AAeSwwalq4oe4",
+    "card": "Red Man - Indian Chiefs #37 raw",
+    "change_pct": null,
+    "thumb": "img/598bd36c226aaa1d.jpg"
+   },
+   {
+    "set": "Red Man - Indian Chiefs",
+    "median": 26.0,
+    "listings": 2,
+    "title": "AMERICAN INDIAN CHIEFS No. 7 JOHN YELLOW FLOWER - RED MAN 1954 T129",
+    "image": "https://i.ebayimg.com/images/g/wo0AAeSwFMVqo2vf/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/800697027011?_skw=Red+Man&hash=itemba6d4309c3:g:wo0AAeSwFMVqo2vf",
+    "card": "Red Man - Indian Chiefs #7 raw",
+    "change_pct": null,
+    "thumb": "img/0396a1d9a1bd8373.jpg"
+   },
+   {
+    "set": "Red Man - Indian Chiefs",
+    "median": 19.95,
+    "listings": 3,
+    "title": "1954 Red Man American Indian Chiefs T129 #22 Many Horns",
+    "image": "https://i.ebayimg.com/images/g/h~AAAeSwfh1qs0~E/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/318909713541?_skw=Red+Man&hash=item4a40800c85:g:h~AAAeSwfh1qs0~E",
+    "card": "Red Man - Indian Chiefs #22 raw",
+    "change_pct": null,
+    "thumb": "img/12d1bedefae3bad9.jpg"
+   }
+  ],
+  "Garb\u00e1ty - Garbaty Kurmark Moderne Schonheitsgalerie": [
+   {
+    "set": "Garb\u00e1ty - Garbaty Kurmark Moderne Schonheitsgalerie",
+    "median": 26.1,
+    "listings": 2,
+    "title": "1934 Garbaty Kurmark Moderne Schonheitsgalerie Tobacco Meg Lemonnier #105 0f8",
+    "image": "https://i.ebayimg.com/images/g/~1sAAeSwX9pq9Q-P/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237178085652?_skw=Garb%C3%A1ty&hash=item3738ea6114:g:~1sAAeSwX9pq9Q-P",
+    "card": "Garb\u00e1ty - Garbaty Kurmark Moderne Schonheitsgalerie #105 raw",
+    "change_pct": null,
+    "thumb": "img/fbc1739a2873e742.jpg"
+   },
+   {
+    "set": "Garb\u00e1ty - Garbaty Kurmark Moderne Schonheitsgalerie",
+    "median": 6.91,
+    "listings": 2,
+    "title": "1934 Garbaty Kurmark Moderne Schonheitsgalerie Tobacco Gertrud O #248 13j3",
+    "image": "https://i.ebayimg.com/images/g/YnYAAeSwvG9q9Nqt/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/257847913469?_skw=Garb%C3%A1ty&hash=item3c08eeebfd:g:YnYAAeSwvG9q9Nqt",
+    "card": "Garb\u00e1ty - Garbaty Kurmark Moderne Schonheitsgalerie #248 raw",
+    "change_pct": null,
+    "thumb": "img/2f615b286130a5b9.jpg"
+   },
+   {
+    "set": "Garb\u00e1ty - Garbaty Kurmark Moderne Schonheitsgalerie",
+    "median": 6.24,
+    "listings": 2,
+    "title": "1934 Garbaty Kurmark Moderne Schonheitsgalerie Tobacco Myriam H #270 0f8",
+    "image": "https://i.ebayimg.com/images/g/Q~MAAeSwE41q9RT-/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237178122373?_skw=Garb%C3%A1ty&hash=item3738eaf085:g:Q~MAAeSwE41q9RT-",
+    "card": "Garb\u00e1ty - Garbaty Kurmark Moderne Schonheitsgalerie #270 raw",
+    "change_pct": null,
+    "thumb": "img/c651390f8a8238fb.jpg"
+   }
+  ],
+  "Garb\u00e1ty - Garbaty Film": [
+   {
+    "set": "Garb\u00e1ty - Garbaty Film",
+    "median": 254.0,
+    "listings": 2,
+    "title": "1934 GARBATY FILM STARS  #70  GRETL THEIMER  NM+  SERIES 1  TOBACCO CARD",
+    "image": "https://i.ebayimg.com/images/g/tHkAAOSwrHNmongQ/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/236794721592?_skw=Garb%C3%A1ty&hash=item372210b538:g:tHkAAOSwrHNmongQ",
+    "card": "Garb\u00e1ty - Garbaty Film #70 raw",
+    "change_pct": null,
+    "thumb": "img/e07a27a769f71b23.jpg"
+   },
+   {
+    "set": "Garb\u00e1ty - Garbaty Film",
+    "median": 8.0,
+    "listings": 2,
+    "title": "1937 GARBATY FILM STARS  #56  ANNY ONDRA  NM  PASSION CIGARETTES  RARE SET",
+    "image": "https://i.ebayimg.com/images/g/wYEAAOSwfwNmiG00/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/236812965006?_skw=Garb%C3%A1ty&hash=item372327148e:g:wYEAAOSwfwNmiG00",
+    "card": "Garb\u00e1ty - Garbaty Film #56 raw",
+    "change_pct": null,
+    "thumb": "img/6b4496c3f1f47d5c.jpg"
+   },
+   {
+    "set": "Garb\u00e1ty - Garbaty Film",
+    "median": 7.5,
+    "listings": 2,
+    "title": "1934 GARBATY FILM STARS  #221  CARMEN SORIANO  NM/MT+  SERIES 1  TOBACCO CARD",
+    "image": "https://i.ebayimg.com/images/g/dTMAAOSw9CpjMdmd/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/267666019101?_skw=Garb%C3%A1ty&hash=item3e5223531d:g:dTMAAOSw9CpjMdmd",
+    "card": "Garb\u00e1ty - Garbaty Film #221 raw",
+    "change_pct": null,
+    "thumb": "img/573f201dd23ad15d.jpg"
+   }
+  ],
+  "Ed-U-Cards - Cowboys Indians": [
+   {
+    "set": "Ed-U-Cards - Cowboys Indians",
+    "median": 9.16,
+    "listings": 2,
+    "title": "1967 Ed-U-Cards Cowboys and Indians Mini Roundup Time #12 0b6",
+    "image": "https://i.ebayimg.com/images/g/nyMAAeSwzKtq7s-w/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/257839959721?_skw=Ed-U-Cards&hash=item3c08758ea9:g:nyMAAeSwzKtq7s-w",
+    "card": "Ed-U-Cards - Cowboys Indians #12 raw",
+    "was": 3.7,
+    "change_pct": 147.6,
+    "thumb": "img/a7da248bbbdd5f03.jpg"
+   },
+   {
+    "set": "Ed-U-Cards - Cowboys Indians",
+    "median": 10.89,
+    "listings": 2,
+    "title": "1967 Ed-U-Cards Cowboys and Indians Mini Old-Timer #11 0kb5",
+    "image": "https://i.ebayimg.com/images/g/wvcAAeSwtzFrCDiT/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336918076548?_skw=Ed-U-Cards&hash=item4e71e1dc84:g:wvcAAeSwtzFrCDiT",
+    "card": "Ed-U-Cards - Cowboys Indians #11 raw",
+    "change_pct": null,
+    "thumb": "img/9d246a324726a6b8.jpg"
+   },
+   {
+    "set": "Ed-U-Cards - Cowboys Indians",
+    "median": 10.32,
+    "listings": 2,
+    "title": "1967 Ed-U-Cards Cowboys and Indians Mini Peace Sign #23 05ng",
+    "image": "https://i.ebayimg.com/images/g/IMQAAeSwE6xrCDiW/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336918076555?_skw=Ed-U-Cards&hash=item4e71e1dc8b:g:IMQAAeSwE6xrCDiW",
+    "card": "Ed-U-Cards - Cowboys Indians #23 raw",
+    "change_pct": null,
+    "thumb": "img/4ddf3087ca09fa6d.jpg"
+   }
+  ],
+  "Ed-U-Cards - Book Knowledge Flash": [
+   {
+    "set": "Ed-U-Cards - Book Knowledge Flash",
+    "median": 22.24,
+    "listings": 2,
+    "title": "Vtg 1960 ED-U Cards Marie Curie #14 - The Book Of Knowledge Flash Cards",
+    "image": "https://i.ebayimg.com/images/g/N9kAAOSwdVFmaeHU/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/335437637369?_skw=Ed-U-Cards&hash=item4e19a426f9:g:N9kAAOSwdVFmaeHU",
+    "card": "Ed-U-Cards - Book Knowledge Flash #14 raw",
+    "change_pct": null,
+    "thumb": "img/32b03cb42a9318fd.jpg"
+   },
+   {
+    "set": "Ed-U-Cards - Book Knowledge Flash",
+    "median": 12.74,
+    "listings": 2,
+    "title": "Geoffrey Chaucer #12 1960 Ed-U-Cards Book Of Knowledge Flash Card ",
+    "image": "https://i.ebayimg.com/images/g/eOQAAOSw60thyhxb/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/203767337614?_skw=Ed-U-Cards&hash=item2f717ad28e:g:eOQAAOSw60thyhxb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mHIwBSgV0TM5OFV445v1Cd01U%2F%2BOfTodQs4OH4j9Gd5tPHI3Uv61oc9KBGUyhQsBNZaTRfBq6SkQ92GWKneH21NwmgTr0NSEicsn7Q22GCJNbUbCwiwb7nQmvMn4DYhVEGJGEXXHvnNpltwFobkDJNFDc3ukprzqX2RCVaC0J0Kw%2FdHeZh%2BGkj0bvb1aiE2AIY8tJqalY7V1naSSLbIixbLCffV9HgZo87p2QwP5SaE%2FdvfxHvZgF5xIekB%2F7p2gzFcltwoizc59RhfB492O57",
+    "card": "Ed-U-Cards - Book Knowledge Flash #12 raw",
+    "change_pct": null,
+    "thumb": "img/fc912ea051419339.jpg"
+   },
+   {
+    "set": "Ed-U-Cards - Book Knowledge Flash",
+    "median": 12.74,
+    "listings": 2,
+    "title": "Aristotle #4 1960 Ed-U-Cards Book Of Knowledge Flash Card ",
+    "image": "https://i.ebayimg.com/images/g/vB0AAOSwYLRhxM~D/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/203763582233?_skw=Ed-U-Cards&hash=item2f71418519:g:vB0AAOSwYLRhxM~D&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nJZ%2BeX8%2FYFwbwagvnKRf3omBnRGLyiuW1e69o8YboKmGxK9SyNmEQ5CZ56xMAH5ztNmyETOjDjcwtZ8jfcpPP1YP9r7niBArNpPf7qTQng%2Bk4S8idM9GOTXXHNp9abVeMCv7muXeHYcSUzLa1sl8YVRYN4rlIXZYwAENtsMUQWdaUcfpnMzAzjrIe4bEXtEG5ACwlVaxcAVSbRaU5GCDD5W6DFIJRelec1gsg4cI%2BfjEfpxeZOp3jiZH%2BiKDnc9Nj5MMqp3qHcIoT%2FXU0lbVi6",
+    "card": "Ed-U-Cards - Book Knowledge Flash #4 raw",
+    "change_pct": null,
+    "thumb": "img/0a5e5a3620e65e50.jpg"
+   }
+  ],
+  "Cavanders Ltd. - Army Club Peeps Into": [
+   {
+    "set": "Cavanders Ltd. - Army Club Peeps Into",
+    "median": 8.3,
+    "listings": 2,
+    "title": "1930 Cavanders Army Club Peeps into Prehistoric Times Tobacco Small Right #3 1i3",
+    "image": "https://i.ebayimg.com/images/g/~0EAAeSwkElq8LAH/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336887093207?_skw=Cavanders&hash=item4e700917d7:g:~0EAAeSwkElq8LAH",
+    "card": "Cavanders Ltd. - Army Club Peeps Into #3 raw",
+    "change_pct": null,
+    "thumb": "img/e911b56415868d3b.jpg"
+   },
+   {
+    "set": "Cavanders Ltd. - Army Club Peeps Into",
+    "median": 4.28,
+    "listings": 3,
+    "title": "1930 Cavanders Army Club Peeps into Prehistoric Times Tobacco Large Left #6 7eo",
+    "image": "https://i.ebayimg.com/images/g/QaMAAeSw4TFq7fb4/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/257838779605?_skw=Cavanders&hash=item3c08638cd5:g:QaMAAeSw4TFq7fb4",
+    "card": "Cavanders Ltd. - Army Club Peeps Into #6 raw",
+    "change_pct": null,
+    "thumb": "img/7c2626194dd7fc88.jpg"
+   },
+   {
+    "set": "Cavanders Ltd. - Army Club Peeps Into",
+    "median": 3.99,
+    "listings": 4,
+    "title": "1929 Cavanders Army Club Peeps into Many Lands Series 3 Tobacco #2R 0f8",
+    "image": "https://i.ebayimg.com/images/g/1ycAAeSwuwNrBL6c/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336913094369?_skw=Cavanders&hash=item4e7195d6e1:g:1ycAAeSwuwNrBL6c",
+    "card": "Cavanders Ltd. - Army Club Peeps Into #2r raw",
+    "change_pct": null,
+    "thumb": "img/56581f78d8b94e8c.jpg"
+   }
+  ],
+  "Carreras - Film Favourites": [
+   {
+    "set": "Carreras - Film Favourites",
+    "median": 12.5,
+    "listings": 6,
+    "title": "1938 Carreras Film Favourites Tobacco Bing Crosby #29 0d6c",
+    "image": "https://i.ebayimg.com/images/g/LwQAAeSw1f5q6Pfb/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237158575089?_skw=Carreras+Tobacco&hash=item3737c0abf1:g:LwQAAeSw1f5q6Pfb",
+    "card": "Carreras - Film Favourites #29 raw",
+    "change_pct": null,
+    "thumb": "img/4052c7081cd2a095.jpg"
+   },
+   {
+    "set": "Carreras - Film Favourites",
+    "median": 11.06,
+    "listings": 2,
+    "title": "1938 Carreras Film Favourites Tobacco Bette Davis #47 1e19",
+    "image": "https://i.ebayimg.com/images/g/dhcAAeSwAg9rCIsw/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237209778060?_skw=Carreras+Tobacco&hash=item373acdf78c:g:dhcAAeSwAg9rCIsw",
+    "card": "Carreras - Film Favourites #47 raw",
+    "change_pct": null,
+    "thumb": "img/5874b788777072b3.jpg"
+   },
+   {
+    "set": "Carreras - Film Favourites",
+    "median": 5.99,
+    "listings": 2,
+    "title": "Ida Lupino 1938 Carreras Film Favourites Tobacco Card #39",
+    "image": "https://i.ebayimg.com/images/g/CskAAOSwPgJoKhm1/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/197444200829?_skw=Carreras+Tobacco&hash=item2df897697d:g:CskAAOSwPgJoKhm1",
+    "card": "Carreras - Film Favourites #39 raw",
+    "change_pct": null,
+    "thumb": "img/bf4fb67ce9f4197d.jpg"
+   }
+  ],
+  "Imperial Tobacco - Itc Canadian History": [
+   {
+    "set": "Imperial Tobacco - Itc Canadian History",
+    "median": 9.46,
+    "listings": 2,
+    "title": "1926 ITC of Canada Canadian History Series Tobacco #1 sy3",
+    "image": "https://i.ebayimg.com/images/g/8SEAAeSwpo1rCQZb/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237210677318?_skw=Imperial+Tobacco+Canada&hash=item373adbb046:g:8SEAAeSwpo1rCQZb",
+    "card": "Imperial Tobacco - Itc Canadian History #1 raw",
+    "change_pct": null,
+    "thumb": "img/3918974eef776b64.jpg"
+   },
+   {
+    "set": "Imperial Tobacco - Itc Canadian History",
+    "median": 9.46,
+    "listings": 2,
+    "title": "1926 ITC of Canada Canadian History Series Tobacco #8 sy3",
+    "image": "https://i.ebayimg.com/images/g/EiUAAeSwfAVrCQZa/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/257874536140?_skw=Imperial+Tobacco+Canada&hash=item3c0a8526cc:g:EiUAAeSwfAVrCQZa",
+    "card": "Imperial Tobacco - Itc Canadian History #8 raw",
+    "change_pct": null,
+    "thumb": "img/904341cd52f34a3d.jpg"
+   },
+   {
+    "set": "Imperial Tobacco - Itc Canadian History",
+    "median": 9.46,
+    "listings": 2,
+    "title": "1926 - 1930 ITC of Canada Canadian History Series C5 Tobacco #27 sy3",
+    "image": "https://i.ebayimg.com/images/g/cKMAAeSwhh9rCQfw/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336919133401?_skw=Imperial+Tobacco+Canada&hash=item4e71f1fcd9:g:cKMAAeSwhh9rCQfw",
+    "card": "Imperial Tobacco - Itc Canadian History #27 raw",
+    "change_pct": null,
+    "thumb": "img/ce0e348b8ff5b629.jpg"
+   }
+  ],
+  "Parkhurst - Frontier Days": [
+   {
+    "set": "Parkhurst - Frontier Days",
+    "median": 84.97,
+    "listings": 2,
+    "title": "1956 Parkhurst Frontier Days SAM HOUSTON #68 PSA 6 EX-MT",
+    "image": "https://i.ebayimg.com/images/g/pkcAAOSwDKdlsrfj/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/196210068493?_skw=Parkhurst&hash=item2daf080c0d:g:pkcAAOSwDKdlsrfj",
+    "card": "Parkhurst - Frontier Days #68 PSA 6",
+    "change_pct": null,
+    "thumb": "img/e16e9b981a53f1e5.jpg"
+   },
+   {
+    "set": "Parkhurst - Frontier Days",
+    "median": 9.95,
+    "listings": 3,
+    "title": "V339-5 Parkhurst, Frontier Days, 1956, #84  Annie Oakley",
+    "image": "https://i.ebayimg.com/images/g/kwAAAOSwRQ5lFcdg/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/314856792748?_skw=Parkhurst&hash=item494eed62ac:g:kwAAAOSwRQ5lFcdg",
+    "card": "Parkhurst - Frontier Days #84 raw",
+    "change_pct": null,
+    "thumb": "img/1653330bca50d9ea.jpg"
+   },
+   {
+    "set": "Parkhurst - Frontier Days",
+    "median": 3.71,
+    "listings": 2,
+    "title": "1955 Parkhurst Frontier Days Jail Break #39 d8k",
+    "image": "https://i.ebayimg.com/images/g/vagAAeSw-7Bq6CnN/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336874541115?_skw=Parkhurst&hash=item4e6f49903b:g:vagAAeSw-7Bq6CnN",
+    "card": "Parkhurst - Frontier Days #39 raw",
+    "change_pct": null,
+    "thumb": "img/d5833d5c5fef21a2.jpg"
+   }
+  ],
+  "Nu-Cards - Horror Monsters": [
+   {
+    "set": "Nu-Cards - Horror Monsters",
+    "median": 17.52,
+    "listings": 2,
+    "title": "1961 Nu-Cards Horror Monsters Series 2 This is No Place for Second Best #116 4g8",
+    "image": "https://i.ebayimg.com/images/g/FwYAAeSwwnNq3unJ/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336863416735?_skw=Nu-Cards&hash=item4e6e9fd19f:g:FwYAAeSwwnNq3unJ",
+    "card": "Nu-Cards - Horror Monsters #116 raw",
+    "change_pct": null,
+    "thumb": "img/4f5e6bd224014cbf.jpg"
+   },
+   {
+    "set": "Nu-Cards - Horror Monsters",
+    "median": 14.36,
+    "listings": 2,
+    "title": "1961 Nu-Cards Horror Monsters Series 2 The Return Of The Vampire #105 0mx5",
+    "image": "https://i.ebayimg.com/images/g/MkcAAeSwmaNq73Dr/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336885750224?_skw=Nu-Cards&hash=item4e6ff499d0:g:MkcAAeSwmaNq73Dr",
+    "card": "Nu-Cards - Horror Monsters #105 raw",
+    "change_pct": null,
+    "thumb": "img/e84649535f8921a8.jpg"
+   },
+   {
+    "set": "Nu-Cards - Horror Monsters",
+    "median": 11.12,
+    "listings": 3,
+    "title": "1961 Nu-Cards Horror Monsters Series 2 The Giant Behemoth #75 0w6",
+    "image": "https://i.ebayimg.com/images/g/6RwAAeSwlfprBdGs/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/237204395629?_skw=Nu-Cards&hash=item373a7bd66d:g:6RwAAeSwlfprBdGs",
+    "card": "Nu-Cards - Horror Monsters #75 raw",
+    "change_pct": null,
+    "thumb": "img/a8bed8e40a247b14.jpg"
+   }
+  ],
+  "Godfrey Phillips - Ships That Have History": [
+   {
+    "set": "Godfrey Phillips - Ships That Have History",
+    "median": 7.87,
+    "listings": 2,
+    "title": "1938 Godfrey Phillips Ships That Have Made History #1 An Egyptian Ship",
+    "image": "https://i.ebayimg.com/images/g/R10AAeSwCZFrAiCc/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/336909683034?_skw=Godfrey+Phillips&hash=item4e7161c95a:g:R10AAeSwCZFrAiCc",
+    "card": "Godfrey Phillips - Ships That Have History #1 raw",
+    "was": 3.99,
+    "change_pct": 97.2,
+    "thumb": "img/ce060f8dc3551d58.jpg"
+   },
+   {
+    "set": "Godfrey Phillips - Ships That Have History",
+    "median": 6.25,
+    "listings": 4,
+    "title": "1938 Godfrey Phillips Ships That Have Made History - #11 The Ark Royal",
+    "image": "https://i.ebayimg.com/images/g/YccAAeSwDtpqy9Mx/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/168785890766?_skw=Godfrey+Phillips&hash=item274c6c4dce:g:YccAAeSwDtpqy9Mx",
+    "card": "Godfrey Phillips - Ships That Have History #11 raw",
+    "was": 4.5,
+    "change_pct": 38.9,
+    "thumb": "img/ef3457ec4f7bad07.jpg"
+   },
+   {
+    "set": "Godfrey Phillips - Ships That Have History",
+    "median": 69.36,
+    "listings": 2,
+    "title": "1938 Godfrey Phillips Ships That Have Made History  The Titanic #31 Of Series 36",
+    "image": "https://i.ebayimg.com/images/g/C2MAAeSw~pNpmHsL/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/117547633581?_skw=Godfrey+Phillips&hash=item1b5e628bad:g:C2MAAeSw~pNpmHsL",
+    "card": "Godfrey Phillips - Ships That Have History #31 raw",
+    "change_pct": null,
+    "thumb": "img/c931ce7be6cd3342.jpg"
+   }
+  ],
+  "Parkhurst - Ripley'S Believe It Not": [
+   {
+    "set": "Parkhurst - Ripley'S Believe It Not",
+    "median": 15.91,
+    "listings": 2,
+    "title": "1951 Parkhurst Ltd (Canada) RIPLEY'S BELIEVE IT OR NOT! -#19 THE SUN SHINES",
+    "image": "https://i.ebayimg.com/images/g/JAAAAeSwXeFqgz1v/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/137632377267?_skw=Parkhurst&hash=item200b8769b3:g:JAAAAeSwXeFqgz1v",
+    "card": "Parkhurst - Ripley'S Believe It Not #19 raw",
+    "change_pct": null,
+    "thumb": "img/d652956aeffa30e9.jpg"
+   },
+   {
+    "set": "Parkhurst - Ripley'S Believe It Not",
+    "median": 15.91,
+    "listings": 2,
+    "title": "1951 Parkhurst Ltd (Canada) RIPLEY'S BELIEVE IT OR NOT! -#20 LAMBERT SIMNEL",
+    "image": "https://i.ebayimg.com/images/g/gXIAAeSwFHNqgz28/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/137632377905?_skw=Parkhurst&hash=item200b876c31:g:gXIAAeSwFHNqgz28",
+    "card": "Parkhurst - Ripley'S Believe It Not #20 raw",
+    "change_pct": null,
+    "thumb": "img/83d39c0bf038070a.jpg"
+   },
+   {
+    "set": "Parkhurst - Ripley'S Believe It Not",
+    "median": 12.47,
+    "listings": 2,
+    "title": "Vintage 1953 Ripley's Believe It or Not Parkhurst Card #28 (EX)",
+    "image": "https://i.ebayimg.com/images/g/EIEAAOSwV~liqbo0/s-l500.jpg",
+    "url": "https://www.ebay.com/itm/318647004979?_skw=Parkhurst&hash=item4a30d76f33:g:EIEAAOSwV~liqbo0",
+    "card": "Parkhurst - Ripley'S Believe It Not #28 raw",
+    "change_pct": null,
+    "thumb": "img/fd6e506a84575249.jpg"
+   }
+  ]
+ },
+ "my_price_check": []
+}

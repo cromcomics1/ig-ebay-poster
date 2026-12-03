@@ -746,3 +746,7 @@ date,old_item_id,new_item_id,status,new_title,new_price,ad_rate,fees,message,sou
 2026-12-02 20:17,227365441461,227643577909,relisted,Vintage Antique Brass Glass Flower Point Door Knob Handle Single History Art,,4.2,0.00,,auto
 2026-12-02 20:17,227365415563,227643577998,relisted,Vintage Antique Brass Glass Point Door Knob Handle Set History Old Art Hardware,,4.2,0.00,,auto
 2026-12-02 20:17,227365397914,227643578073,relisted,Vintage Antique Brass Black Porcelain Door Knob Handle Set History Old Art Rare,,4.2,0.00,,auto
+2026-12-03 15:44,226601103705,,skipped,Vtg 1974 Lion Double Buckle Set Excellent Cond Gold Plated Artist Logo Art Queen,,,,"eBay rejected the new listing, nothing was changed: VerifyAddFixedPriceItem failed: Error: Item condition is required for this category. Please provide a supported condition value.",auto
+2026-12-03 15:44,227287218097,227645045305,relisted,Vintage Clear & Uranium Glass Door Knob Drawer Pull Point Star Gold Tone Armoir,,4.2,0.00,,auto
+2026-12-03 15:44,227238074231,227645045474,relisted,Antique Black Gloss Design Porcelain Door Knob Pair Handle + Spindle + Screws,,4.2,0.00,,auto
+2026-12-03 15:45,227227043612,227645045571,relisted,Antique White Gloss Design Porcelain Door Knob Pair Handle + Spindle + Screws,,4.2,0.00,,auto

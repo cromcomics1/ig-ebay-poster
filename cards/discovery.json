@@ -1,0 +1,6360 @@
+{
+ "searches": [
+  {
+   "q": "tobacco card",
+   "total": 130158,
+   "category": "182982",
+   "aspects": {
+    "Graded": [
+     [
+      "No",
+      93938
+     ],
+     [
+      "Yes",
+      5196
+     ],
+     [
+      "Not Specified",
+      36914
+     ]
+    ],
+    "Franchise": [
+     [
+      "Marvel (MCU)",
+      300
+     ],
+     [
+      "Star Wars",
+      1488
+     ],
+     [
+      "History",
+      9151
+     ],
+     [
+      "Film & TV Stars",
+      6299
+     ],
+     [
+      "Garbage Pail Kids",
+      89
+     ],
+     [
+      "Disney",
+      335
+     ],
+     [
+      "Hollywood",
+      894
+     ],
+     [
+      "Arthur",
+      426
+     ],
+     [
+      "Heroes",
+      401
+     ],
+     [
+      "Cars",
+      379
+     ],
+     [
+      "US Presidents",
+      226
+     ],
+     [
+      "Charmed",
+      220
+     ],
+     [
+      "Space",
+      172
+     ],
+     [
+      "Maisy",
+      163
+     ],
+     [
+      "Marilyn Monroe",
+      155
+     ]
+    ],
+    "Year Manufactured": [
+     [
+      "1977",
+      175
+     ],
+     [
+      "1934",
+      6469
+     ],
+     [
+      "1936",
+      7023
+     ],
+     [
+      "2022",
+      1364
+     ],
+     [
+      "1935",
+      5155
+     ],
+     [
+      "1910",
+      6151
+     ],
+     [
+      "1938",
+      6135
+     ],
+     [
+      "1992",
+      121
+     ],
+     [
+      "1990",
+      97
+     ],
+     [
+      "1939",
+      5525
+     ],
+     [
+      "1937",
+      5376
+     ],
+     [
+      "1930",
+      4284
+     ],
+     [
+      "1962",
+      147
+     ],
+     [
+      "1966",
+      122
+     ],
+     [
+      "1940",
+      2259
+     ]
+    ],
+    "Manufacturer": [
+     [
+      "Topps",
+      2135
+     ],
+     [
+      "Imperial Tobacco Co.",
+      25625
+     ],
+     [
+      "Wills",
+      11695
+     ],
+     [
+      "Marvel",
+      231
+     ],
+     [
+      "Disney",
+      104
+     ],
+     [
+      "American Tobacco Company",
+      6070
+     ],
+     [
+      "Gallaher",
+      5671
+     ],
+     [
+      "Upper Deck",
+      87
+     ],
+     [
+      "Godfrey Phillips",
+      3203
+     ],
+     [
+      "Panini",
+      166
+     ],
+     [
+      "Leaf",
+      1750
+     ],
+     [
+      "Brown & Williamson Tobacco",
+      1675
+     ],
+     [
+      "Carreras Tobacco Company",
+      1456
+     ],
+     [
+      "Garb\u00e1ty",
+      1327
+     ],
+     [
+      "Brooke Bond",
+      1069
+     ]
+    ],
+    "Features": [
+     [
+      "Serial Numbered",
+      113
+     ],
+     [
+      "Base Set",
+      7838
+     ],
+     [
+      "Sketch",
+      179
+     ],
+     [
+      "Insert",
+      9749
+     ],
+     [
+      "1st Edition",
+      2138
+     ],
+     [
+      "Costume",
+      391
+     ],
+     [
+      "Sticker",
+      679
+     ],
+     [
+      "Chase",
+      214
+     ],
+     [
+      "Exclusive",
+      537
+     ],
+     [
+      "Limited Edition",
+      317
+     ],
+     [
+      "Promo",
+      115
+     ],
+     [
+      "Short Print",
+      642
+     ],
+     [
+      "Collectors Edition",
+      494
+     ],
+     [
+      "Embossed",
+      398
+     ],
+     [
+      "Stamped",
+      224
+     ]
+    ],
+    "Character": [
+     [
+      "Darth Vader",
+      73
+     ],
+     [
+      "Luke Skywalker",
+      75
+     ],
+     [
+      "Wolverine",
+      76
+     ],
+     [
+      "Ash",
+      377
+     ],
+     [
+      "Will",
+      992
+     ],
+     [
+      "Jessica",
+      540
+     ],
+     [
+      "Burne",
+      538
+     ],
+     [
+      "Ashley",
+      359
+     ],
+     [
+      "Jennifer",
+      350
+     ],
+     [
+      "Shade",
+      325
+     ],
+     [
+      "Emily",
+      297
+     ],
+     [
+      "Belle",
+      288
+     ],
+     [
+      "Michelle",
+      288
+     ],
+     [
+      "Eva",
+      281
+     ],
+     [
+      "Anna",
+      264
+     ]
+    ],
+    "Card Condition": [
+     [
+      "Excellent",
+      44470
+     ],
+     [
+      "Very Good",
+      24676
+     ],
+     [
+      "Near Mint or Better",
+      11956
+     ],
+     [
+      "Poor",
+      11043
+     ],
+     [
+      "Not Specified",
+      44071
+     ]
+    ],
+    "Language": [
+     [
+      "English",
+      27839
+     ],
+     [
+      "German",
+      2160
+     ],
+     [
+      "Spanish",
+      605
+     ],
+     [
+      "Irish",
+      469
+     ],
+     [
+      "Swedish",
+      380
+     ],
+     [
+      "Turkish",
+      362
+     ],
+     [
+      "French",
+      344
+     ],
+     [
+      "Dutch",
+      325
+     ],
+     [
+      "Japanese",
+      166
+     ],
+     [
+      "Chinese",
+      102
+     ],
+     [
+      "Italian",
+      84
+     ],
+     [
+      "Russian",
+      67
+     ],
+     [
+      "Welsh",
+      41
+     ],
+     [
+      "Danish",
+      33
+     ],
+     [
+      "Greek",
+      32
+     ]
+    ],
+    "Material": [
+     [
+      "Card Stock",
+      18122
+     ],
+     [
+      "Paper",
+      2667
+     ],
+     [
+      "Tin",
+      474
+     ],
+     [
+      "Paperboard",
+      210
+     ],
+     [
+      "Plastic",
+      37
+     ],
+     [
+      "Wood",
+      30
+     ],
+     [
+      "Stone",
+      26
+     ],
+     [
+      "Metal",
+      10
+     ],
+     [
+      "Silk",
+      3
+     ],
+     [
+      "Cotton",
+      2
+     ],
+     [
+      "Aluminum",
+      1
+     ],
+     [
+      "Not Specified",
+      115113
+     ]
+    ],
+    "Autographed": [
+     [
+      "No",
+      25845
+     ],
+     [
+      "Yes",
+      210
+     ],
+     [
+      "Not Specified",
+      109965
+     ]
+    ],
+    "Vintage": [
+     [
+      "Yes",
+      38018
+     ],
+     [
+      "No",
+      1572
+     ],
+     [
+      "Not Specified",
+      96432
+     ]
+    ],
+    "Card Size": [
+     [
+      "Tobacco",
+      91020
+     ],
+     [
+      "Standard",
+      753
+     ],
+     [
+      "Oversized",
+      126
+     ],
+     [
+      "Tall",
+      35
+     ],
+     [
+      "Booklet",
+      27
+     ],
+     [
+      "Bowman",
+      10
+     ],
+     [
+      "Japanese",
+      2
+     ],
+     [
+      "Widevision",
+      2
+     ],
+     [
+      "Not Specified",
+      44070
+     ]
+    ],
+    "Original/Licensed Reprint": [
+     [
+      "Original",
+      81270
+     ],
+     [
+      "Licensed Reprint",
+      135
+     ],
+     [
+      "Not Specified",
+      54617
+     ]
+    ],
+    "TV Show": [
+     [
+      "Star",
+      13254
+     ],
+     [
+      "Arrow",
+      49
+     ],
+     [
+      "Pok\u00e9mon",
+      48
+     ],
+     [
+      "Spider-Man",
+      44
+     ],
+     [
+      "The Mandalorian",
+      44
+     ],
+     [
+      "Downton Abbey",
+      42
+     ],
+     [
+      "Star Wars: Clone Wars",
+      32
+     ],
+     [
+      "Star Wars: Rebels",
+      28
+     ],
+     [
+      "Charlie's Angels",
+      26
+     ],
+     [
+      "Combat!",
+      25
+     ],
+     [
+      "Revenge",
+      18
+     ],
+     [
+      "Star Wars: Droids",
+      16
+     ],
+     [
+      "Angel",
+      13
+     ],
+     [
+      "Star Wars Holiday Special",
+      13
+     ],
+     [
+      "Star Wars: Ewoks",
+      13
+     ]
+    ]
+   }
+  },
+  {
+   "q": "cigarette card",
+   "total": 70399,
+   "category": "182982",
+   "aspects": {
+    "Franchise": [
+     [
+      "Star Wars",
+      84
+     ],
+     [
+      "History",
+      3850
+     ],
+     [
+      "Film & TV Stars",
+      3027
+     ],
+     [
+      "Disney",
+      87
+     ],
+     [
+      "Wacky Packages",
+      515
+     ],
+     [
+      "Hollywood",
+      317
+     ],
+     [
+      "Cars",
+      269
+     ],
+     [
+      "The X-Files",
+      180
+     ],
+     [
+      "Maisy",
+      143
+     ],
+     [
+      ".Hack//",
+      141
+     ],
+     [
+      "Arthur",
+      97
+     ],
+     [
+      "Superman",
+      81
+     ],
+     [
+      "US Presidents",
+      81
+     ],
+     [
+      "Charmed",
+      63
+     ],
+     [
+      "American Girl",
+      62
+     ]
+    ],
+    "Year Manufactured": [
+     [
+      "1995",
+      56
+     ],
+     [
+      "1934",
+      3016
+     ],
+     [
+      "2022",
+      89
+     ],
+     [
+      "1990",
+      88
+     ],
+     [
+      "1992",
+      72
+     ],
+     [
+      "1940",
+      2281
+     ],
+     [
+      "1935",
+      1968
+     ],
+     [
+      "1937",
+      2666
+     ],
+     [
+      "1930",
+      2642
+     ],
+     [
+      "1936",
+      2574
+     ],
+     [
+      "1910",
+      2387
+     ],
+     [
+      "1962",
+      102
+     ],
+     [
+      "1989",
+      44
+     ],
+     [
+      "1938",
+      1766
+     ],
+     [
+      "1939",
+      1743
+     ]
+    ],
+    "Manufacturer": [
+     [
+      "Topps",
+      734
+     ],
+     [
+      "Wills",
+      6578
+     ],
+     [
+      "Disney",
+      115
+     ],
+     [
+      "Upper Deck",
+      151
+     ],
+     [
+      "Imperial Tobacco Co.",
+      2198
+     ],
+     [
+      "Leaf",
+      1602
+     ],
+     [
+      "Brown & Williamson Tobacco",
+      1487
+     ],
+     [
+      "Gallaher",
+      1463
+     ],
+     [
+      "Garb\u00e1ty",
+      1165
+     ],
+     [
+      "Godfrey Phillips",
+      855
+     ],
+     [
+      "INKWORKS",
+      46
+     ],
+     [
+      "American Tobacco Company",
+      724
+     ],
+     [
+      "Massary Zigarettenfabrik",
+      644
+     ],
+     [
+      "Eckstein-Halpaus",
+      578
+     ],
+     [
+      "Carreras Tobacco Company",
+      521
+     ]
+    ],
+    "Features": [
+     [
+      "Base Set",
+      1349
+     ],
+     [
+      "Sketch",
+      85
+     ],
+     [
+      "1st Edition",
+      783
+     ],
+     [
+      "Insert",
+      2888
+     ],
+     [
+      "Costume",
+      235
+     ],
+     [
+      "Sticker",
+      254
+     ],
+     [
+      "One of One",
+      50
+     ],
+     [
+      "Embossed",
+      941
+     ],
+     [
+      "Collectors Edition",
+      143
+     ],
+     [
+      "Stamped",
+      95
+     ],
+     [
+      "Checklist",
+      55
+     ],
+     [
+      "Framed",
+      55
+     ],
+     [
+      "Limited Edition",
+      29
+     ],
+     [
+      "Promo",
+      25
+     ],
+     [
+      "Serial Numbered",
+      25
+     ]
+    ],
+    "Character": [
+     [
+      "Will",
+      3587
+     ],
+     [
+      "John",
+      1342
+     ],
+     [
+      "Ash",
+      278
+     ],
+     [
+      "Brand",
+      59
+     ],
+     [
+      "Burne",
+      525
+     ],
+     [
+      "Jessica",
+      422
+     ],
+     [
+      "Carly",
+      325
+     ],
+     [
+      "Shade",
+      310
+     ],
+     [
+      "Ashley",
+      287
+     ],
+     [
+      "Jennifer",
+      237
+     ],
+     [
+      "Michelle",
+      232
+     ],
+     [
+      "Belle",
+      229
+     ],
+     [
+      "Anna",
+      220
+     ],
+     [
+      "Emily",
+      213
+     ],
+     [
+      "Eva",
+      199
+     ]
+    ],
+    "Card Condition": [
+     [
+      "Very Good",
+      18735
+     ],
+     [
+      "Excellent",
+      14967
+     ],
+     [
+      "Near Mint or Better",
+      5385
+     ],
+     [
+      "Poor",
+      3098
+     ],
+     [
+      "Not Specified",
+      32502
+     ]
+    ],
+    "Card Size": [
+     [
+      "Tobacco",
+      20118
+     ],
+     [
+      "Standard",
+      1323
+     ],
+     [
+      "Oversized",
+      51
+     ],
+     [
+      "Tall",
+      14
+     ],
+     [
+      "Booklet",
+      10
+     ],
+     [
+      "Bowman",
+      8
+     ],
+     [
+      "Japanese",
+      3
+     ],
+     [
+      "Widevision",
+      2
+     ],
+     [
+      "Not Specified",
+      53054
+     ]
+    ],
+    "Language": [
+     [
+      "English",
+      12494
+     ],
+     [
+      "German",
+      1791
+     ],
+     [
+      "Turkish",
+      245
+     ],
+     [
+      "Irish",
+      205
+     ],
+     [
+      "French",
+      156
+     ],
+     [
+      "Spanish",
+      109
+     ],
+     [
+      "Hebrew",
+      76
+     ],
+     [
+      "Dutch",
+      47
+     ],
+     [
+      "Chinese",
+      39
+     ],
+     [
+      "Welsh",
+      36
+     ],
+     [
+      "Japanese",
+      27
+     ],
+     [
+      "Russian",
+      25
+     ],
+     [
+      "Thai",
+      23
+     ],
+     [
+      "Italian",
+      20
+     ],
+     [
+      "Polish",
+      16
+     ]
+    ],
+    "Material": [
+     [
+      "Card Stock",
+      7072
+     ],
+     [
+      "Paper",
+      1327
+     ],
+     [
+      "Paperboard",
+      67
+     ],
+     [
+      "Wood",
+      22
+     ],
+     [
+      "Stone",
+      20
+     ],
+     [
+      "Plastic",
+      9
+     ],
+     [
+      "Cardboard",
+      4
+     ],
+     [
+      "Metal",
+      4
+     ],
+     [
+      "Silk",
+      3
+     ],
+     [
+      "Cotton",
+      1
+     ],
+     [
+      "Leather",
+      1
+     ],
+     [
+      "Not Specified",
+      66327
+     ]
+    ],
+    "Graded": [
+     [
+      "No",
+      43090
+     ],
+     [
+      "Yes",
+      1600
+     ],
+     [
+      "Not Specified",
+      29900
+     ]
+    ],
+    "Autographed": [
+     [
+      "No",
+      11006
+     ],
+     [
+      "Yes",
+      78
+     ],
+     [
+      "Not Specified",
+      63495
+     ]
+    ],
+    "Vintage": [
+     [
+      "Yes",
+      19929
+     ],
+     [
+      "No",
+      218
+     ],
+     [
+      "Not Specified",
+      54226
+     ]
+    ],
+    "Original/Licensed Reprint": [
+     [
+      "Original",
+      23610
+     ],
+     [
+      "Licensed Reprint",
+      59
+     ],
+     [
+      "Not Specified",
+      50912
+     ]
+    ],
+    "TV Show": [
+     [
+      "Star",
+      7538
+     ],
+     [
+      "The X-Files",
+      121
+     ],
+     [
+      "Downton Abbey",
+      81
+     ],
+     [
+      "UFO",
+      59
+     ],
+     [
+      "Combat!",
+      26
+     ],
+     [
+      "Arrow",
+      20
+     ],
+     [
+      "Castle",
+      9
+     ],
+     [
+      "Revenge",
+      7
+     ],
+     [
+      "Breaking Bad",
+      5
+     ],
+     [
+      "Psych",
+      4
+     ],
+     [
+      "The Prisoner",
+      4
+     ],
+     [
+      "Star Trek: Voyager",
+      3
+     ],
+     [
+      "Fringe",
+      2
+     ],
+     [
+      "Hook",
+      2
+     ],
+     [
+      "Supergirl",
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "q": "tobacco silk",
+   "total": 1035,
+   "category": "182982",
+   "aspects": {
+    "Franchise": [
+     [
+      "History",
+      184
+     ],
+     [
+      "US Presidents",
+      60
+     ],
+     [
+      "American Girl",
+      2
+     ],
+     [
+      "Arthur",
+      1
+     ],
+     [
+      "Not Specified",
+      797
+     ]
+    ],
+    "Year Manufactured": [
+     [
+      "1910",
+      606
+     ],
+     [
+      "1912",
+      64
+     ],
+     [
+      "1914",
+      63
+     ],
+     [
+      "1934",
+      47
+     ],
+     [
+      "1909",
+      44
+     ],
+     [
+      "1915",
+      40
+     ],
+     [
+      "1913",
+      37
+     ],
+     [
+      "1925",
+      26
+     ],
+     [
+      "1916",
+      18
+     ],
+     [
+      "1928",
+      13
+     ],
+     [
+      "1918",
+      12
+     ],
+     [
+      "1920",
+      12
+     ],
+     [
+      "1917",
+      6
+     ],
+     [
+      "1911",
+      4
+     ],
+     [
+      "1922",
+      4
+     ]
+    ],
+    "Manufacturer": [
+     [
+      "American Tobacco Company",
+      380
+     ],
+     [
+      "Godfrey Phillips",
+      141
+     ],
+     [
+      "Imperial Tobacco Co.",
+      71
+     ],
+     [
+      "Imperial Tobacco Canada",
+      25
+     ],
+     [
+      "Wills",
+      6
+     ],
+     [
+      "Unbranded",
+      1
+     ],
+     [
+      "Not Specified",
+      420
+     ]
+    ],
+    "Features": [
+     [
+      "Insert",
+      324
+     ],
+     [
+      "1st Edition",
+      74
+     ],
+     [
+      "Base Set",
+      2
+     ],
+     [
+      "Sticker",
+      1
+     ],
+     [
+      "One of One",
+      1
+     ],
+     [
+      "Promo",
+      1
+     ],
+     [
+      "Framed",
+      1
+     ],
+     [
+      "Not Specified",
+      616
+     ]
+    ],
+    "Card Condition": [
+     [
+      "Very Good",
+      447
+     ],
+     [
+      "Excellent",
+      403
+     ],
+     [
+      "Poor",
+      82
+     ],
+     [
+      "Near Mint or Better",
+      13
+     ],
+     [
+      "Not Specified",
+      99
+     ]
+    ],
+    "Card Size": [
+     [
+      "Tobacco",
+      810
+     ],
+     [
+      "Standard",
+      29
+     ],
+     [
+      "Oversized",
+      11
+     ],
+     [
+      "Bowman",
+      9
+     ],
+     [
+      "Not Specified",
+      185
+     ]
+    ],
+    "Language": [
+     [
+      "English",
+      339
+     ],
+     [
+      "French",
+      14
+     ],
+     [
+      "Japanese",
+      5
+     ],
+     [
+      "Chinese",
+      4
+     ],
+     [
+      "Dutch",
+      3
+     ],
+     [
+      "German",
+      3
+     ],
+     [
+      "Greek",
+      2
+     ],
+     [
+      "Irish",
+      2
+     ],
+     [
+      "Russian",
+      2
+     ],
+     [
+      "Danish",
+      1
+     ],
+     [
+      "Italian",
+      1
+     ],
+     [
+      "Malay",
+      1
+     ],
+     [
+      "Turkish",
+      1
+     ],
+     [
+      "Not Specified",
+      690
+     ]
+    ],
+    "Age Level": [
+     [
+      "16+",
+      178
+     ],
+     [
+      "10+",
+      13
+     ],
+     [
+      "13+",
+      7
+     ],
+     [
+      "6+",
+      4
+     ],
+     [
+      "8+",
+      1
+     ],
+     [
+      "Not Specified",
+      841
+     ]
+    ],
+    "Graded": [
+     [
+      "No",
+      947
+     ],
+     [
+      "Yes",
+      39
+     ],
+     [
+      "Not Specified",
+      59
+     ]
+    ],
+    "Autographed": [
+     [
+      "No",
+      345
+     ],
+     [
+      "Yes",
+      1
+     ],
+     [
+      "Not Specified",
+      698
+     ]
+    ],
+    "Vintage": [
+     [
+      "Yes",
+      419
+     ],
+     [
+      "Not Specified",
+      625
+     ]
+    ],
+    "Original/Licensed Reprint": [
+     [
+      "Original",
+      937
+     ],
+     [
+      "Not Specified",
+      107
+     ]
+    ]
+   }
+  },
+  {
+   "q": "victorian trade card",
+   "total": 2073,
+   "category": "182982",
+   "aspects": {
+    "Year Manufactured": [
+     [
+      "1890",
+      923
+     ],
+     [
+      "1880",
+      257
+     ],
+     [
+      "2022",
+      33
+     ],
+     [
+      "1994",
+      7
+     ],
+     [
+      "2014",
+      58
+     ],
+     [
+      "1870",
+      57
+     ],
+     [
+      "2016",
+      27
+     ],
+     [
+      "2015",
+      6
+     ],
+     [
+      "2020",
+      5
+     ],
+     [
+      "1997",
+      4
+     ],
+     [
+      "1979",
+      3
+     ],
+     [
+      "1920",
+      21
+     ],
+     [
+      "1950",
+      19
+     ],
+     [
+      "2024",
+      17
+     ],
+     [
+      "1949",
+      16
+     ]
+    ],
+    "Autographed": [
+     [
+      "No",
+      464
+     ],
+     [
+      "Yes",
+      40
+     ],
+     [
+      "Not Specified",
+      1791
+     ]
+    ],
+    "Vintage": [
+     [
+      "Yes",
+      265
+     ],
+     [
+      "No",
+      116
+     ],
+     [
+      "Not Specified",
+      1914
+     ]
+    ],
+    "Features": [
+     [
+      "Serial Numbered",
+      13
+     ],
+     [
+      "Base Set",
+      30
+     ],
+     [
+      "Sketch",
+      2
+     ],
+     [
+      "1st Edition",
+      60
+     ],
+     [
+      "Hologram",
+      3
+     ],
+     [
+      "Sticker",
+      38
+     ],
+     [
+      "Insert",
+      47
+     ],
+     [
+      "Promo",
+      41
+     ],
+     [
+      "Chase",
+      9
+     ],
+     [
+      "One of One",
+      8
+     ],
+     [
+      "Limited Edition",
+      11
+     ],
+     [
+      "Exclusive",
+      3
+     ],
+     [
+      "Embossed",
+      21
+     ],
+     [
+      "Printing Plate",
+      16
+     ],
+     [
+      "Digital",
+      4
+     ]
+    ],
+    "Card Condition": [
+     [
+      "Very Good",
+      500
+     ],
+     [
+      "Excellent",
+      497
+     ],
+     [
+      "Near Mint or Better",
+      169
+     ],
+     [
+      "Poor",
+      36
+     ],
+     [
+      "Not Specified",
+      1099
+     ]
+    ],
+    "Language": [
+     [
+      "English",
+      488
+     ],
+     [
+      "French",
+      35
+     ],
+     [
+      "German",
+      27
+     ],
+     [
+      "Polish",
+      5
+     ],
+     [
+      "Italian",
+      3
+     ],
+     [
+      "Japanese",
+      3
+     ],
+     [
+      "Spanish",
+      3
+     ],
+     [
+      "Arabic",
+      1
+     ],
+     [
+      "Dutch",
+      1
+     ],
+     [
+      "Turkish",
+      1
+     ],
+     [
+      "Not Specified",
+      1737
+     ]
+    ],
+    "Material": [
+     [
+      "Card Stock",
+      378
+     ],
+     [
+      "Paper",
+      52
+     ],
+     [
+      "Paperboard",
+      3
+     ],
+     [
+      "Metal",
+      1
+     ],
+     [
+      "Not Specified",
+      1869
+     ]
+    ],
+    "Card Size": [
+     [
+      "Standard",
+      177
+     ],
+     [
+      "Tobacco",
+      108
+     ],
+     [
+      "Oversized",
+      66
+     ],
+     [
+      "Tall",
+      12
+     ],
+     [
+      "Widevision",
+      1
+     ],
+     [
+      "Not Specified",
+      1931
+     ]
+    ],
+    "Age Level": [
+     [
+      "10+",
+      169
+     ],
+     [
+      "16+",
+      24
+     ],
+     [
+      "4+",
+      14
+     ],
+     [
+      "13+",
+      12
+     ],
+     [
+      "6+",
+      9
+     ],
+     [
+      "8+",
+      8
+     ],
+     [
+      "Not Specified",
+      2056
+     ]
+    ],
+    "Graded": [
+     [
+      "No",
+      1250
+     ],
+     [
+      "Yes",
+      30
+     ],
+     [
+      "Not Specified",
+      1015
+     ]
+    ],
+    "Original/Licensed Reprint": [
+     [
+      "Original",
+      621
+     ],
+     [
+      "Not Specified",
+      1674
+     ]
+    ]
+   }
+  },
+  {
+   "q": "antique trade card",
+   "total": 77171,
+   "category": "182982",
+   "aspects": {
+    "Graded": [
+     [
+      "No",
+      72942
+     ],
+     [
+      "Yes",
+      7374
+     ],
+     [
+      "Not Specified",
+      2092
+     ]
+    ],
+    "Franchise": [
+     [
+      "Marvel (MCU)",
+      702
+     ],
+     [
+      "Star Wars",
+      3800
+     ],
+     [
+      "Star Trek",
+      215
+     ],
+     [
+      "Pok\u00e9mon",
+      1299
+     ],
+     [
+      "Batman",
+      2088
+     ],
+     [
+      "Garbage Pail Kids",
+      694
+     ],
+     [
+      "Cars",
+      3013
+     ],
+     [
+      "X-Men",
+      432
+     ],
+     [
+      "Disney",
+      915
+     ],
+     [
+      "History",
+      1274
+     ],
+     [
+      "The Beatles",
+      1471
+     ],
+     [
+      "Heroes",
+      1228
+     ],
+     [
+      "Film & TV Stars",
+      367
+     ],
+     [
+      "James Bond",
+      329
+     ],
+     [
+      "MusiCards",
+      275
+     ]
+    ],
+    "Year Manufactured": [
+     [
+      "1977",
+      1513
+     ],
+     [
+      "1964",
+      7428
+     ],
+     [
+      "1966",
+      5009
+     ],
+     [
+      "1992",
+      1728
+     ],
+     [
+      "1967",
+      4011
+     ],
+     [
+      "1995",
+      565
+     ],
+     [
+      "1994",
+      447
+     ],
+     [
+      "1993",
+      444
+     ],
+     [
+      "1990",
+      296
+     ],
+     [
+      "1991",
+      1028
+     ],
+     [
+      "1965",
+      3462
+     ],
+     [
+      "2022",
+      118
+     ],
+     [
+      "1952",
+      3216
+     ],
+     [
+      "1962",
+      720
+     ],
+     [
+      "1954",
+      3185
+     ]
+    ],
+    "Manufacturer": [
+     [
+      "Topps",
+      30140
+     ],
+     [
+      "SkyBox",
+      250
+     ],
+     [
+      "Marvel",
+      502
+     ],
+     [
+      "Donruss",
+      4737
+     ],
+     [
+      "Fleer",
+      1404
+     ],
+     [
+      "Disney",
+      477
+     ],
+     [
+      "Impel",
+      398
+     ],
+     [
+      "Upper Deck",
+      248
+     ],
+     [
+      "Panini",
+      1651
+     ],
+     [
+      "Pro Set",
+      290
+     ],
+     [
+      "Wizards of the Coast",
+      78
+     ],
+     [
+      "Leaf",
+      1748
+     ],
+     [
+      "O-Pee-Chee",
+      920
+     ],
+     [
+      "Bowman",
+      1698
+     ],
+     [
+      "Nintendo",
+      620
+     ]
+    ],
+    "Features": [
+     [
+      "Serial Numbered",
+      566
+     ],
+     [
+      "Base Set",
+      5409
+     ],
+     [
+      "Sketch",
+      102
+     ],
+     [
+      "1st Edition",
+      2913
+     ],
+     [
+      "Hologram",
+      927
+     ],
+     [
+      "Sticker",
+      2461
+     ],
+     [
+      "Costume",
+      54
+     ],
+     [
+      "Collectors Edition",
+      2931
+     ],
+     [
+      "Insert",
+      1076
+     ],
+     [
+      "Chase",
+      719
+     ],
+     [
+      "One of One",
+      76
+     ],
+     [
+      "Limited Edition",
+      870
+     ],
+     [
+      "Exclusive",
+      220
+     ],
+     [
+      "Promo",
+      162
+     ],
+     [
+      "Puzzle",
+      617
+     ]
+    ],
+    "Language": [
+     [
+      "English",
+      66384
+     ],
+     [
+      "Japanese",
+      3163
+     ],
+     [
+      "German",
+      395
+     ],
+     [
+      "French",
+      326
+     ],
+     [
+      "Dutch",
+      222
+     ],
+     [
+      "Chinese",
+      180
+     ],
+     [
+      "Swedish",
+      125
+     ],
+     [
+      "Italian",
+      116
+     ],
+     [
+      "Spanish",
+      91
+     ],
+     [
+      "Irish",
+      33
+     ],
+     [
+      "Russian",
+      25
+     ],
+     [
+      "Turkish",
+      20
+     ],
+     [
+      "Thai",
+      18
+     ],
+     [
+      "Greek",
+      15
+     ],
+     [
+      "Hungarian",
+      10
+     ]
+    ],
+    "Card Condition": [
+     [
+      "Very Good",
+      17329
+     ],
+     [
+      "Excellent",
+      16541
+     ],
+     [
+      "Poor",
+      11970
+     ],
+     [
+      "Near Mint or Better",
+      8605
+     ],
+     [
+      "Not Specified",
+      28464
+     ]
+    ],
+    "Featured Person/Artist": [
+     [
+      "Mark Hamill",
+      2349
+     ],
+     [
+      "Anthony Daniels",
+      2320
+     ],
+     [
+      "Harrison Ford",
+      2319
+     ],
+     [
+      "Kenny Baker",
+      2310
+     ],
+     [
+      "Carrie Fisher",
+      2308
+     ],
+     [
+      "Peter Mayhew",
+      2295
+     ],
+     [
+      "David Prowse",
+      2247
+     ],
+     [
+      "James Earl Jones",
+      2227
+     ],
+     [
+      "Alec Guinness",
+      2225
+     ],
+     [
+      "George Lucas",
+      2224
+     ],
+     [
+      "Denis Lawson",
+      1891
+     ],
+     [
+      "Peter Cushing",
+      1733
+     ],
+     [
+      "John Lennon",
+      1181
+     ],
+     [
+      "Robert Vaughn",
+      1166
+     ],
+     [
+      "Paul McCartney",
+      1130
+     ]
+    ],
+    "Material": [
+     [
+      "Card Stock",
+      8992
+     ],
+     [
+      "Paper",
+      3403
+     ],
+     [
+      "Paperboard",
+      750
+     ],
+     [
+      "Plastic",
+      379
+     ],
+     [
+      "Metal",
+      170
+     ],
+     [
+      "Aluminum",
+      1
+     ],
+     [
+      "Cardboard",
+      1
+     ],
+     [
+      "Leather",
+      1
+     ],
+     [
+      "PVC",
+      1
+     ],
+     [
+      "Not Specified",
+      69414
+     ]
+    ],
+    "Card Size": [
+     [
+      "Standard",
+      9219
+     ],
+     [
+      "Tobacco",
+      1717
+     ],
+     [
+      "Japanese",
+      1004
+     ],
+     [
+      "Oversized",
+      363
+     ],
+     [
+      "Tall",
+      158
+     ],
+     [
+      "Widevision",
+      107
+     ],
+     [
+      "Bowman",
+      93
+     ],
+     [
+      "Booklet",
+      8
+     ],
+     [
+      "Not Specified",
+      69621
+     ]
+    ],
+    "Age Level": [
+     [
+      "6+",
+      4338
+     ],
+     [
+      "16+",
+      2364
+     ],
+     [
+      "8+",
+      1196
+     ],
+     [
+      "13+",
+      1193
+     ],
+     [
+      "4+",
+      619
+     ],
+     [
+      "10+",
+      347
+     ],
+     [
+      "Not Specified",
+      72145
+     ]
+    ],
+    "TV Show": [
+     [
+      "Star",
+      6155
+     ],
+     [
+      "Pok\u00e9mon",
+      1080
+     ],
+     [
+      "Combat!",
+      584
+     ],
+     [
+      "X-Men",
+      344
+     ],
+     [
+      "McHale's Navy",
+      248
+     ],
+     [
+      "Arrow",
+      175
+     ],
+     [
+      "Star Trek: The Original Series",
+      128
+     ],
+     [
+      "Dark Shadows",
+      117
+     ],
+     [
+      "Batman and Robin",
+      105
+     ],
+     [
+      "The Green Hornet",
+      70
+     ],
+     [
+      "The Mod Squad",
+      67
+     ],
+     [
+      "Digimon",
+      47
+     ],
+     [
+      "Spider-Man",
+      41
+     ],
+     [
+      "Star Wars: Rebels",
+      40
+     ],
+     [
+      "The Monkees",
+      39
+     ]
+    ],
+    "Parallel/Variety": [
+     [
+      "Red",
+      1722
+     ],
+     [
+      "Orange",
+      1151
+     ],
+     [
+      "Prism",
+      1042
+     ],
+     [
+      "Green",
+      903
+     ],
+     [
+      "Blue",
+      770
+     ],
+     [
+      "Sepia",
+      651
+     ],
+     [
+      "Bar",
+      440
+     ],
+     [
+      "Yellow",
+      425
+     ],
+     [
+      "Gold",
+      351
+     ],
+     [
+      "White",
+      282
+     ],
+     [
+      "Black",
+      257
+     ],
+     [
+      "Silver",
+      232
+     ],
+     [
+      "Purple",
+      97
+     ],
+     [
+      "Refractor",
+      87
+     ],
+     [
+      "Throwback",
+      50
+     ]
+    ],
+    "Autographed": [
+     [
+      "No",
+      68603
+     ],
+     [
+      "Yes",
+      355
+     ],
+     [
+      "Not Specified",
+      13332
+     ]
+    ],
+    "Vintage": [
+     [
+      "Yes",
+      70387
+     ],
+     [
+      "No",
+      1666
+     ],
+     [
+      "Not Specified",
+      10420
+     ]
+    ],
+    "Original/Licensed Reprint": [
+     [
+      "Original",
+      70061
+     ],
+     [
+      "Licensed Reprint",
+      10
+     ],
+     [
+      "Not Specified",
+      12220
+     ]
+    ]
+   }
+  },
+  {
+   "q": "pre war non sport card",
+   "total": 3275,
+   "category": "183050",
+   "aspects": {
+    "Year Manufactured": [
+     [
+      "1938",
+      1238
+     ],
+     [
+      "1939",
+      250
+     ],
+     [
+      "2022",
+      4
+     ],
+     [
+      "1941",
+      338
+     ],
+     [
+      "1950",
+      380
+     ],
+     [
+      "1962",
+      321
+     ],
+     [
+      "1965",
+      465
+     ],
+     [
+      "1977",
+      3
+     ],
+     [
+      "1920",
+      12
+     ],
+     [
+      "1923",
+      2
+     ],
+     [
+      "1924",
+      1
+     ],
+     [
+      "1930",
+      66
+     ],
+     [
+      "1931",
+      1
+     ],
+     [
+      "1933",
+      23
+     ],
+     [
+      "1934",
+      26
+     ]
+    ],
+    "Manufacturer": [
+     [
+      "Disney",
+      18
+     ],
+     [
+      "Fleer",
+      3
+     ],
+     [
+      "Marvel",
+      4
+     ],
+     [
+      "Topps",
+      692
+     ],
+     [
+      "A&BC Chewing Gum Ltd.",
+      1
+     ],
+     [
+      "American Tobacco Company",
+      1
+     ],
+     [
+      "Atlas Editions",
+      1
+     ],
+     [
+      "Bandai",
+      3
+     ],
+     [
+      "Bowman",
+      16
+     ],
+     [
+      "Edito-Service S.A.",
+      1
+     ],
+     [
+      "Gallaher",
+      39
+     ],
+     [
+      "Garb\u00e1ty",
+      4
+     ],
+     [
+      "Goudey",
+      19
+     ],
+     [
+      "Goudey Gum Co.",
+      5
+     ],
+     [
+      "Historic Autographs, LLC",
+      2
+     ]
+    ],
+    "Franchise": [
+     [
+      "Avengers",
+      9
+     ],
+     [
+      "Disney",
+      24
+     ],
+     [
+      "History",
+      75
+     ],
+     [
+      "Marvel (MCU)",
+      10
+     ],
+     [
+      "Pok\u00e9mon",
+      9
+     ],
+     [
+      "Star Wars",
+      131
+     ],
+     [
+      "Betty Boop",
+      1
+     ],
+     [
+      "Cars",
+      1
+     ],
+     [
+      "Davy Crockett",
+      8
+     ],
+     [
+      "Desert Storm",
+      2
+     ],
+     [
+      "Dragon",
+      5
+     ],
+     [
+      "Film & TV Stars",
+      40
+     ],
+     [
+      "Heroes",
+      30
+     ],
+     [
+      "Hollywood",
+      18
+     ],
+     [
+      "Jaws",
+      4
+     ]
+    ],
+    "Language": [
+     [
+      "Chinese",
+      140
+     ],
+     [
+      "English",
+      3345
+     ],
+     [
+      "Japanese",
+      146
+     ],
+     [
+      "Czech",
+      4
+     ],
+     [
+      "Dutch",
+      10
+     ],
+     [
+      "French",
+      21
+     ],
+     [
+      "German",
+      27
+     ],
+     [
+      "Greek",
+      5
+     ],
+     [
+      "Irish",
+      1
+     ],
+     [
+      "Italian",
+      39
+     ],
+     [
+      "Korean",
+      4
+     ],
+     [
+      "Russian",
+      10
+     ],
+     [
+      "Spanish",
+      20
+     ],
+     [
+      "Swedish",
+      3
+     ],
+     [
+      "Not Specified",
+      149
+     ]
+    ],
+    "Genre": [
+     [
+      "Action",
+      184
+     ],
+     [
+      "Adventure",
+      190
+     ],
+     [
+      "Fantasy",
+      177
+     ],
+     [
+      "History",
+      411
+     ],
+     [
+      "Military",
+      422
+     ],
+     [
+      "Romance",
+      173
+     ],
+     [
+      "Sci-Fi",
+      171
+     ],
+     [
+      "War",
+      487
+     ],
+     [
+      "Comedy",
+      61
+     ],
+     [
+      "Comics",
+      162
+     ],
+     [
+      "Crime",
+      55
+     ],
+     [
+      "Glamour",
+      94
+     ],
+     [
+      "Horror",
+      103
+     ],
+     [
+      "Music",
+      54
+     ],
+     [
+      "Mystery",
+      57
+     ]
+    ],
+    "Card Condition": [
+     [
+      "Very Good",
+      1159
+     ],
+     [
+      "Excellent",
+      513
+     ],
+     [
+      "Poor",
+      484
+     ],
+     [
+      "Near Mint or Better",
+      284
+     ],
+     [
+      "Not Specified",
+      1116
+     ]
+    ],
+    "Material": [
+     [
+      "Card Stock",
+      447
+     ],
+     [
+      "Metal",
+      31
+     ],
+     [
+      "Aluminum",
+      8
+     ],
+     [
+      "Paper",
+      20
+     ],
+     [
+      "Plastic",
+      2
+     ],
+     [
+      "Not Specified",
+      3062
+     ]
+    ],
+    "Graded": [
+     [
+      "No",
+      3383
+     ],
+     [
+      "Yes",
+      172
+     ],
+     [
+      "Not Specified",
+      5
+     ]
+    ],
+    "Autographed": [
+     [
+      "No",
+      3348
+     ],
+     [
+      "Yes",
+      3
+     ],
+     [
+      "Not Specified",
+      204
+     ]
+    ],
+    "Original/Licensed Reprint": [
+     [
+      "Licensed Reprint",
+      1
+     ],
+     [
+      "Original",
+      3478
+     ],
+     [
+      "Not Specified",
+      76
+     ]
+    ],
+    "Vintage": [
+     [
+      "No",
+      163
+     ],
+     [
+      "Yes",
+      3300
+     ],
+     [
+      "Not Specified",
+      92
+     ]
+    ],
+    "Country of Origin": [
+     [
+      "United Kingdom",
+      51
+     ],
+     [
+      "United States",
+      2994
+     ],
+     [
+      "Argentina",
+      2
+     ],
+     [
+      "Canada",
+      2
+     ],
+     [
+      "China",
+      2
+     ],
+     [
+      "Germany",
+      11
+     ],
+     [
+      "Guinea",
+      1
+     ],
+     [
+      "Hong Kong",
+      27
+     ],
+     [
+      "Italy",
+      1
+     ],
+     [
+      "Japan",
+      14
+     ],
+     [
+      "Spain",
+      19
+     ],
+     [
+      "Ukraine",
+      1
+     ],
+     [
+      "Not Specified",
+      430
+     ]
+    ]
+   }
+  },
+  {
+   "q": "1930s gum card",
+   "total": 361,
+   "category": "183050",
+   "aspects": {
+    "Year Manufactured": [
+     [
+      "1930",
+      371
+     ],
+     [
+      "1936",
+      36
+     ],
+     [
+      "1933",
+      5
+     ],
+     [
+      "1935",
+      4
+     ],
+     [
+      "1937",
+      1
+     ],
+     [
+      "1938",
+      6
+     ],
+     [
+      "1947",
+      1
+     ],
+     [
+      "1950",
+      7
+     ],
+     [
+      "1975",
+      1
+     ]
+    ],
+    "Features": [
+     [
+      "1st Edition",
+      33
+     ],
+     [
+      "Base Set",
+      20
+     ],
+     [
+      "Costume",
+      3
+     ],
+     [
+      "Insert",
+      47
+     ],
+     [
+      "Puzzle",
+      9
+     ],
+     [
+      "Sticker",
+      2
+     ],
+     [
+      "One of One",
+      2
+     ],
+     [
+      "Short Print",
+      2
+     ],
+     [
+      "Not Specified",
+      310
+     ]
+    ],
+    "Manufacturer": [
+     [
+      "Allens",
+      11
+     ],
+     [
+      "Goudey",
+      26
+     ],
+     [
+      "Goudey Gum Co.",
+      80
+     ],
+     [
+      "Topps",
+      5
+     ],
+     [
+      "Unbranded",
+      16
+     ],
+     [
+      "O-Pee-Chee",
+      1
+     ],
+     [
+      "Not Specified",
+      284
+     ]
+    ],
+    "Franchise": [
+     [
+      "Heroes",
+      5
+     ],
+     [
+      "History",
+      86
+     ],
+     [
+      "Davy Crockett",
+      1
+     ],
+     [
+      "Dutch Gum",
+      1
+     ],
+     [
+      "Film & TV Stars",
+      2
+     ],
+     [
+      "Hollywood",
+      3
+     ],
+     [
+      "Popeye",
+      1
+     ],
+     [
+      "Tarzan",
+      4
+     ],
+     [
+      "The Lone Ranger",
+      1
+     ],
+     [
+      "24",
+      2
+     ],
+     [
+      "Not Specified",
+      318
+     ]
+    ],
+    "Card Condition": [
+     [
+      "Very Good",
+      252
+     ],
+     [
+      "Poor",
+      67
+     ],
+     [
+      "Excellent",
+      58
+     ],
+     [
+      "Near Mint or Better",
+      6
+     ],
+     [
+      "Not Specified",
+      47
+     ]
+    ],
+    "Country of Origin": [
+     [
+      "Belgium",
+      31
+     ],
+     [
+      "Canada",
+      28
+     ],
+     [
+      "United States",
+      150
+     ],
+     [
+      "Spain",
+      2
+     ],
+     [
+      "United Kingdom",
+      1
+     ],
+     [
+      "Not Specified",
+      211
+     ]
+    ],
+    "Genre": [
+     [
+      "History",
+      54
+     ],
+     [
+      "TV & Movies",
+      7
+     ],
+     [
+      "Action",
+      3
+     ],
+     [
+      "Adventure",
+      3
+     ],
+     [
+      "Comedy",
+      1
+     ],
+     [
+      "Comics",
+      1
+     ],
+     [
+      "Fantasy",
+      2
+     ],
+     [
+      "Glamour",
+      1
+     ],
+     [
+      "Military",
+      2
+     ],
+     [
+      "Romance",
+      1
+     ],
+     [
+      "Sci-Fi",
+      2
+     ],
+     [
+      "War",
+      4
+     ],
+     [
+      "Western",
+      1
+     ],
+     [
+      "Not Specified",
+      360
+     ]
+    ],
+    "Language": [
+     [
+      "Dutch",
+      31
+     ],
+     [
+      "English",
+      37
+     ],
+     [
+      "Irish",
+      11
+     ],
+     [
+      "French",
+      1
+     ],
+     [
+      "Spanish",
+      1
+     ],
+     [
+      "Not Specified",
+      342
+     ]
+    ],
+    "Age Level": [
+     [
+      "4+",
+      32
+     ],
+     [
+      "16+",
+      8
+     ],
+     [
+      "8+",
+      1
+     ],
+     [
+      "13+",
+      6
+     ],
+     [
+      "Not Specified",
+      376
+     ]
+    ],
+    "Graded": [
+     [
+      "No",
+      392
+     ],
+     [
+      "Yes",
+      15
+     ],
+     [
+      "Not Specified",
+      16
+     ]
+    ],
+    "Vintage": [
+     [
+      "Yes",
+      184
+     ],
+     [
+      "Not Specified",
+      239
+     ]
+    ],
+    "Original/Licensed Reprint": [
+     [
+      "Original",
+      166
+     ],
+     [
+      "Not Specified",
+      257
+     ]
+    ],
+    "Material": [
+     [
+      "Card Stock",
+      81
+     ],
+     [
+      "Paper",
+      4
+     ],
+     [
+      "Not Specified",
+      339
+     ]
+    ]
+   }
+  },
+  {
+   "q": "1940s non sport card",
+   "total": 5842,
+   "category": "182982",
+   "aspects": {
+    "Graded": [
+     [
+      "No",
+      5166
+     ],
+     [
+      "Yes",
+      381
+     ],
+     [
+      "Not Specified",
+      844
+     ]
+    ],
+    "Franchise": [
+     [
+      "Marvel (MCU)",
+      39
+     ],
+     [
+      "Star Wars",
+      252
+     ],
+     [
+      "Star Trek",
+      4
+     ],
+     [
+      "Batman",
+      81
+     ],
+     [
+      "History",
+      313
+     ],
+     [
+      "Film & TV Stars",
+      241
+     ],
+     [
+      "Disney",
+      126
+     ],
+     [
+      "DC Universe",
+      75
+     ],
+     [
+      "US Presidents",
+      116
+     ],
+     [
+      "Superman",
+      91
+     ],
+     [
+      "Coca-Cola",
+      81
+     ],
+     [
+      "James Bond",
+      7
+     ],
+     [
+      "Heroes",
+      59
+     ],
+     [
+      "The Three Stooges",
+      49
+     ],
+     [
+      "The Lone Ranger",
+      44
+     ]
+    ],
+    "Year Manufactured": [
+     [
+      "1940",
+      3798
+     ],
+     [
+      "1977",
+      233
+     ],
+     [
+      "1966",
+      239
+     ],
+     [
+      "1995",
+      49
+     ],
+     [
+      "1993",
+      65
+     ],
+     [
+      "1992",
+      60
+     ],
+     [
+      "1950",
+      314
+     ],
+     [
+      "1994",
+      52
+     ],
+     [
+      "1952",
+      297
+     ],
+     [
+      "1962",
+      34
+     ],
+     [
+      "1996",
+      97
+     ],
+     [
+      "1980",
+      41
+     ],
+     [
+      "1956",
+      162
+     ],
+     [
+      "1954",
+      155
+     ],
+     [
+      "1947",
+      96
+     ]
+    ],
+    "Set": [
+     [
+      "Series 1",
+      49
+     ],
+     [
+      "Star Wars",
+      176
+     ],
+     [
+      "Series 2",
+      74
+     ],
+     [
+      "Batman (Black Bat)",
+      8
+     ],
+     [
+      "Marvel",
+      5
+     ],
+     [
+      "Star Wars Stickers",
+      39
+     ],
+     [
+      "Superman",
+      147
+     ],
+     [
+      "Mars Attacks",
+      13
+     ],
+     [
+      "Batman",
+      37
+     ],
+     [
+      "The Empire Strikes Back Series 1",
+      16
+     ],
+     [
+      "The Three Stooges",
+      49
+     ],
+     [
+      "Marvel Super Heroes",
+      32
+     ],
+     [
+      "Batman & Robin Action Packs",
+      17
+     ],
+     [
+      "Civil War News",
+      16
+     ],
+     [
+      "James Bond",
+      6
+     ]
+    ],
+    "Manufacturer": [
+     [
+      "Topps",
+      1197
+     ],
+     [
+      "Marvel",
+      11
+     ],
+     [
+      "Disney",
+      91
+     ],
+     [
+      "Fleer",
+      99
+     ],
+     [
+      "Exhibit Supply Co.",
+      185
+     ],
+     [
+      "Donruss",
+      30
+     ],
+     [
+      "Leaf",
+      133
+     ],
+     [
+      "Panini",
+      5
+     ],
+     [
+      "Cracker Jack",
+      129
+     ],
+     [
+      "Collect-A-Card",
+      61
+     ],
+     [
+      "Atlas Editions",
+      114
+     ],
+     [
+      "Liebig's Extract of Meat Company",
+      111
+     ],
+     [
+      "Bowman",
+      81
+     ],
+     [
+      "Comic Images",
+      5
+     ],
+     [
+      "Brown & Williamson Tobacco",
+      47
+     ]
+    ],
+    "Features": [
+     [
+      "Serial Numbered",
+      6
+     ],
+     [
+      "Base Set",
+      545
+     ],
+     [
+      "1st Edition",
+      150
+     ],
+     [
+      "Sticker",
+      89
+     ],
+     [
+      "Insert",
+      67
+     ],
+     [
+      "Chase",
+      17
+     ],
+     [
+      "Limited Edition",
+      21
+     ],
+     [
+      "Promo",
+      10
+     ],
+     [
+      "Exclusive",
+      9
+     ],
+     [
+      "Checklist",
+      22
+     ],
+     [
+      "Collectors Edition",
+      21
+     ],
+     [
+      "Short Print",
+      11
+     ],
+     [
+      "Stamped",
+      11
+     ],
+     [
+      "Parallel",
+      7
+     ],
+     [
+      "Framed",
+      5
+     ]
+    ],
+    "Character": [
+     [
+      "Box",
+      11
+     ],
+     [
+      "Leia Organa",
+      17
+     ],
+     [
+      "Spider-Man",
+      13
+     ],
+     [
+      "Han Solo",
+      40
+     ],
+     [
+      "Batman",
+      32
+     ],
+     [
+      "Darth Vader",
+      18
+     ],
+     [
+      "Luke Skywalker",
+      44
+     ],
+     [
+      "Mickey Mouse",
+      62
+     ],
+     [
+      "Superman",
+      73
+     ],
+     [
+      "Tusken Raider",
+      7
+     ],
+     [
+      "Hulk",
+      4
+     ],
+     [
+      "Sinestro",
+      66
+     ],
+     [
+      "Pinocchio",
+      46
+     ],
+     [
+      "Jiminy Cricket",
+      43
+     ],
+     [
+      "Tarzan",
+      34
+     ]
+    ],
+    "Card Condition": [
+     [
+      "Excellent",
+      2154
+     ],
+     [
+      "Very Good",
+      1322
+     ],
+     [
+      "Near Mint or Better",
+      739
+     ],
+     [
+      "Poor",
+      565
+     ],
+     [
+      "Not Specified",
+      1711
+     ]
+    ],
+    "Language": [
+     [
+      "English",
+      1836
+     ],
+     [
+      "Japanese",
+      114
+     ],
+     [
+      "Dutch",
+      85
+     ],
+     [
+      "French",
+      70
+     ],
+     [
+      "Spanish",
+      43
+     ],
+     [
+      "German",
+      13
+     ],
+     [
+      "Portuguese",
+      9
+     ],
+     [
+      "Irish",
+      5
+     ],
+     [
+      "Chinese",
+      3
+     ],
+     [
+      "Russian",
+      3
+     ],
+     [
+      "Italian",
+      2
+     ],
+     [
+      "Korean",
+      2
+     ],
+     [
+      "Norwegian",
+      2
+     ],
+     [
+      "Polish",
+      2
+     ],
+     [
+      "Czech",
+      1
+     ]
+    ],
+    "Material": [
+     [
+      "Card Stock",
+      1057
+     ],
+     [
+      "Paper",
+      294
+     ],
+     [
+      "Paperboard",
+      8
+     ],
+     [
+      "Metal",
+      7
+     ],
+     [
+      "Plastic",
+      3
+     ],
+     [
+      "Not Specified",
+      5047
+     ]
+    ],
+    "Card Size": [
+     [
+      "Standard",
+      778
+     ],
+     [
+      "Oversized",
+      195
+     ],
+     [
+      "Tobacco",
+      71
+     ],
+     [
+      "Japanese",
+      22
+     ],
+     [
+      "Bowman",
+      12
+     ],
+     [
+      "Booklet",
+      4
+     ],
+     [
+      "Tall",
+      3
+     ],
+     [
+      "Not Specified",
+      5304
+     ]
+    ],
+    "TV Show": [
+     [
+      "Star",
+      934
+     ],
+     [
+      "Batman and Robin",
+      41
+     ],
+     [
+      "Combat!",
+      8
+     ],
+     [
+      "Star Wars: Droids",
+      8
+     ],
+     [
+      "Gilligan's Island",
+      5
+     ],
+     [
+      "Star Wars: Rebels",
+      5
+     ],
+     [
+      "The Avengers",
+      4
+     ],
+     [
+      "Fringe",
+      2
+     ],
+     [
+      "Happy Days",
+      2
+     ],
+     [
+      "Hook",
+      2
+     ],
+     [
+      "Lost in Space",
+      2
+     ],
+     [
+      "Arrow",
+      1
+     ],
+     [
+      "Buffy the Vampire Slayer",
+      1
+     ],
+     [
+      "Charlie's Angels",
+      1
+     ],
+     [
+      "McHale's Navy",
+      1
+     ]
+    ],
+    "Autographed": [
+     [
+      "No",
+      1822
+     ],
+     [
+      "Yes",
+      9
+     ],
+     [
+      "Not Specified",
+      4557
+     ]
+    ],
+    "Vintage": [
+     [
+      "Yes",
+      2552
+     ],
+     [
+      "No",
+      68
+     ],
+     [
+      "Not Specified",
+      3771
+     ]
+    ],
+    "Original/Licensed Reprint": [
+     [
+      "Original",
+      3892
+     ],
+     [
+      "Licensed Reprint",
+      3
+     ],
+     [
+      "Not Specified",
+      2493
+     ]
+    ]
+   }
+  },
+  {
+   "q": "1950s non sport card",
+   "total": 19493,
+   "category": "182982",
+   "aspects": {
+    "Graded": [
+     [
+      "No",
+      17620
+     ],
+     [
+      "Yes",
+      1116
+     ],
+     [
+      "Not Specified",
+      1799
+     ]
+    ],
+    "Franchise": [
+     [
+      "Marvel (MCU)",
+      99
+     ],
+     [
+      "Star Wars",
+      289
+     ],
+     [
+      "Batman",
+      123
+     ],
+     [
+      "Hopalong Cassidy",
+      1425
+     ],
+     [
+      "History",
+      1136
+     ],
+     [
+      "Disney",
+      732
+     ],
+     [
+      "Film & TV Stars",
+      677
+     ],
+     [
+      "Garbage Pail Kids",
+      14
+     ],
+     [
+      "Dutch Gum",
+      633
+     ],
+     [
+      "Pop Century",
+      26
+     ],
+     [
+      "Hollywood",
+      376
+     ],
+     [
+      "Space",
+      242
+     ],
+     [
+      "DC Universe",
+      23
+     ],
+     [
+      "Davy Crockett",
+      228
+     ],
+     [
+      "The Lone Ranger",
+      180
+     ]
+    ],
+    "Year Manufactured": [
+     [
+      "1950",
+      15955
+     ],
+     [
+      "1977",
+      234
+     ],
+     [
+      "1995",
+      56
+     ],
+     [
+      "1993",
+      78
+     ],
+     [
+      "1994",
+      73
+     ],
+     [
+      "1992",
+      61
+     ],
+     [
+      "1966",
+      242
+     ],
+     [
+      "1962",
+      35
+     ],
+     [
+      "1956",
+      574
+     ],
+     [
+      "1960",
+      292
+     ],
+     [
+      "1952",
+      460
+     ],
+     [
+      "1980",
+      45
+     ],
+     [
+      "1940",
+      240
+     ],
+     [
+      "1996",
+      30
+     ],
+     [
+      "1958",
+      337
+     ]
+    ],
+    "Manufacturer": [
+     [
+      "Topps",
+      7059
+     ],
+     [
+      "SkyBox",
+      11
+     ],
+     [
+      "Marvel",
+      38
+     ],
+     [
+      "Disney",
+      197
+     ],
+     [
+      "Fleer",
+      127
+     ],
+     [
+      "Upper Deck",
+      26
+     ],
+     [
+      "Bowman",
+      756
+     ],
+     [
+      "Donruss",
+      30
+     ],
+     [
+      "Panini",
+      20
+     ],
+     [
+      "Liebig's Extract of Meat Company",
+      401
+     ],
+     [
+      "Collect-A-Card",
+      61
+     ],
+     [
+      "Exhibit Supply Co.",
+      256
+     ],
+     [
+      "Leaf",
+      209
+     ],
+     [
+      "Unbranded",
+      135
+     ],
+     [
+      "Ed-U-Cards",
+      116
+     ]
+    ],
+    "Features": [
+     [
+      "Serial Numbered",
+      39
+     ],
+     [
+      "Base Set",
+      1959
+     ],
+     [
+      "Sketch",
+      53
+     ],
+     [
+      "1st Edition",
+      359
+     ],
+     [
+      "Insert",
+      742
+     ],
+     [
+      "Costume",
+      20
+     ],
+     [
+      "Sticker",
+      118
+     ],
+     [
+      "Chase",
+      36
+     ],
+     [
+      "One of One",
+      29
+     ],
+     [
+      "Promo",
+      75
+     ],
+     [
+      "Exclusive",
+      28
+     ],
+     [
+      "Limited Edition",
+      28
+     ],
+     [
+      "Collectors Edition",
+      109
+     ],
+     [
+      "Short Print",
+      30
+     ],
+     [
+      "Framed",
+      27
+     ]
+    ],
+    "Card Condition": [
+     [
+      "Excellent",
+      6871
+     ],
+     [
+      "Very Good",
+      5295
+     ],
+     [
+      "Poor",
+      2807
+     ],
+     [
+      "Near Mint or Better",
+      1768
+     ],
+     [
+      "Not Specified",
+      3953
+     ]
+    ],
+    "Language": [
+     [
+      "English",
+      5397
+     ],
+     [
+      "Dutch",
+      1098
+     ],
+     [
+      "Japanese",
+      904
+     ],
+     [
+      "German",
+      402
+     ],
+     [
+      "French",
+      220
+     ],
+     [
+      "Swedish",
+      213
+     ],
+     [
+      "Danish",
+      129
+     ],
+     [
+      "Korean",
+      94
+     ],
+     [
+      "Italian",
+      84
+     ],
+     [
+      "Spanish",
+      46
+     ],
+     [
+      "Irish",
+      15
+     ],
+     [
+      "Hebrew",
+      12
+     ],
+     [
+      "Chinese",
+      8
+     ],
+     [
+      "Russian",
+      8
+     ],
+     [
+      "Portuguese",
+      5
+     ]
+    ],
+    "Material": [
+     [
+      "Card Stock",
+      2999
+     ],
+     [
+      "Paper",
+      1196
+     ],
+     [
+      "Paperboard",
+      220
+     ],
+     [
+      "Metal",
+      39
+     ],
+     [
+      "Aluminum",
+      16
+     ],
+     [
+      "Plastic",
+      10
+     ],
+     [
+      "Not Specified",
+      16150
+     ]
+    ],
+    "Age Level": [
+     [
+      "13+",
+      1266
+     ],
+     [
+      "16+",
+      811
+     ],
+     [
+      "4+",
+      276
+     ],
+     [
+      "8+",
+      183
+     ],
+     [
+      "6+",
+      174
+     ],
+     [
+      "10+",
+      90
+     ],
+     [
+      "Not Specified",
+      17707
+     ]
+    ],
+    "Card Size": [
+     [
+      "Standard",
+      1226
+     ],
+     [
+      "Tobacco",
+      421
+     ],
+     [
+      "Bowman",
+      354
+     ],
+     [
+      "Japanese",
+      351
+     ],
+     [
+      "Oversized",
+      136
+     ],
+     [
+      "Booklet",
+      15
+     ],
+     [
+      "Tall",
+      8
+     ],
+     [
+      "Widevision",
+      2
+     ],
+     [
+      "Not Specified",
+      18007
+     ]
+    ],
+    "TV Show": [
+     [
+      "Star",
+      1856
+     ],
+     [
+      "Combat!",
+      178
+     ],
+     [
+      "Batman and Robin",
+      46
+     ],
+     [
+      "Happy Days",
+      28
+     ],
+     [
+      "Arrow",
+      26
+     ],
+     [
+      "Revenge",
+      23
+     ],
+     [
+      "Hook",
+      17
+     ],
+     [
+      "M*A*S*H",
+      16
+     ],
+     [
+      "Zorro",
+      15
+     ],
+     [
+      "Star Wars: Droids",
+      8
+     ],
+     [
+      "UFO",
+      7
+     ],
+     [
+      "Spider-Man",
+      6
+     ],
+     [
+      "Gilligan's Island",
+      5
+     ],
+     [
+      "Star Wars: Rebels",
+      5
+     ],
+     [
+      "The Avengers",
+      4
+     ]
+    ],
+    "Autographed": [
+     [
+      "No",
+      6340
+     ],
+     [
+      "Yes",
+      116
+     ],
+     [
+      "Not Specified",
+      14061
+     ]
+    ],
+    "Vintage": [
+     [
+      "Yes",
+      8734
+     ],
+     [
+      "No",
+      183
+     ],
+     [
+      "Not Specified",
+      11589
+     ]
+    ],
+    "Original/Licensed Reprint": [
+     [
+      "Original",
+      12618
+     ],
+     [
+      "Licensed Reprint",
+      98
+     ],
+     [
+      "Not Specified",
+      7801
+     ]
+    ]
+   }
+  },
+  {
+   "q": "1960s non sport card",
+   "total": 12113,
+   "category": "182982",
+   "aspects": {
+    "Franchise": [
+     [
+      "Marvel (MCU)",
+      243
+     ],
+     [
+      "Star Wars",
+      253
+     ],
+     [
+      "Star Trek",
+      15
+     ],
+     [
+      "Batman",
+      454
+     ],
+     [
+      "Garbage Pail Kids",
+      7
+     ],
+     [
+      "Disney",
+      198
+     ],
+     [
+      "Film & TV Stars",
+      305
+     ],
+     [
+      "Cars",
+      390
+     ],
+     [
+      "The Beatles",
+      381
+     ],
+     [
+      "The Monkees",
+      203
+     ],
+     [
+      "History",
+      164
+     ],
+     [
+      "Pop Century",
+      13
+     ],
+     [
+      "Superman",
+      260
+     ],
+     [
+      "US Presidents",
+      251
+     ],
+     [
+      "24",
+      246
+     ]
+    ],
+    "Year Manufactured": [
+     [
+      "1960",
+      5813
+     ],
+     [
+      "1977",
+      235
+     ],
+     [
+      "1966",
+      1453
+     ],
+     [
+      "1992",
+      489
+     ],
+     [
+      "1964",
+      580
+     ],
+     [
+      "1995",
+      21
+     ],
+     [
+      "1993",
+      117
+     ],
+     [
+      "1965",
+      594
+     ],
+     [
+      "1967",
+      446
+     ],
+     [
+      "1994",
+      28
+     ],
+     [
+      "1990",
+      8
+     ],
+     [
+      "1962",
+      114
+     ],
+     [
+      "1969",
+      346
+     ],
+     [
+      "2021",
+      61
+     ],
+     [
+      "1991",
+      41
+     ]
+    ],
+    "Set": [
+     [
+      "Series 1",
+      100
+     ],
+     [
+      "Star Wars",
+      177
+     ],
+     [
+      "Series 2",
+      279
+     ],
+     [
+      "Batman (Black Bat)",
+      90
+     ],
+     [
+      "Marvel",
+      156
+     ],
+     [
+      "Spider-Man II: 30th Anniversary",
+      513
+     ],
+     [
+      "Star Wars Stickers",
+      39
+     ],
+     [
+      "Mars Attacks",
+      17
+     ],
+     [
+      "Batman",
+      99
+     ],
+     [
+      "Superman",
+      221
+     ],
+     [
+      "The Empire Strikes Back Series 1",
+      16
+     ],
+     [
+      "Mini Cards",
+      136
+     ],
+     [
+      "The Three Stooges",
+      60
+     ],
+     [
+      "Marvel Super Heroes",
+      48
+     ],
+     [
+      "Batman B Series (Blue Bat)",
+      41
+     ]
+    ],
+    "Manufacturer": [
+     [
+      "Topps",
+      3132
+     ],
+     [
+      "Marvel",
+      302
+     ],
+     [
+      "Fleer",
+      266
+     ],
+     [
+      "Donruss",
+      651
+     ],
+     [
+      "Disney",
+      93
+     ],
+     [
+      "Brooke Bond",
+      669
+     ],
+     [
+      "Upper Deck",
+      83
+     ],
+     [
+      "Comic Images",
+      374
+     ],
+     [
+      "Pro Set",
+      33
+     ],
+     [
+      "Panini",
+      18
+     ],
+     [
+      "Post",
+      275
+     ],
+     [
+      "Leaf",
+      237
+     ],
+     [
+      "INKWORKS",
+      83
+     ],
+     [
+      "Philadelphia Gum",
+      188
+     ],
+     [
+      "Exhibit Supply Co.",
+      146
+     ]
+    ],
+    "Features": [
+     [
+      "Serial Numbered",
+      95
+     ],
+     [
+      "Base Set",
+      2696
+     ],
+     [
+      "1st Edition",
+      333
+     ],
+     [
+      "Hologram",
+      9
+     ],
+     [
+      "Costume",
+      53
+     ],
+     [
+      "Sticker",
+      253
+     ],
+     [
+      "Insert",
+      351
+     ],
+     [
+      "Chase",
+      113
+     ],
+     [
+      "One of One",
+      11
+     ],
+     [
+      "Exclusive",
+      54
+     ],
+     [
+      "Promo",
+      35
+     ],
+     [
+      "Limited Edition",
+      34
+     ],
+     [
+      "Short Print",
+      57
+     ],
+     [
+      "Collectors Edition",
+      32
+     ],
+     [
+      "Checklist",
+      26
+     ]
+    ],
+    "Character": [
+     [
+      "Box",
+      15
+     ],
+     [
+      "Spider-Man",
+      139
+     ],
+     [
+      "Leia Organa",
+      18
+     ],
+     [
+      "Batman",
+      249
+     ],
+     [
+      "Han Solo",
+      40
+     ],
+     [
+      "Darth Vader",
+      18
+     ],
+     [
+      "Brook",
+      490
+     ],
+     [
+      "Luke Skywalker",
+      44
+     ],
+     [
+      "Shell",
+      407
+     ],
+     [
+      "Superman",
+      222
+     ],
+     [
+      "Mickey Mouse",
+      56
+     ],
+     [
+      "Hulk",
+      34
+     ],
+     [
+      "Carly",
+      165
+     ],
+     [
+      "Rocket",
+      8
+     ],
+     [
+      "Ash",
+      7
+     ]
+    ],
+    "Card Condition": [
+     [
+      "Excellent",
+      4703
+     ],
+     [
+      "Very Good",
+      2695
+     ],
+     [
+      "Near Mint or Better",
+      2540
+     ],
+     [
+      "Poor",
+      547
+     ],
+     [
+      "Not Specified",
+      3035
+     ]
+    ],
+    "Language": [
+     [
+      "English",
+      4741
+     ],
+     [
+      "Japanese",
+      932
+     ],
+     [
+      "Dutch",
+      324
+     ],
+     [
+      "Swedish",
+      125
+     ],
+     [
+      "Spanish",
+      96
+     ],
+     [
+      "German",
+      83
+     ],
+     [
+      "Hebrew",
+      60
+     ],
+     [
+      "French",
+      24
+     ],
+     [
+      "Portuguese",
+      7
+     ],
+     [
+      "Italian",
+      5
+     ],
+     [
+      "Chinese",
+      3
+     ],
+     [
+      "Danish",
+      3
+     ],
+     [
+      "Norwegian",
+      3
+     ],
+     [
+      "Russian",
+      3
+     ],
+     [
+      "Czech",
+      2
+     ]
+    ],
+    "Material": [
+     [
+      "Card Stock",
+      4311
+     ],
+     [
+      "Paper",
+      1047
+     ],
+     [
+      "Plastic",
+      69
+     ],
+     [
+      "Paperboard",
+      55
+     ],
+     [
+      "Metal",
+      9
+     ],
+     [
+      "Aluminum",
+      7
+     ],
+     [
+      "Not Specified",
+      8192
+     ]
+    ],
+    "Age Level": [
+     [
+      "13+",
+      1941
+     ],
+     [
+      "16+",
+      553
+     ],
+     [
+      "6+",
+      462
+     ],
+     [
+      "4+",
+      277
+     ],
+     [
+      "8+",
+      238
+     ],
+     [
+      "10+",
+      97
+     ],
+     [
+      "Not Specified",
+      9911
+     ]
+    ],
+    "Card Size": [
+     [
+      "Standard",
+      1831
+     ],
+     [
+      "Japanese",
+      414
+     ],
+     [
+      "Tobacco",
+      204
+     ],
+     [
+      "Oversized",
+      66
+     ],
+     [
+      "Booklet",
+      11
+     ],
+     [
+      "Bowman",
+      10
+     ],
+     [
+      "Widevision",
+      1
+     ],
+     [
+      "Not Specified",
+      10960
+     ]
+    ],
+    "Parallel/Variety": [
+     [
+      "Green",
+      569
+     ],
+     [
+      "White",
+      419
+     ],
+     [
+      "Blue",
+      291
+     ],
+     [
+      "Red",
+      206
+     ],
+     [
+      "Throwback",
+      144
+     ],
+     [
+      "Silver",
+      82
+     ],
+     [
+      "Bar",
+      69
+     ],
+     [
+      "Orange",
+      67
+     ],
+     [
+      "Black",
+      63
+     ],
+     [
+      "Gold",
+      28
+     ],
+     [
+      "Molten",
+      23
+     ],
+     [
+      "Refractor",
+      23
+     ],
+     [
+      "Purple",
+      19
+     ],
+     [
+      "Sepia",
+      16
+     ],
+     [
+      "Yellow",
+      16
+     ]
+    ],
+    "TV Show": [
+     [
+      "Star",
+      716
+     ],
+     [
+      "Batman and Robin",
+      170
+     ],
+     [
+      "The Monkees",
+      166
+     ],
+     [
+      "Spider-Man",
+      116
+     ],
+     [
+      "Dark Shadows",
+      78
+     ],
+     [
+      "The Green Hornet",
+      61
+     ],
+     [
+      "Lost in Space",
+      38
+     ],
+     [
+      "McHale's Navy",
+      38
+     ],
+     [
+      "The Avengers",
+      33
+     ],
+     [
+      "Combat!",
+      25
+     ],
+     [
+      "The Outer Limits",
+      13
+     ],
+     [
+      "Arrow",
+      10
+     ],
+     [
+      "Gilligan's Island",
+      9
+     ],
+     [
+      "X-Men",
+      9
+     ],
+     [
+      "Star Wars: Droids",
+      8
+     ]
+    ],
+    "Graded": [
+     [
+      "No",
+      11033
+     ],
+     [
+      "Yes",
+      551
+     ],
+     [
+      "Not Specified",
+      1915
+     ]
+    ],
+    "Autographed": [
+     [
+      "No",
+      5102
+     ],
+     [
+      "Yes",
+      143
+     ],
+     [
+      "Not Specified",
+      8252
+     ]
+    ],
+    "Vintage": [
+     [
+      "Yes",
+      6843
+     ],
+     [
+      "No",
+      337
+     ],
+     [
+      "Not Specified",
+      6317
+     ]
+    ],
+    "Original/Licensed Reprint": [
+     [
+      "Original",
+      7957
+     ],
+     [
+      "Licensed Reprint",
+      8
+     ],
+     [
+      "Not Specified",
+      5532
+     ]
+    ]
+   }
+  },
+  {
+   "q": "1970s non sport card",
+   "total": 17012,
+   "category": "182982",
+   "aspects": {
+    "Graded": [
+     [
+      "No",
+      16203
+     ],
+     [
+      "Yes",
+      1014
+     ],
+     [
+      "Not Specified",
+      1816
+     ]
+    ],
+    "Franchise": [
+     [
+      "Marvel (MCU)",
+      767
+     ],
+     [
+      "Star Wars",
+      551
+     ],
+     [
+      "Star Trek",
+      50
+     ],
+     [
+      "Batman",
+      136
+     ],
+     [
+      "Odd Rods",
+      865
+     ],
+     [
+      "Wacky Packages",
+      874
+     ],
+     [
+      "Garbage Pail Kids",
+      84
+     ],
+     [
+      "X-Men",
+      16
+     ],
+     [
+      "Disney",
+      199
+     ],
+     [
+      "Film & TV Stars",
+      227
+     ],
+     [
+      "Pop Century",
+      24
+     ],
+     [
+      "Spider-Man",
+      183
+     ],
+     [
+      "History",
+      167
+     ],
+     [
+      "Space",
+      283
+     ],
+     [
+      "DC Universe",
+      92
+     ]
+    ],
+    "Year Manufactured": [
+     [
+      "1970",
+      10954
+     ],
+     [
+      "1977",
+      660
+     ],
+     [
+      "1992",
+      534
+     ],
+     [
+      "1995",
+      12
+     ],
+     [
+      "1993",
+      114
+     ],
+     [
+      "1966",
+      244
+     ],
+     [
+      "2022",
+      24
+     ],
+     [
+      "1994",
+      18
+     ],
+     [
+      "1990",
+      12
+     ],
+     [
+      "1980",
+      348
+     ],
+     [
+      "1991",
+      144
+     ],
+     [
+      "1978",
+      629
+     ],
+     [
+      "1973",
+      428
+     ],
+     [
+      "1962",
+      46
+     ],
+     [
+      "2021",
+      28
+     ]
+    ],
+    "Set": [
+     [
+      "Series 1",
+      554
+     ],
+     [
+      "Star Wars",
+      287
+     ],
+     [
+      "Series 2",
+      207
+     ],
+     [
+      "Marvel",
+      207
+     ],
+     [
+      "Marvel: Bronze Age",
+      550
+     ],
+     [
+      "Spider-Man II: 30th Anniversary",
+      513
+     ],
+     [
+      "Star Wars Stickers",
+      74
+     ],
+     [
+      "Mars Attacks",
+      14
+     ],
+     [
+      "Star Wars Series 1",
+      14
+     ],
+     [
+      "Wacky Packages",
+      311
+     ],
+     [
+      "Batman",
+      48
+     ],
+     [
+      "The Empire Strikes Back Series 1",
+      18
+     ],
+     [
+      "Mini Cards",
+      196
+     ],
+     [
+      "Superman",
+      102
+     ],
+     [
+      "Marvel Super Heroes",
+      74
+     ]
+    ],
+    "Manufacturer": [
+     [
+      "Topps",
+      4792
+     ],
+     [
+      "Marvel",
+      796
+     ],
+     [
+      "SkyBox",
+      10
+     ],
+     [
+      "Donruss",
+      1394
+     ],
+     [
+      "Rittenhouse",
+      349
+     ],
+     [
+      "Fleer",
+      553
+     ],
+     [
+      "Disney",
+      147
+     ],
+     [
+      "Upper Deck",
+      172
+     ],
+     [
+      "Brooke Bond",
+      829
+     ],
+     [
+      "O-Pee-Chee",
+      377
+     ],
+     [
+      "Comic Images",
+      375
+     ],
+     [
+      "Panini",
+      121
+     ],
+     [
+      "Collect-A-Card",
+      117
+     ],
+     [
+      "Ace Authentic",
+      189
+     ],
+     [
+      "Scanlens",
+      173
+     ]
+    ],
+    "Vintage": [
+     [
+      "Yes",
+      6830
+     ],
+     [
+      "No",
+      1214
+     ],
+     [
+      "Not Specified",
+      11765
+     ]
+    ],
+    "Features": [
+     [
+      "Serial Numbered",
+      38
+     ],
+     [
+      "Base Set",
+      1466
+     ],
+     [
+      "Sticker",
+      2668
+     ],
+     [
+      "Sketch",
+      113
+     ],
+     [
+      "1st Edition",
+      245
+     ],
+     [
+      "Costume",
+      104
+     ],
+     [
+      "Insert",
+      356
+     ],
+     [
+      "Exclusive",
+      421
+     ],
+     [
+      "Chase",
+      114
+     ],
+     [
+      "One of One",
+      62
+     ],
+     [
+      "Limited Edition",
+      98
+     ],
+     [
+      "Promo",
+      47
+     ],
+     [
+      "Puzzle",
+      152
+     ],
+     [
+      "Checklist",
+      61
+     ],
+     [
+      "Collectors Edition",
+      52
+     ]
+    ],
+    "Character": [
+     [
+      "Box",
+      42
+     ],
+     [
+      "Spider-Man",
+      239
+     ],
+     [
+      "Leia Organa",
+      52
+     ],
+     [
+      "Han Solo",
+      58
+     ],
+     [
+      "Batman",
+      78
+     ],
+     [
+      "Darth Vader",
+      36
+     ],
+     [
+      "Luke Skywalker",
+      94
+     ],
+     [
+      "Wolverine",
+      91
+     ],
+     [
+      "Brook",
+      463
+     ],
+     [
+      "Hulk",
+      115
+     ],
+     [
+      "Ace",
+      267
+     ],
+     [
+      "Ash",
+      70
+     ],
+     [
+      "Mickey Mouse",
+      29
+     ],
+     [
+      "Rocket",
+      19
+     ],
+     [
+      "Thanos",
+      12
+     ]
+    ],
+    "Card Condition": [
+     [
+      "Excellent",
+      6627
+     ],
+     [
+      "Near Mint or Better",
+      4205
+     ],
+     [
+      "Very Good",
+      3835
+     ],
+     [
+      "Poor",
+      567
+     ],
+     [
+      "Not Specified",
+      3851
+     ]
+    ],
+    "Language": [
+     [
+      "English",
+      5582
+     ],
+     [
+      "Japanese",
+      806
+     ],
+     [
+      "Spanish",
+      376
+     ],
+     [
+      "Hebrew",
+      225
+     ],
+     [
+      "Dutch",
+      106
+     ],
+     [
+      "Swedish",
+      84
+     ],
+     [
+      "Greek",
+      32
+     ],
+     [
+      "French",
+      25
+     ],
+     [
+      "German",
+      25
+     ],
+     [
+      "Arabic",
+      14
+     ],
+     [
+      "Russian",
+      13
+     ],
+     [
+      "Italian",
+      11
+     ],
+     [
+      "Portuguese",
+      7
+     ],
+     [
+      "Chinese",
+      4
+     ],
+     [
+      "Irish",
+      4
+     ]
+    ],
+    "Material": [
+     [
+      "Card Stock",
+      3533
+     ],
+     [
+      "Paper",
+      1120
+     ],
+     [
+      "Paperboard",
+      64
+     ],
+     [
+      "Metal",
+      29
+     ],
+     [
+      "Plastic",
+      21
+     ],
+     [
+      "Aluminum",
+      8
+     ],
+     [
+      "Not Specified",
+      14309
+     ]
+    ],
+    "Card Size": [
+     [
+      "Standard",
+      3116
+     ],
+     [
+      "Tobacco",
+      228
+     ],
+     [
+      "Japanese",
+      201
+     ],
+     [
+      "Oversized",
+      146
+     ],
+     [
+      "Booklet",
+      25
+     ],
+     [
+      "Bowman",
+      10
+     ],
+     [
+      "Tall",
+      2
+     ],
+     [
+      "Not Specified",
+      15216
+     ]
+    ],
+    "Age Level": [
+     [
+      "8+",
+      1030
+     ],
+     [
+      "13+",
+      669
+     ],
+     [
+      "6+",
+      443
+     ],
+     [
+      "16+",
+      375
+     ],
+     [
+      "4+",
+      248
+     ],
+     [
+      "10+",
+      167
+     ],
+     [
+      "Not Specified",
+      15993
+     ]
+    ],
+    "Autographed": [
+     [
+      "No",
+      6084
+     ],
+     [
+      "Yes",
+      125
+     ],
+     [
+      "Not Specified",
+      12735
+     ]
+    ],
+    "Original/Licensed Reprint": [
+     [
+      "Original",
+      10586
+     ],
+     [
+      "Licensed Reprint",
+      20
+     ],
+     [
+      "Not Specified",
+      8338
+     ]
+    ]
+   }
+  },
+  {
+   "q": "exhibit arcade card",
+   "total": 2698,
+   "category": "182982",
+   "aspects": {
+    "Franchise": [
+     [
+      "Film & TV Stars",
+      195
+     ],
+     [
+      "Batman",
+      9
+     ],
+     [
+      "Hollywood",
+      124
+     ],
+     [
+      "The Wild Wild West",
+      57
+     ],
+     [
+      "History",
+      27
+     ],
+     [
+      "Cars",
+      18
+     ],
+     [
+      "The Lone Ranger",
+      8
+     ],
+     [
+      "Elvis Presley",
+      5
+     ],
+     [
+      "Space",
+      5
+     ],
+     [
+      "The Beatles",
+      5
+     ],
+     [
+      "24",
+      4
+     ],
+     [
+      "Arthur",
+      4
+     ],
+     [
+      "Hopalong Cassidy",
+      3
+     ],
+     [
+      "Marilyn Monroe",
+      3
+     ],
+     [
+      "Alias",
+      2
+     ]
+    ],
+    "Year Manufactured": [
+     [
+      "1940",
+      685
+     ],
+     [
+      "1950",
+      532
+     ],
+     [
+      "1960",
+      130
+     ],
+     [
+      "1920",
+      113
+     ],
+     [
+      "1966",
+      27
+     ],
+     [
+      "1930",
+      91
+     ],
+     [
+      "1962",
+      5
+     ],
+     [
+      "1948",
+      41
+     ],
+     [
+      "1972",
+      34
+     ],
+     [
+      "1934",
+      3
+     ],
+     [
+      "1935",
+      3
+     ],
+     [
+      "1931",
+      2
+     ],
+     [
+      "1964",
+      2
+     ],
+     [
+      "1941",
+      27
+     ],
+     [
+      "1939",
+      21
+     ]
+    ],
+    "Manufacturer": [
+     [
+      "Topps",
+      3
+     ],
+     [
+      "Exhibit Supply Co.",
+      615
+     ],
+     [
+      "Post",
+      58
+     ],
+     [
+      "Exhibits",
+      44
+     ],
+     [
+      "Wild Card",
+      7
+     ],
+     [
+      "Unbranded",
+      6
+     ],
+     [
+      "Ty",
+      4
+     ],
+     [
+      "Pacific",
+      2
+     ],
+     [
+      "Gallaher",
+      1
+     ],
+     [
+      "SAGE",
+      1
+     ],
+     [
+      "WOW",
+      1
+     ],
+     [
+      "Wills",
+      1
+     ],
+     [
+      "Not Specified",
+      2022
+     ]
+    ],
+    "Character": [
+     [
+      "Penny",
+      59
+     ],
+     [
+      "Gene",
+      37
+     ],
+     [
+      "Rocket",
+      3
+     ],
+     [
+      "Silent",
+      22
+     ],
+     [
+      "Shirley",
+      20
+     ],
+     [
+      "Ace",
+      12
+     ],
+     [
+      "Ed",
+      8
+     ],
+     [
+      "Robert",
+      7
+     ],
+     [
+      "Rod",
+      6
+     ],
+     [
+      "Roger",
+      6
+     ],
+     [
+      "Carly",
+      5
+     ],
+     [
+      "George",
+      5
+     ],
+     [
+      "Wayne",
+      5
+     ],
+     [
+      "Andy",
+      4
+     ],
+     [
+      "Charles",
+      4
+     ]
+    ],
+    "Card Condition": [
+     [
+      "Excellent",
+      881
+     ],
+     [
+      "Very Good",
+      731
+     ],
+     [
+      "Poor",
+      368
+     ],
+     [
+      "Near Mint or Better",
+      274
+     ],
+     [
+      "Not Specified",
+      794
+     ]
+    ],
+    "Material": [
+     [
+      "Card Stock",
+      691
+     ],
+     [
+      "Paper",
+      72
+     ],
+     [
+      "Paperboard",
+      3
+     ],
+     [
+      "Plastic",
+      1
+     ],
+     [
+      "Not Specified",
+      2028
+     ]
+    ],
+    "Card Size": [
+     [
+      "Oversized",
+      427
+     ],
+     [
+      "Standard",
+      64
+     ],
+     [
+      "Tall",
+      3
+     ],
+     [
+      "Tobacco",
+      2
+     ],
+     [
+      "Not Specified",
+      2267
+     ]
+    ],
+    "Graded": [
+     [
+      "No",
+      2335
+     ],
+     [
+      "Yes",
+      6
+     ],
+     [
+      "Not Specified",
+      422
+     ]
+    ],
+    "Autographed": [
+     [
+      "No",
+      878
+     ],
+     [
+      "Yes",
+      13
+     ],
+     [
+      "Not Specified",
+      1872
+     ]
+    ],
+    "Vintage": [
+     [
+      "Yes",
+      1428
+     ],
+     [
+      "No",
+      2
+     ],
+     [
+      "Not Specified",
+      1334
+     ]
+    ],
+    "Original/Licensed Reprint": [
+     [
+      "Original",
+      1032
+     ],
+     [
+      "Not Specified",
+      1731
+     ]
+    ],
+    "Language": [
+     [
+      "English",
+      840
+     ],
+     [
+      "French",
+      1
+     ],
+     [
+      "Swedish",
+      1
+     ],
+     [
+      "Not Specified",
+      1921
+     ]
+    ],
+    "TV Show": [
+     [
+      "Star",
+      333
+     ],
+     [
+      "Combat!",
+      5
+     ],
+     [
+      "Arrow",
+      3
+     ],
+     [
+      "Fringe",
+      2
+     ],
+     [
+      "Alf",
+      1
+     ],
+     [
+      "Not Specified",
+      2419
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+name: Price check
+
+# Read-only search of current eBay listings from all sellers.
+# Results land in price_check.csv on the 'price-results' branch (replaced each run).
+# This repository is public: searches and results are visible to anyone.
+
+on:
+  workflow_dispatch:
+    inputs:
+      queries:
+        description: "Searches, separated by semicolons (e.g. army engineer school patch; 1st army patch)"
+        required: true
+      limit:
+        description: "Listings per search (1-50)"
+        required: false
+        default: "20"
+
+permissions:
+  contents: write
+
+concurrency: price-check
+
+jobs:
+  price-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Git identity
+        run: |
+          git config user.name "ig-poster-bot"
+          git config user.email "ig-poster-bot@users.noreply.github.com"
+      - name: Check prices
+        run: python price_check.py
+        env:
+          EBAY_APP_ID: ${{ secrets.EBAY_APP_ID }}
+          EBAY_CERT_ID: ${{ secrets.EBAY_CERT_ID }}
+          QUERIES: ${{ inputs.queries }}
+          LIMIT: ${{ inputs.limit }}
